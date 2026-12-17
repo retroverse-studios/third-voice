@@ -1,0 +1,7 @@
+._*
+.DS_Store
+__pycache__/
+# every take; the one that is picked is copied to songs/
+takes/
+# private copies of the working conversations
+journal-raw/

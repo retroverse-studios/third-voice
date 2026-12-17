@@ -1,0 +1,31 @@
+# Journal
+
+Raw notes for a later account of how this was made.
+
+## 2026-12-17: the idea, and four lyrics
+
+**What Michael asked.** A downloadable song for each Atari game, with lyrics, in a style that suits the game, made with his own tool Canturía and the YuE2 model. The songs go on each game's landing page. Then an album of some kind, as a project of its own: volumes, a playlist, or one searchable page? Should it link to the songs or keep copies, so that it has the history? Is cover art fun, or going too far?
+
+**What came back.** Keep the masters and every released version here and copy the current one to the game's page. One searchable page, grouped into volumes, with a painted cover for each volume. Skip Title Cart and the Combat and Berzerk hacks, which leaves 35 songs. Start with four games.
+
+**What he decided.**
+
+- For fun and free: no Spotify and no paid bundles. That allows YuE2, whose weights are for non-commercial use.
+- Music to listen to, not music for the cartridges. Using a game's own music as a starting point was raised and left out of the first pass.
+- The name Third Voice, from the 2600's two sound channels. *B-Sides* was the other suggestion.
+
+**What changed on the way.**
+
+- The first plan had three takes of every song. He asked why. Takes differ in tune and voice, so it is a choice by ear, but three before he has seen the words is waste. Now it is one take each, and more only for a song that needs them.
+- The Canturía installed on his machine was 0.3.0, too old to have YuE2. It is now 0.5.0.
+- The model opened Canturía's web page to see which engines the server had. He asked why, when there is a command line. The command line is used for the songs.
+- A line in the Last Spur lyrics called Silas Mercer a dead man. The game only says he is missing, so it became "the surveyor's charts".
+
+**Where the first four lyrics come from.**
+
+| Song | Source |
+| --- | --- |
+| Pole Ten (Last Spur) | Clara Vance's ledger: a dead telegraph line that clicks |
+| Going Down at First Light (Wake Diver) | Calder's chart: one verse for each wreck, and her rule for it |
+| Count Them Up (County Seat) | The box comic, *The Count* |
+| Give Them a Reason (Lot & Block) | The rule that people build if the town gives them a reason |
