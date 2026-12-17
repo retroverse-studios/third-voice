@@ -11,6 +11,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 songs = {s["slug"]: s for s in json.loads((ROOT / "songs.json").read_text())}
 failed = []
+in_a_row = 0
 for slug in sys.argv[1:]:
     song = songs[slug]
     folder = ROOT / "takes" / slug
@@ -25,4 +26,9 @@ for slug in sys.argv[1:]:
         "--seed", str(take), "-o", str(folder / f"take-{take}.mp3")])
     if done.returncode:
         failed.append(slug)
+        in_a_row += 1
+        if in_a_row == 3:
+            sys.exit(f"three failures in a row, stopping (the server may be down): {', '.join(failed)}")
+    else:
+        in_a_row = 0
 sys.exit(f"failed: {', '.join(failed)}" if failed else 0)
