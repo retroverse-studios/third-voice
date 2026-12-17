@@ -4,7 +4,7 @@ Songs for [RetroVerse Studios' Atari 2600 games](https://2600.retroverse.studio/
 
 They are music to listen to, free to download with their lyrics. They are not in the cartridges.
 
-**Status, 2026-12-17:** just started. Four songs have draft lyrics and none has been released. [`TRACKS.md`](TRACKS.md) lists all 35 and where each one is.
+**Status, 2026-12-17:** just started. Four songs have draft lyrics and three takes each to pick from, and none has been released. [`TRACKS.md`](TRACKS.md) lists all 35 and where each one is.
 
 ## How it fits together
 
@@ -20,6 +20,7 @@ They are music to listen to, free to download with their lyrics. They are not in
 | `songs/` | The released recordings, when there are some |
 | [`tools/sing.py`](tools/sing.py) | Makes a new take of a song with [Canturía](https://github.com/michael-borck/canturia) |
 | [`tools/check_words.py`](tools/check_words.py) | Transcribes a take and compares it with the lyrics |
+| [`tools/listen.py`](tools/listen.py) | Makes a local page with every take beside its lyrics, for picking |
 | [`JOURNAL.md`](JOURNAL.md) | How the project came to be as it is |
 
 ## Who made this, and how

@@ -8,7 +8,7 @@
     "genre": "western ballad",
     "style": "slow, minor key, low warm female vocal, fingerpicked acoustic guitar, upright bass, brushed drums, lonesome pedal steel",
     "engine": "yue2",
-    "stage": "draft",
+    "stage": "sung",
     "picked": null,
     "version": 0
   },
@@ -21,7 +21,7 @@
     "genre": "sea shanty",
     "style": "rough male lead vocal, men's chorus answering, stomps and handclaps, concertina, fiddle, dark and steady",
     "engine": "yue2",
-    "stage": "draft",
+    "stage": "sung",
     "picked": null,
     "version": 0
   },
@@ -138,7 +138,7 @@
     "genre": "bluegrass",
     "style": "fast, banjo, fiddle, upright bass, foot stomps, male and female duet vocals, lively",
     "engine": "yue2",
-    "stage": "draft",
+    "stage": "sung",
     "picked": null,
     "version": 0
   },
@@ -151,7 +151,7 @@
     "genre": "1980s synth-pop",
     "style": "mid-tempo, warm analog synths, drum machine, bright male vocal, hopeful, big chorus",
     "engine": "yue2",
-    "stage": "draft",
+    "stage": "sung",
     "picked": null,
     "version": 0
   },

@@ -7,8 +7,8 @@ Stages, in order: **to write**, **draft**, **sung**, **picked**, **on game page*
 | Stage | Songs |
 | --- | --- |
 | to write | 31 |
-| draft | 4 |
-| sung | 0 |
+| draft | 0 |
+| sung | 4 |
 | picked | 0 |
 | on game page | 0 |
 | in album | 0 |
@@ -18,8 +18,8 @@ Stages, in order: **to write**, **draft**, **sung**, **picked**, **on game page*
 
 | Game | Song | Style | Stage | Released |
 | --- | --- | --- | --- | --- |
-| [Last Spur](https://last-spur.retroverse.studio/) | [Pole Ten](lyrics/last-spur.txt) | western ballad | draft |  |
-| [Wake Diver](https://wake-diver.retroverse.studio/) | [Going Down at First Light](lyrics/wake-diver.txt) | sea shanty | draft |  |
+| [Last Spur](https://last-spur.retroverse.studio/) | [Pole Ten](lyrics/last-spur.txt) | western ballad | sung |  |
+| [Wake Diver](https://wake-diver.retroverse.studio/) | [Going Down at First Light](lyrics/wake-diver.txt) | sea shanty | sung |  |
 | [Dot & Dash](https://dot-and-dash.retroverse.studio/) |  |  | to write |  |
 | [Dot & Dash: The Open World](https://dot-and-dash.retroverse.studio/) |  |  | to write |  |
 | [Phosphor Deep](https://phosphor-deep.retroverse.studio/) |  |  | to write |  |
@@ -33,8 +33,8 @@ Stages, in order: **to write**, **draft**, **sung**, **picked**, **on game page*
 
 | Game | Song | Style | Stage | Released |
 | --- | --- | --- | --- | --- |
-| [County Seat](https://county-seat.retroverse.studio/) | [Count Them Up](lyrics/county-seat.txt) | bluegrass | draft |  |
-| [Lot & Block](https://lot-and-block.retroverse.studio/) | [Give Them a Reason](lyrics/lot-and-block.txt) | 1980s synth-pop | draft |  |
+| [County Seat](https://county-seat.retroverse.studio/) | [Count Them Up](lyrics/county-seat.txt) | bluegrass | sung |  |
+| [Lot & Block](https://lot-and-block.retroverse.studio/) | [Give Them a Reason](lyrics/lot-and-block.txt) | 1980s synth-pop | sung |  |
 | [Stake & Claim](https://stake-and-claim.retroverse.studio/) |  |  | to write |  |
 | [Keepers: Arcade](https://keepers.retroverse.studio/arcade/) |  |  | to write |  |
 | [Keepers: Junction](https://keepers.retroverse.studio/junction/) |  |  | to write |  |

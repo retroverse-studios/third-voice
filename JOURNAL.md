@@ -29,3 +29,14 @@ Raw notes for a later account of how this was made.
 | Going Down at First Light (Wake Diver) | Calder's chart: one verse for each wreck, and her rule for it |
 | Count Them Up (County Seat) | The box comic, *The Count* |
 | Give Them a Reason (Lot & Block) | The rule that people build if the town gives them a reason |
+
+**The first takes.** Three of each song, after he said he was happy to pick one of three. Each ran through to its end. The word check, with a transcriber that also mishears singing:
+
+| Song | Take 1 | Take 2 | Take 3 |
+| --- | --- | --- | --- |
+| Pole Ten | 3:38, 89% | 3:30, 96% | 3:27, 94% |
+| Going Down at First Light | 2:38, 84% | 3:11, 88% | 3:00, 63% |
+| Count Them Up | 2:08, 98% | 2:10, 91% | 2:36, 94% |
+| Give Them a Reason | 3:22, 92% | 3:50, 97% | 3:18, 95% |
+
+"A light that stays on" was heard as "a life" in all three takes of Give Them a Reason, and "Haul away down" was never heard cleanly in the shanty. Those may be lines to rewrite.
