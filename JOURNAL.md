@@ -53,6 +53,17 @@ He listened to all twelve on the local page and picked take 2 of Pole Ten, Going
 
 **The rest of the songs.** He asked for the next batch, or all of them if the process is sound, while he was out. The lyrics for the other 31 were drafted in four groups (Vol. 1, Vol. 2, Vol. 3 with the three unfinished games, and the Deep Six as a song cycle), each from the same brief: the game's own documents only, no spoilers, no invented facts, short singable lines, and words that are not easily misheard. Each lyric is reviewed before it is sung.
 
+**Reviewing the 31 lyrics.** Each group came back with its doubts listed. What was changed before singing:
+
+- Stake & Claim: the bridge was a list of prices, hard to sing. It became the game's one-action-a-turn rule. A first rewrite listed looking as an action, but the song says looking is free, so "look" came out.
+- Stella's Evolution, game 2: the bridge and the title ("The Hour Before Dawn") gave away the sky's meaning, which is only in a draft for the manual, not in the manual. The bridge became the three-way switch between Stella, Alex and Marcus, and the title "Not Every Climb", a line the manual does print.
+- Hands-on Algorithms: the chorus said the 37% rule always finds the best. It finds it about 37 times in a hundred; corrected.
+- Hands-on Security: the bridge crammed three rooms' figures into six lines and lost their sense. Cut to the cipher's two lines. A line about slow hashing was reworded.
+
+Kept as the writers chose: the Keepers six share a chorus about the keeper's clothes (brown cap, white shirt, blue trousers: in the series notes), each ending on that game's goal date. The Deep Six are one cycle, each song ending where the next begins. The three unfinished games' songs keep to what their pages already say, and may need redoing as those games are built.
+
+**The singing stopped.** All three runs failed from the first take: the music server could not load its model after an update overnight. No takes were made, and nothing public changed. `sing.py` now stops after three failures in a row. Michael is fixing the server.
+
 **Documents on the site.** The making-of, this journal and the AI statement are now pages of third-voice.retroverse.studio, made from the markdown with the landing kit, in the album's look. The album page's styles moved to `site/style.css` so all the pages share them. The song sections on the game pages now link to the making-of page, not to the markdown on GitHub.
 
 **Lyrics pages.** On a game whose site uses the landing kit, `to_game.py` writes `LYRICS.md` in the game's repository (the title, the game, then each part under a label), adds it to the kit's list and builds `lyrics.html`. Only Last Spur uses the kit so far, so it has the first lyrics page. The other three keep the plain text file until their sites move to the kit.
