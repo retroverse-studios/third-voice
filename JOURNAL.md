@@ -40,3 +40,7 @@ Raw notes for a later account of how this was made.
 | Give Them a Reason | 3:22, 92% | 3:50, 97% | 3:18, 95% |
 
 "A light that stays on" was heard as "a life" in all three takes of Give Them a Reason, and "Haul away down" was never heard cleanly in the shanty. Those may be lines to rewrite.
+
+## 2026-12-18: the picks
+
+He listened to all twelve on the local page and picked take 2 of Pole Ten, Going Down at First Light and Count Them Up, and take 1 of Give Them a Reason. These are version 1 of each, in `songs/`, with the title, album, licence and lyrics written into the MP3.

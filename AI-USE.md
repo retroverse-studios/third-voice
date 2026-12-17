@@ -21,7 +21,7 @@ The Python language and the open-source libraries the tools use were written by 
 
 ## How the work is checked
 
-- No song has been released yet. Each one will be chosen by ear from its takes.
+- Michael Borck picks each song by listening to its takes. Each song so far had three, and he chose one.
 - A program transcribes each take and compares it with the lyrics, to find lines that were sung wrongly. It can mishear, so it only says where to listen.
 - I check the work by listening to it. I do not review the code line by line.
 
