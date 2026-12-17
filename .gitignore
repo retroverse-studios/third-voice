@@ -5,3 +5,5 @@ __pycache__/
 takes/
 # private copies of the working conversations
 journal-raw/
+# copied in when the site is published
+site/songs/

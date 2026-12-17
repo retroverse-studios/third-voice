@@ -11,7 +11,9 @@ More than one model was used. The music model's weights are licensed for non-com
 
 [`MAKING-OF.md`](MAKING-OF.md) describes each step and the software used.
 
-There is no cover art and no album page yet. They will be listed here when they exist.
+- **Site:** wrote the album page and the song section on each game's page. The pictures of the games are frames from the cartridges, taken from [RetroVerse 2600](https://2600.retroverse.studio/).
+
+There is no cover art yet.
 
 ## What Michael did
 

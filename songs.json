@@ -8,10 +8,13 @@
     "genre": "western ballad",
     "style": "slow, minor key, low warm female vocal, fingerpicked acoustic guitar, upright bass, brushed drums, lonesome pedal steel",
     "engine": "yue2",
-    "stage": "picked",
+    "stage": "in album",
     "picked": 2,
     "version": 1,
-    "seed": 2
+    "seed": 2,
+    "about": "Clara Vance at the Redwater depot, listening to a telegraph line that was cut three years ago.",
+    "source": "the companion book",
+    "repo": "last-spur"
   },
   {
     "slug": "wake-diver",
@@ -22,10 +25,13 @@
     "genre": "sea shanty",
     "style": "rough male lead vocal, men's chorus answering, stomps and handclaps, concertina, fiddle, dark and steady",
     "engine": "yue2",
-    "stage": "picked",
+    "stage": "in album",
     "picked": 2,
     "version": 1,
-    "seed": 2
+    "seed": 2,
+    "about": "A verse for each wreck on Calder's chart, and her rule for it.",
+    "source": "the manual",
+    "repo": "wake-diver"
   },
   {
     "slug": "dot-and-dash",
@@ -38,7 +44,10 @@
     "engine": "yue2",
     "stage": "to write",
     "picked": null,
-    "version": 0
+    "version": 0,
+    "about": "",
+    "source": "",
+    "repo": ""
   },
   {
     "slug": "dot-and-dash-open",
@@ -51,7 +60,10 @@
     "engine": "yue2",
     "stage": "to write",
     "picked": null,
-    "version": 0
+    "version": 0,
+    "about": "",
+    "source": "",
+    "repo": ""
   },
   {
     "slug": "phosphor-deep",
@@ -64,7 +76,10 @@
     "engine": "yue2",
     "stage": "to write",
     "picked": null,
-    "version": 0
+    "version": 0,
+    "about": "",
+    "source": "",
+    "repo": ""
   },
   {
     "slug": "please-go-on",
@@ -77,7 +92,10 @@
     "engine": "yue2",
     "stage": "to write",
     "picked": null,
-    "version": 0
+    "version": 0,
+    "about": "",
+    "source": "",
+    "repo": ""
   },
   {
     "slug": "many-worlds",
@@ -90,7 +108,10 @@
     "engine": "yue2",
     "stage": "to write",
     "picked": null,
-    "version": 0
+    "version": 0,
+    "about": "",
+    "source": "",
+    "repo": ""
   },
   {
     "slug": "stellas-evolution-1",
@@ -103,7 +124,10 @@
     "engine": "yue2",
     "stage": "to write",
     "picked": null,
-    "version": 0
+    "version": 0,
+    "about": "",
+    "source": "",
+    "repo": ""
   },
   {
     "slug": "stellas-evolution-2",
@@ -116,7 +140,10 @@
     "engine": "yue2",
     "stage": "to write",
     "picked": null,
-    "version": 0
+    "version": 0,
+    "about": "",
+    "source": "",
+    "repo": ""
   },
   {
     "slug": "spell-caster",
@@ -129,7 +156,10 @@
     "engine": "yue2",
     "stage": "to write",
     "picked": null,
-    "version": 0
+    "version": 0,
+    "about": "",
+    "source": "",
+    "repo": ""
   },
   {
     "slug": "county-seat",
@@ -140,10 +170,13 @@
     "genre": "bluegrass",
     "style": "fast, banjo, fiddle, upright bass, foot stomps, male and female duet vocals, lively",
     "engine": "yue2",
-    "stage": "picked",
+    "stage": "in album",
     "picked": 2,
     "version": 1,
-    "seed": 2
+    "seed": 2,
+    "about": "Yarrow against Bluestem, as the comic in the box tells it.",
+    "source": "the comic in the box",
+    "repo": "county-seat"
   },
   {
     "slug": "lot-and-block",
@@ -154,10 +187,13 @@
     "genre": "1980s synth-pop",
     "style": "mid-tempo, warm analog synths, drum machine, bright male vocal, hopeful, big chorus",
     "engine": "yue2",
-    "stage": "picked",
+    "stage": "in album",
     "picked": 1,
     "version": 1,
-    "seed": 1
+    "seed": 1,
+    "about": "A town that grows only if you give people a reason to come.",
+    "source": "the game's rules",
+    "repo": "lot-and-block"
   },
   {
     "slug": "stake-and-claim",
@@ -170,7 +206,10 @@
     "engine": "yue2",
     "stage": "to write",
     "picked": null,
-    "version": 0
+    "version": 0,
+    "about": "",
+    "source": "",
+    "repo": ""
   },
   {
     "slug": "keepers-arcade",
@@ -183,7 +222,10 @@
     "engine": "yue2",
     "stage": "to write",
     "picked": null,
-    "version": 0
+    "version": 0,
+    "about": "",
+    "source": "",
+    "repo": ""
   },
   {
     "slug": "keepers-junction",
@@ -196,7 +238,10 @@
     "engine": "yue2",
     "stage": "to write",
     "picked": null,
-    "version": 0
+    "version": 0,
+    "about": "",
+    "source": "",
+    "repo": ""
   },
   {
     "slug": "keepers-paddock",
@@ -209,7 +254,10 @@
     "engine": "yue2",
     "stage": "to write",
     "picked": null,
-    "version": 0
+    "version": 0,
+    "about": "",
+    "source": "",
+    "repo": ""
   },
   {
     "slug": "keepers-roadside",
@@ -222,7 +270,10 @@
     "engine": "yue2",
     "stage": "to write",
     "picked": null,
-    "version": 0
+    "version": 0,
+    "about": "",
+    "source": "",
+    "repo": ""
   },
   {
     "slug": "keepers-island",
@@ -235,7 +286,10 @@
     "engine": "yue2",
     "stage": "to write",
     "picked": null,
-    "version": 0
+    "version": 0,
+    "about": "",
+    "source": "",
+    "repo": ""
   },
   {
     "slug": "keepers-airfield",
@@ -248,7 +302,10 @@
     "engine": "yue2",
     "stage": "to write",
     "picked": null,
-    "version": 0
+    "version": 0,
+    "about": "",
+    "source": "",
+    "repo": ""
   },
   {
     "slug": "still-life",
@@ -261,7 +318,10 @@
     "engine": "yue2",
     "stage": "to write",
     "picked": null,
-    "version": 0
+    "version": 0,
+    "about": "",
+    "source": "",
+    "repo": ""
   },
   {
     "slug": "b3s23",
@@ -274,7 +334,10 @@
     "engine": "yue2",
     "stage": "to write",
     "picked": null,
-    "version": 0
+    "version": 0,
+    "about": "",
+    "source": "",
+    "repo": ""
   },
   {
     "slug": "agar",
@@ -287,7 +350,10 @@
     "engine": "yue2",
     "stage": "to write",
     "picked": null,
-    "version": 0
+    "version": 0,
+    "about": "",
+    "source": "",
+    "repo": ""
   },
   {
     "slug": "hands-on-ai",
@@ -300,7 +366,10 @@
     "engine": "yue2",
     "stage": "to write",
     "picked": null,
-    "version": 0
+    "version": 0,
+    "about": "",
+    "source": "",
+    "repo": ""
   },
   {
     "slug": "hands-on-security",
@@ -313,7 +382,10 @@
     "engine": "yue2",
     "stage": "to write",
     "picked": null,
-    "version": 0
+    "version": 0,
+    "about": "",
+    "source": "",
+    "repo": ""
   },
   {
     "slug": "hands-on-algorithms",
@@ -326,7 +398,10 @@
     "engine": "yue2",
     "stage": "to write",
     "picked": null,
-    "version": 0
+    "version": 0,
+    "about": "",
+    "source": "",
+    "repo": ""
   },
   {
     "slug": "hands-on-ca",
@@ -339,7 +414,10 @@
     "engine": "yue2",
     "stage": "to write",
     "picked": null,
-    "version": 0
+    "version": 0,
+    "about": "",
+    "source": "",
+    "repo": ""
   },
   {
     "slug": "deep-six-soundings",
@@ -352,7 +430,10 @@
     "engine": "yue2",
     "stage": "to write",
     "picked": null,
-    "version": 0
+    "version": 0,
+    "about": "",
+    "source": "",
+    "repo": ""
   },
   {
     "slug": "deep-six-downclimb",
@@ -365,7 +446,10 @@
     "engine": "yue2",
     "stage": "to write",
     "picked": null,
-    "version": 0
+    "version": 0,
+    "about": "",
+    "source": "",
+    "repo": ""
   },
   {
     "slug": "deep-six-undercut",
@@ -378,7 +462,10 @@
     "engine": "yue2",
     "stage": "to write",
     "picked": null,
-    "version": 0
+    "version": 0,
+    "about": "",
+    "source": "",
+    "repo": ""
   },
   {
     "slug": "deep-six-piton",
@@ -391,7 +478,10 @@
     "engine": "yue2",
     "stage": "to write",
     "picked": null,
-    "version": 0
+    "version": 0,
+    "about": "",
+    "source": "",
+    "repo": ""
   },
   {
     "slug": "deep-six-rail-ghost",
@@ -404,7 +494,10 @@
     "engine": "yue2",
     "stage": "to write",
     "picked": null,
-    "version": 0
+    "version": 0,
+    "about": "",
+    "source": "",
+    "repo": ""
   },
   {
     "slug": "deep-six-cloudbase",
@@ -417,7 +510,10 @@
     "engine": "yue2",
     "stage": "to write",
     "picked": null,
-    "version": 0
+    "version": 0,
+    "about": "",
+    "source": "",
+    "repo": ""
   },
   {
     "slug": "long-haul",
@@ -430,7 +526,10 @@
     "engine": "yue2",
     "stage": "to write",
     "picked": null,
-    "version": 0
+    "version": 0,
+    "about": "",
+    "source": "",
+    "repo": ""
   },
   {
     "slug": "twenty-seven-fields",
@@ -443,7 +542,10 @@
     "engine": "yue2",
     "stage": "to write",
     "picked": null,
-    "version": 0
+    "version": 0,
+    "about": "",
+    "source": "",
+    "repo": ""
   },
   {
     "slug": "mind-the-walls",
@@ -456,6 +558,9 @@
     "engine": "yue2",
     "stage": "to write",
     "picked": null,
-    "version": 0
+    "version": 0,
+    "about": "",
+    "source": "",
+    "repo": ""
   }
 ]
