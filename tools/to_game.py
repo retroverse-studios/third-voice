@@ -20,12 +20,17 @@ START, END = "<!-- third-voice:song -->", "<!-- /third-voice:song -->"
 # Where each page takes the section, and how its own sections are written.
 PAGES = {
     "last-spur": dict(before='<section id="made">', over="Third Voice · A song for the Basin",
-                      h2="The Song", wrap="", go="btn primary"),
+                      h2="The Song", wrap="", go="btn primary",
+                      cta_after='>Gazetteer (Lore)</a>', cta="Listen to the Song"),
     "wake-diver": dict(before='<section id="log">', over="Third Voice · A song for the chart",
-                       h2="The song", wrap="buttons", go="btn primary"),
-    "county-seat": dict(before='<section id="made"', over="", h2="The song", wrap="buttons", go="btn go"),
+                       h2="The song", wrap="buttons", go="btn primary",
+                       cta_after='<a class="btn" href="#chart">See the chart</a>'),
+    "county-seat": dict(before='<section id="made"', over="", h2="The song", wrap="buttons", go="btn go",
+                        cta_after='<a class="btn" href="county-seat.bin" download>Download the ROM</a>\n      <a class="btn" href="manual.html">The manual</a>'),
     "lot-and-block": dict(before='<section>\n  <div class="sheet">\n    <h2>How it is made</h2>',
-                          over="", h2="The song", wrap="", go="btn go", sheet=True),
+                          over="", h2="The song", wrap="", go="btn go", sheet=True,
+                          cta_after='<p class="lede">A city-building game for the Atari 2600. Found a town on empty land and grow it one lot at a time.</p>',
+                          cta_block=True),
 }
 
 slug = sys.argv[1]
@@ -66,6 +71,19 @@ if START in text:
 else:
     assert text.count(page["before"]) == 1, f"{index}: anchor not found once"
     text = text.replace(page["before"], section + page["before"])
+# A button at the top of the page that jumps to the song.
+CTA_START, CTA_END = "<!-- third-voice:cta -->", "<!-- /third-voice:cta -->"
+button = f'<a class="btn" href="#song">{page.get("cta", "Listen to the song")}</a>'
+if page.get("cta_block"):
+    button = f'<p style="margin-top:1.2rem">{button}</p>'
+cta = f"{CTA_START}{button}{CTA_END}"
+if CTA_START in text:
+    text = re.sub(re.escape(CTA_START) + ".*?" + re.escape(CTA_END), lambda m: cta, text, flags=re.S)
+else:
+    after = page["cta_after"]
+    assert text.count(after) == 1, f"{index}: button anchor not found once"
+    indent = "\n    " if page.get("cta_block") else "\n      "
+    text = text.replace(after, after + indent + cta)
 index.write_text(text)
 
 ai = game / "AI-USE.md"
