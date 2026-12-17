@@ -9,6 +9,8 @@
 
 More than one model was used. The music model's weights are licensed for non-commercial use, and the songs are free.
 
+[`MAKING-OF.md`](MAKING-OF.md) describes each step and the software used.
+
 There is no cover art and no album page yet. They will be listed here when they exist.
 
 ## What Michael did

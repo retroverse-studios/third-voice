@@ -44,3 +44,5 @@ Raw notes for a later account of how this was made.
 ## 2026-12-18: the picks
 
 He listened to all twelve on the local page and picked take 2 of Pole Ten, Going Down at First Light and Count Them Up, and take 1 of Give Them a Reason. These are version 1 of each, in `songs/`, with the title, album, licence and lyrics written into the MP3.
+
+**A making-of.** He asked for the process to be written down: the software, how the lyrics were made, the takes. `MAKING-OF.md` is the account for readers and grows with each song; this journal stays as the raw notes. Each game's page is to get one line that links to it. The music model is described there without its name, by the rule in the studio's CLAUDE.md.

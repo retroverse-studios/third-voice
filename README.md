@@ -22,7 +22,8 @@ They are music to listen to, free to download with their lyrics. They are not in
 | [`tools/check_words.py`](tools/check_words.py) | Transcribes a take and compares it with the lyrics |
 | [`tools/pick.py`](tools/pick.py) | Makes a take the released version of its song, in `songs/` |
 | [`tools/listen.py`](tools/listen.py) | Makes a local page with every take beside its lyrics, for picking |
-| [`JOURNAL.md`](JOURNAL.md) | How the project came to be as it is |
+| [`MAKING-OF.md`](MAKING-OF.md) | How the songs are made: the steps, the software, the takes and what was chosen |
+| [`JOURNAL.md`](JOURNAL.md) | Day-by-day notes behind the making-of |
 
 ## Who made this, and how
 
