@@ -1,6 +1,6 @@
 # How the songs are made
 
-Each song starts from a game's own documents, is sung several times by a music model on my own server, and is released only after I have listened to every take and chosen one. This page describes the steps, the software and what was tried, and grows as songs are added. The day-by-day notes are in [`JOURNAL.md`](JOURNAL.md).
+Each song starts from a game's own documents, is sung several times by a music model on my own server, and is released only after I have listened to every take and chosen one. This page describes the steps, the software and what was tried, and grows as songs are added. The day-by-day notes are in [the journal](JOURNAL.md).
 
 ## The steps
 
@@ -10,7 +10,7 @@ Each song starts from a game's own documents, is sung several times by a music m
 4. **A word check.** [`tools/check_words.py`](tools/check_words.py) transcribes each take and compares what was sung with what was written. It prints the share of words it heard and the lines where it heard fewer than half. It mishears singing too, so it only says where to listen.
 5. **Picking.** [`tools/listen.py`](tools/listen.py) makes a page on my own computer with every take beside its lyrics. I listen and choose one take of each song.
 6. **Release.** [`tools/pick.py`](tools/pick.py) copies the chosen take to [`songs/`](songs/), writes the title, album, licence and lyrics into the MP3, and writes the lyrics beside it as plain text. That is version 1. A new version replaces it, and git keeps every earlier one.
-7. **The pages.** [`tools/to_game.py`](tools/to_game.py) copies the song to its game's own page, with a player, the download and the lyrics, and adds a note on the song to the game's `AI-USE.md`. [`tools/site.py`](tools/site.py) rebuilds [the album page](https://third-voice.retroverse.studio/), which lists every released song.
+7. **The pages.** [`tools/to_game.py`](tools/to_game.py) copies the song to its game's own page, with a player, the download and the lyrics, and adds a note on the song to the game's `AI-USE.md`. Where the game's site makes pages from its documents with the [landing kit](https://github.com/retroverse-studios/landing-kit), the lyrics become a page of that site, in its own look; elsewhere they are a plain text file. [`tools/site.py`](tools/site.py) rebuilds [the album page](https://third-voice.retroverse.studio/), which lists every released song.
 
 Takes that were not chosen stay on my computer. They are not in this repository.
 

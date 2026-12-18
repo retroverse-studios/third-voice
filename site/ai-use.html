@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How AI was used to make Third Voice · Third Voice</title>
+<meta name="description" content="More than one model was used. The music model's weights are licensed for non-commercial use, and the songs are free.">
+<meta property="og:title" content="How AI was used to make Third Voice · Third Voice">
+<meta property="og:type" content="article">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page-ai-use">
+<div class="stripe"></div>
+<nav><div class="wrap"><a class="mark" href="./">THIRD VOICE</a><span class="links">
+  <a href="./#songs">Songs</a><a href="making-of.html">How they are made</a><a href="journal.html">Journal</a><a href="https://github.com/retroverse-studios/third-voice">GitHub</a></span></div></nav>
+<main>
+<header class="doc-head"><div class="wrap">
+  <p class="over">THIRD VOICE · <a href="./">ALL THE SONGS</a></p>
+  <h1>How AI was used to make Third Voice</h1>
+  
+</div></header>
+<div class="wrap doc-wrap">
+  
+  <article class="doc">
+<h2 id="what-generative-ai-models-did">What generative AI models did</h2>
+<ul>
+<li><strong>Lyrics:</strong> drafted the words, from the manuals, books and comics of the games.</li>
+<li><strong>Music and singing:</strong> a generative music model makes each recording from the lyrics and a short description of the style. No person sings or plays on them.</li>
+<li><strong>Code:</strong> wrote the tools in <a href="https://github.com/retroverse-studios/third-voice/tree/main/tools"><code>tools/</code></a>.</li>
+<li><strong>Text:</strong> wrote the documents.</li>
+</ul>
+<p>More than one model was used. The music model's weights are licensed for non-commercial use, and the songs are free.</p>
+<p><a href="making-of.html"><code>MAKING-OF.md</code></a> describes each step and the software used.</p>
+<ul>
+<li><strong>Site:</strong> wrote the album page and the song section on each game's page. The pictures of the games are frames from the cartridges, taken from <a href="https://2600.retroverse.studio/">RetroVerse 2600</a>.</li>
+</ul>
+<p>There is no cover art yet.</p>
+<h2 id="what-michael-did">What Michael did</h2>
+<p>Michael Borck had the idea of a song for each game, with its lyrics, gathered into an album. He chose the music model and decided that the songs are for listening, separate from the sound in the cartridges, and that they are free. He directs the work, and a song is released only when he has listened to it and approved it.</p>
+<h2 id="what-ai-did-not-make">What AI did not make</h2>
+<p>The Python language and the open-source libraries the tools use were written by people. The games' own pages credit the earlier games and tools they learn from.</p>
+<h2 id="how-the-work-is-checked">How the work is checked</h2>
+<ul>
+<li>Michael Borck picks each song by listening to its takes. Each song so far had three, and he chose one.</li>
+<li>A program transcribes each take and compares it with the lyrics, to find lines that were sung wrongly. It can mishear, so it only says where to listen.</li>
+<li>I check the work by listening to it. I do not review the code line by line.</li>
+</ul>
+<p>Mistakes may remain. If you find one, please <a href="https://github.com/retroverse-studios/third-voice/issues">open an issue</a> or send a pull request.</p>
+<h2 id="the-project-history">The project history</h2>
+<p>Commits made with a model's help carry a co-author line.</p>
+
+  </article>
+</div>
+</main>
+<footer><div class="wrap prose">
+  <p>Made with the help of generative AI models: <a href="ai-use.html">how</a>. Songs, lyrics and documents under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>, code under MIT. Michael Borck · <a href="https://retroverse.studio/">RetroVerse Studios</a></p>
+  <p>This page is made from <code>AI-USE.md</code> in the <a href="https://github.com/retroverse-studios/third-voice">repository</a>.</p>
+</div></footer>
+</body>
+</html>

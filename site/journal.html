@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Journal · Third Voice</title>
+<meta name="description" content="Raw notes for a later account of how this was made.">
+<meta property="og:title" content="Journal · Third Voice">
+<meta property="og:type" content="article">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page-journal">
+<div class="stripe"></div>
+<nav><div class="wrap"><a class="mark" href="./">THIRD VOICE</a><span class="links">
+  <a href="./#songs">Songs</a><a href="making-of.html">How they are made</a><a href="journal.html">Journal</a><a href="https://github.com/retroverse-studios/third-voice">GitHub</a></span></div></nav>
+<main>
+<header class="doc-head"><div class="wrap">
+  <p class="over">THIRD VOICE · <a href="./">ALL THE SONGS</a></p>
+  <h1>Journal</h1>
+  
+</div></header>
+<div class="wrap doc-wrap has-toc">
+  <nav class="toc" aria-label="Contents"><ol><li class="l2"><a href="#2026-12-17-the-idea-and-four-lyrics">2026-12-17: the idea, and four lyrics</a></li><li class="l2"><a href="#2026-12-18-the-picks">2026-12-18: the picks</a></li></ol></nav>
+  <article class="doc">
+<p>Raw notes for a later account of how this was made.</p>
+<h2 id="2026-12-17-the-idea-and-four-lyrics">2026-12-17: the idea, and four lyrics</h2>
+<p><strong>What Michael asked.</strong> A downloadable song for each Atari game, with lyrics, in a style that suits the game, made with his own tool Canturía and the YuE2 model. The songs go on each game's landing page. Then an album of some kind, as a project of its own: volumes, a playlist, or one searchable page? Should it link to the songs or keep copies, so that it has the history? Is cover art fun, or going too far?</p>
+<p><strong>What came back.</strong> Keep the masters and every released version here and copy the current one to the game's page. One searchable page, grouped into volumes, with a painted cover for each volume. Skip Title Cart and the Combat and Berzerk hacks, which leaves 35 songs. Start with four games.</p>
+<p><strong>What he decided.</strong></p>
+<ul>
+<li>For fun and free: no Spotify and no paid bundles. That allows YuE2, whose weights are for non-commercial use.</li>
+<li>Music to listen to, not music for the cartridges. Using a game's own music as a starting point was raised and left out of the first pass.</li>
+<li>The name Third Voice, from the 2600's two sound channels. <em>B-Sides</em> was the other suggestion.</li>
+</ul>
+<p><strong>What changed on the way.</strong></p>
+<ul>
+<li>The first plan had three takes of every song. He asked why. Takes differ in tune and voice, so it is a choice by ear, but three before he has seen the words is waste. Now it is one take each, and more only for a song that needs them.</li>
+<li>The Canturía installed on his machine was 0.3.0, too old to have YuE2. It is now 0.5.0.</li>
+<li>The model opened Canturía's web page to see which engines the server had. He asked why, when there is a command line. The command line is used for the songs.</li>
+<li>A line in the Last Spur lyrics called Silas Mercer a dead man. The game only says he is missing, so it became "the surveyor's charts".</li>
+</ul>
+<p><strong>Where the first four lyrics come from.</strong></p>
+<table>
+<thead>
+<tr>
+<th>Song</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pole Ten (Last Spur)</td>
+<td>Clara Vance's ledger: a dead telegraph line that clicks</td>
+</tr>
+<tr>
+<td>Going Down at First Light (Wake Diver)</td>
+<td>Calder's chart: one verse for each wreck, and her rule for it</td>
+</tr>
+<tr>
+<td>Count Them Up (County Seat)</td>
+<td>The box comic, <em>The Count</em></td>
+</tr>
+<tr>
+<td>Give Them a Reason (Lot &amp; Block)</td>
+<td>The rule that people build if the town gives them a reason</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The first takes.</strong> Three of each song, after he said he was happy to pick one of three. Each ran through to its end. The word check, with a transcriber that also mishears singing:</p>
+<table>
+<thead>
+<tr>
+<th>Song</th>
+<th>Take 1</th>
+<th>Take 2</th>
+<th>Take 3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pole Ten</td>
+<td>3:38, 89%</td>
+<td>3:30, 96%</td>
+<td>3:27, 94%</td>
+</tr>
+<tr>
+<td>Going Down at First Light</td>
+<td>2:38, 84%</td>
+<td>3:11, 88%</td>
+<td>3:00, 63%</td>
+</tr>
+<tr>
+<td>Count Them Up</td>
+<td>2:08, 98%</td>
+<td>2:10, 91%</td>
+<td>2:36, 94%</td>
+</tr>
+<tr>
+<td>Give Them a Reason</td>
+<td>3:22, 92%</td>
+<td>3:50, 97%</td>
+<td>3:18, 95%</td>
+</tr>
+</tbody>
+</table>
+<p>"A light that stays on" was heard as "a life" in all three takes of Give Them a Reason, and "Haul away down" was never heard cleanly in the shanty. Those may be lines to rewrite.</p>
+<h2 id="2026-12-18-the-picks">2026-12-18: the picks</h2>
+<p>He listened to all twelve on the local page and picked take 2 of Pole Ten, Going Down at First Light and Count Them Up, and take 1 of Give Them a Reason. These are version 1 of each, in <code>songs/</code>, with the title, album, licence and lyrics written into the MP3.</p>
+<p><strong>A making-of.</strong> He asked for the process to be written down: the software, how the lyrics were made, the takes. <code>MAKING-OF.md</code> is the account for readers and grows with each song; this journal stays as the raw notes. Each game's page is to get one line that links to it. The music model is described there without its name, by the rule in the studio's CLAUDE.md.</p>
+<p><strong>Published.</strong> He asked for the project on GitHub, public, with the songs on the game pages and a landing page at third-voice.retroverse.studio (he had already pointed the name at GitHub). The album page is one page, built from <code>songs.json</code>: a section per volume, a frame from each game beside its song, a button that plays them all in order, and the 31 songs still to come. Each game's page got a "The song" section before its "How it is made" part, written in that page's own style, and its <code>AI-USE.md</code> a short section on the song. The pages were checked from screenshots at desktop and phone widths; the phone layout first ran off the right edge and was fixed.</p>
+<p><strong>A button at the top.</strong> He asked whether each game page should have a call to action for the song, as it does for play, the manual and the ROM, since the pages are long. Each page now has a "Listen to the song" button with the others that jumps to the song section. Lot &amp; Block's opening has no buttons, so it got this one alone.</p>
+<p><strong>The rest of the songs.</strong> He asked for the next batch, or all of them if the process is sound, while he was out. The lyrics for the other 31 were drafted in four groups (Vol. 1, Vol. 2, Vol. 3 with the three unfinished games, and the Deep Six as a song cycle), each from the same brief: the game's own documents only, no spoilers, no invented facts, short singable lines, and words that are not easily misheard. Each lyric is reviewed before it is sung.</p>
+<p><strong>Documents on the site.</strong> The making-of, this journal and the AI statement are now pages of third-voice.retroverse.studio, made from the markdown with the landing kit, in the album's look. The album page's styles moved to <code>site/style.css</code> so all the pages share them. The song sections on the game pages now link to the making-of page, not to the markdown on GitHub.</p>
+<p><strong>Lyrics pages.</strong> On a game whose site uses the landing kit, <code>to_game.py</code> writes <code>LYRICS.md</code> in the game's repository (the title, the game, then each part under a label), adds it to the kit's list and builds <code>lyrics.html</code>. Only Last Spur uses the kit so far, so it has the first lyrics page. The other three keep the plain text file until their sites move to the kit.</p>
+
+  </article>
+</div>
+</main>
+<footer><div class="wrap prose">
+  <p>Made with the help of generative AI models: <a href="ai-use.html">how</a>. Songs, lyrics and documents under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>, code under MIT. Michael Borck · <a href="https://retroverse.studio/">RetroVerse Studios</a></p>
+  <p>This page is made from <code>JOURNAL.md</code> in the <a href="https://github.com/retroverse-studios/third-voice">repository</a>.</p>
+</div></footer>
+</body>
+</html>

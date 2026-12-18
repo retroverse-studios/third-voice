@@ -1,19 +1,26 @@
 """Put a song on its game's page: python3 tools/to_game.py last-spur
 
-Copies the released MP3 and lyrics into ../<repo>/site/song/, writes a section
-for the song into ../<repo>/site/index.html between two marker comments (so a
-new version replaces it), and adds a section on the song to ../<repo>/AI-USE.md.
-Commit and push the game's repository afterwards.
+Copies the released MP3 into ../<repo>/site/song/, writes a section for the
+song into ../<repo>/site/index.html between two marker comments (so a new
+version replaces it), and adds a section on the song to ../<repo>/AI-USE.md.
+
+The lyrics: if the game's site is built with the landing kit (it has
+pages/pages.json), writes ../<repo>/LYRICS.md from lyrics/<slug>.txt and
+songs.json, lists it in pages.json, runs ../landing-kit/pages.mjs, and links
+the song section to lyrics.html. Otherwise the plain .txt goes beside the MP3.
+Run `node ../landing-kit/pages.mjs check` in the game's repository, then
+commit and push it.
 """
 import html
 import json
 import re
 import shutil
+import subprocess
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-MAKING_OF = "https://github.com/retroverse-studios/third-voice/blob/main/MAKING-OF.md"
+MAKING_OF = "https://third-voice.retroverse.studio/making-of.html"
 ALBUM = "https://third-voice.retroverse.studio/"
 START, END = "<!-- third-voice:song -->", "<!-- /third-voice:song -->"
 
@@ -45,13 +52,18 @@ if dest.exists():
     shutil.rmtree(dest)
 dest.mkdir(parents=True)
 shutil.copy2(mp3, dest / mp3.name)
-shutil.copy2(txt, dest / txt.name)
+kit = (game / "pages" / "pages.json").exists()
+if kit:
+    lyrics_href = "lyrics.html"
+else:
+    shutil.copy2(txt, dest / txt.name)
+    lyrics_href = f"song/{txt.name}"
 
 title = html.escape(song["title"], quote=False)
 size = f"{mp3.stat().st_size / 1e6:.1f} MB"
 words = txt.read_text().split("\n\n", 1)[1].rsplit("\n\nWords and music", 1)[0].strip()
 buttons = (f'<a class="{page["go"]}" href="song/{mp3.name}" download>Download the MP3 <small>{size}</small></a>\n'
-           f'    <a class="btn" href="song/{txt.name}">The lyrics</a>')
+           f'    <a class="btn" href="{lyrics_href}">The lyrics</a>')
 buttons = f'<div class="buttons">\n    {buttons}\n  </div>' if page["wrap"] else f"<p>{buttons}</p>"
 over = f'<p class="over">{page["over"]}</p>\n  ' if page["over"] else ""
 body = f"""{over}<h2>{page['h2']}</h2>
@@ -98,4 +110,41 @@ else:
     anchor = next(h for h in ("## What AI did not make", "## What was not done with AI") if h in text)
     text = text.replace(anchor, note + anchor, 1)
 ai.write_text(text)
+
+
+def lyrics_markdown():
+    """The lyrics as a document: title, the game, then each part under a label."""
+    site = f"https://{(game / 'site' / 'CNAME').read_text().strip()}/"
+    out = [f"# {song['title']}", "",
+           f"A song for [{song['game']}]({site}), {song['genre']}. {song['about']} "
+           "It is a song to listen to, not music from the cartridge.", "",
+           f"[Listen, or download the MP3]({site}#song)", ""]
+    for part in (ROOT / "lyrics" / f"{slug}.txt").read_text().strip().split("\n\n"):
+        lines = part.strip().splitlines()
+        if lines[0].startswith("[") and lines[0].endswith("]"):
+            out += [f"**{lines[0][1:-1]}**", ""]
+            lines = lines[1:]
+        if lines:
+            out += [" \\\n".join(lines), ""]
+    out += ["---", "",
+            f"Version {song['version']}. Words and music made with generative AI models, and picked by ear "
+            f"by Michael Borck from three takes. [How the song was made]({MAKING_OF}) · "
+            f"[A song for every game, on Third Voice]({ALBUM}) · "
+            "[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)", ""]
+    return "\n".join(out)
+
+
+if kit:
+    (game / "LYRICS.md").write_text(lyrics_markdown())
+    conf_path = game / "pages" / "pages.json"
+    conf = conf_path.read_text()
+    if '"LYRICS.md"' not in conf:
+        entry = '{ "from": "LYRICS.md", "to": "lyrics.html" }'
+        new = re.sub(r"\}(\s*)\n(\s*)\]", lambda m: f"}},\n    {entry}{m.group(1)}\n{m.group(2)}]", conf, count=1)
+        if new == conf:  # a layout the line above does not know
+            data = json.loads(conf)
+            data["pages"].append({"from": "LYRICS.md", "to": "lyrics.html"})
+            new = json.dumps(data, indent=2) + "\n"
+        conf_path.write_text(new)
+    subprocess.run(["node", str(ROOT.parent / "landing-kit" / "pages.mjs")], cwd=game, check=True)
 print(f"{slug}: {dest}, {index.name}, {ai.name}")

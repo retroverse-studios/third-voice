@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How the songs are made · Third Voice</title>
+<meta name="description" content="Each song starts from a game's own documents, is sung several times by a music model on my own server, and is released only after I have listened to every take and chosen one. This page describes…">
+<meta property="og:title" content="How the songs are made · Third Voice">
+<meta property="og:type" content="article">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page-making-of">
+<div class="stripe"></div>
+<nav><div class="wrap"><a class="mark" href="./">THIRD VOICE</a><span class="links">
+  <a href="./#songs">Songs</a><a href="making-of.html">How they are made</a><a href="journal.html">Journal</a><a href="https://github.com/retroverse-studios/third-voice">GitHub</a></span></div></nav>
+<main>
+<header class="doc-head"><div class="wrap">
+  <p class="over">THIRD VOICE · <a href="./">ALL THE SONGS</a></p>
+  <h1>How the songs are made</h1>
+  
+</div></header>
+<div class="wrap doc-wrap has-toc">
+  <nav class="toc" aria-label="Contents"><ol><li class="l2"><a href="#the-steps">The steps</a></li><li class="l2"><a href="#the-software">The software</a></li><li class="l2"><a href="#the-first-four-songs">The first four songs</a></li><li class="l2"><a href="#what-was-decided-along-the-way">What was decided along the way</a></li><li class="l2"><a href="#making-a-song-again">Making a song again</a></li></ol></nav>
+  <article class="doc">
+<p>Each song starts from a game's own documents, is sung several times by a music model on my own server, and is released only after I have listened to every take and chosen one. This page describes the steps, the software and what was tried, and grows as songs are added. The day-by-day notes are in <a href="journal.html">the journal</a>.</p>
+<h2 id="the-steps">The steps</h2>
+<ol type="1">
+<li><strong>Lyrics.</strong> A generative AI model drafts the words from what the game already says: its manual, its companion book, its comic. Each song keeps to the game's facts and leaves its mysteries alone. The words are written in sections (<code>[Verse]</code>, <code>[Chorus]</code>, <code>[Bridge]</code>) of short lines, about 20 to 30 lines a song, since the music model sings a line in roughly eight seconds.</li>
+<li><strong>Style.</strong> One line for each song: a genre and a short description of the voice and the instruments, chosen to suit the game. Both are in <a href="https://github.com/retroverse-studios/third-voice/blob/main/songs.json"><code>songs.json</code></a>.</li>
+<li><strong>Takes.</strong> <a href="https://github.com/retroverse-studios/third-voice/blob/main/tools/sing.py"><code>tools/sing.py</code></a> sends the lyrics and the style to the music model through <a href="https://github.com/michael-borck/canturia">Canturía</a>. Each run makes one more take, and the take's number is its seed, so take 2 can be made again from the same words and style. The model chooses the tune, the voice, the arrangement and the length. A take took three or four minutes to make.</li>
+<li><strong>A word check.</strong> <a href="https://github.com/retroverse-studios/third-voice/blob/main/tools/check_words.py"><code>tools/check_words.py</code></a> transcribes each take and compares what was sung with what was written. It prints the share of words it heard and the lines where it heard fewer than half. It mishears singing too, so it only says where to listen.</li>
+<li><strong>Picking.</strong> <a href="https://github.com/retroverse-studios/third-voice/blob/main/tools/listen.py"><code>tools/listen.py</code></a> makes a page on my own computer with every take beside its lyrics. I listen and choose one take of each song.</li>
+<li><strong>Release.</strong> <a href="https://github.com/retroverse-studios/third-voice/blob/main/tools/pick.py"><code>tools/pick.py</code></a> copies the chosen take to <a href="https://github.com/retroverse-studios/third-voice/tree/main/songs"><code>songs/</code></a>, writes the title, album, licence and lyrics into the MP3, and writes the lyrics beside it as plain text. That is version 1. A new version replaces it, and git keeps every earlier one.</li>
+<li><strong>The pages.</strong> <a href="https://github.com/retroverse-studios/third-voice/blob/main/tools/to_game.py"><code>tools/to_game.py</code></a> copies the song to its game's own page, with a player, the download and the lyrics, and adds a note on the song to the game's <code>AI-USE.md</code>. Where the game's site makes pages from its documents with the <a href="https://github.com/retroverse-studios/landing-kit">landing kit</a>, the lyrics become a page of that site, in its own look; elsewhere they are a plain text file. <a href="https://github.com/retroverse-studios/third-voice/blob/main/tools/site.py"><code>tools/site.py</code></a> rebuilds <a href="https://third-voice.retroverse.studio/">the album page</a>, which lists every released song.</li>
+</ol>
+<p>Takes that were not chosen stay on my computer. They are not in this repository.</p>
+<h2 id="the-software">The software</h2>
+<table>
+<thead>
+<tr>
+<th>What</th>
+<th>Used for</th>
+<th>Made by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/michael-borck/canturia">Canturía</a> 0.5.0</td>
+<td>Sends lyrics and a style to the music server and saves the song. Used from the command line</td>
+<td>Michael Borck</td>
+</tr>
+<tr>
+<td><a href="https://github.com/michael-borck/batuta">Batuta</a></td>
+<td>The song gateway on my own server, which runs the music models</td>
+<td>Michael Borck</td>
+</tr>
+<tr>
+<td>A generative music model</td>
+<td>Sings and plays each song from the lyrics and the style. Its weights are open and licensed for non-commercial use, which is one reason the songs are free</td>
+<td>Its researchers, who published it openly</td>
+</tr>
+<tr>
+<td><a href="https://github.com/SYSTRAN/faster-whisper">faster-whisper</a> 1.2.1</td>
+<td>Transcribes takes for the word check</td>
+<td>Open source</td>
+</tr>
+<tr>
+<td><a href="https://ffmpeg.org/">FFmpeg</a> 9.0.2</td>
+<td>Writes the tags into each MP3, and checks takes for long silences</td>
+<td>Open source</td>
+</tr>
+<tr>
+<td>Python</td>
+<td>Runs the tools in <a href="https://github.com/retroverse-studios/third-voice/tree/main/tools"><code>tools/</code></a></td>
+<td>Open source</td>
+</tr>
+</tbody>
+</table>
+<h2 id="the-first-four-songs">The first four songs</h2>
+<table>
+<thead>
+<tr>
+<th>Game</th>
+<th>Song</th>
+<th>Drawn from</th>
+<th>Style</th>
+<th>Takes</th>
+<th>Chosen</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Last Spur</td>
+<td>Pole Ten</td>
+<td>Clara Vance's ledger in the companion book: a telegraph line, cut three years ago, that clicks</td>
+<td>Slow western ballad, low female voice, fingerpicked guitar, pedal steel</td>
+<td>3</td>
+<td>Take 2</td>
+</tr>
+<tr>
+<td>Wake Diver</td>
+<td>Going Down at First Light</td>
+<td>Ruth Calder's chart in the manual: a verse for each wreck and her rule for it</td>
+<td>Sea shanty, a lead voice and a crew answering, concertina and fiddle</td>
+<td>3</td>
+<td>Take 2</td>
+</tr>
+<tr>
+<td>County Seat</td>
+<td>Count Them Up</td>
+<td><em>The Count</em>, the comic in the box</td>
+<td>Fast bluegrass, banjo and fiddle, a man and a woman singing</td>
+<td>3</td>
+<td>Take 2</td>
+</tr>
+<tr>
+<td>Lot &amp; Block</td>
+<td>Give Them a Reason</td>
+<td>The game's rule that people build only if the town gives them a reason</td>
+<td>1980s synth-pop, drum machine, a big chorus</td>
+<td>3</td>
+<td>Take 1</td>
+</tr>
+</tbody>
+</table>
+<p>What the word check found, as the share of written words it heard:</p>
+<table>
+<thead>
+<tr>
+<th>Song</th>
+<th>Take 1</th>
+<th>Take 2</th>
+<th>Take 3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pole Ten</td>
+<td>3:38, 89%</td>
+<td><strong>3:30, 96%</strong></td>
+<td>3:27, 94%</td>
+</tr>
+<tr>
+<td>Going Down at First Light</td>
+<td>2:38, 84%</td>
+<td><strong>3:11, 88%</strong></td>
+<td>3:00, 63%</td>
+</tr>
+<tr>
+<td>Count Them Up</td>
+<td>2:08, 98%</td>
+<td><strong>2:10, 91%</strong></td>
+<td>2:36, 94%</td>
+</tr>
+<tr>
+<td>Give Them a Reason</td>
+<td><strong>3:22, 92%</strong></td>
+<td>3:50, 97%</td>
+<td>3:18, 95%</td>
+</tr>
+</tbody>
+</table>
+<p>The chosen takes are in bold. The clearest take was not always the one chosen: words matter, but so do the tune and the voice, which only a listener can judge. Some things the check found:</p>
+<ul>
+<li>Every take of Give Them a Reason was heard as "a life that stays on" (or "stays home") where the words say "a light". The first take was chosen all the same.</li>
+<li>The shanty's answering line, "Haul away down", was never heard as written. Two takes were heard as "All the way down", which still works as a line.</li>
+<li>The third take of the shanty lost its words near the end, and was the one take that clearly failed.</li>
+</ul>
+<h2 id="what-was-decided-along-the-way">What was decided along the way</h2>
+<ul>
+<li><strong>Music to listen to, separate from the cartridges.</strong> The songs are not in the games, and the first songs do not borrow from the games' own tunes.</li>
+<li><strong>Free, for fun.</strong> No streaming services and no paid bundles. That also suits the music model's non-commercial licence.</li>
+<li><strong>Three takes, then a choice.</strong> The first plan made three takes of every song before the words had been read. That was changed to one take first, then back to three once the words were settled and I said I was happy to choose one of three.</li>
+<li><strong>The command line, not a web page.</strong> Canturía has both. The songs are made from the command line, so each step can be run again.</li>
+<li><strong>Facts from the games, nothing invented that matters.</strong> A draft line called Last Spur's missing surveyor a dead man. The game only says he is missing, so it became "the surveyor's charts".</li>
+</ul>
+<h2 id="making-a-song-again">Making a song again</h2>
+<div class="sourceCode" id="cb1"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> tools/sing.py last-spur        <span class="co"># one more take, in takes/last-spur/</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> tools/check_words.py takes/last-spur/<span class="pp">*</span>.mp3</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> tools/listen.py                <span class="co"># then open takes/listen.html</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> tools/pick.py last-spur 2      <span class="co"># make take 2 the released version</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> tools/tracks.py                <span class="co"># update TRACKS.md</span></span></code></pre></div>
+<p>Canturía reads its server from <code>~/.canturia.yaml</code>. A music model gives a different take on a different server or a later version, even from the same seed.</p>
+
+  </article>
+</div>
+</main>
+<footer><div class="wrap prose">
+  <p>Made with the help of generative AI models: <a href="ai-use.html">how</a>. Songs, lyrics and documents under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>, code under MIT. Michael Borck · <a href="https://retroverse.studio/">RetroVerse Studios</a></p>
+  <p>This page is made from <code>MAKING-OF.md</code> in the <a href="https://github.com/retroverse-studios/third-voice">repository</a>.</p>
+</div></footer>
+</body>
+</html>

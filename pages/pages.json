@@ -1,0 +1,8 @@
+{
+  "repo": "https://github.com/retroverse-studios/third-voice",
+  "pages": [
+    { "from": "MAKING-OF.md", "to": "making-of.html", "toc": 2 },
+    { "from": "JOURNAL.md", "to": "journal.html", "toc": 2 },
+    { "from": "AI-USE.md", "to": "ai-use.html" }
+  ]
+}

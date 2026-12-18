@@ -1,17 +1,90 @@
 """Write site/index.html, the album page, from songs.json and songs/.
 
 Songs at the "on game page" or "in album" stage are listed with a player;
-the rest are listed as still to come. To look at it locally, copy songs/ to
-site/songs/ (the Pages workflow does that when it publishes).
+the rest are listed as still to come. Also writes site/style.css, which the
+document pages share (pages/template.html; build them with
+node ../landing-kit/pages.mjs), and copies songs/ to site/songs/ to look at
+the site locally.
 """
 import html
 import json
+import shutil
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 REPO = "https://github.com/retroverse-studios/third-voice"
 VOLUMES = {"Adventures and Arcade": "Vol. 1", "Towns and Keepers": "Vol. 2", "Life and Labs": "Vol. 3"}
 LIVE = {"on game page", "in album"}
+CSS = """:root { --bg:#0b0b0e; --surface:#18181f; --text:#ecebe4; --muted:#a3a2ac; --line:#2b2b36;
+  --yellow:#fcfc54; --blue:#75b5ef; --orange:#f0a040; --green:#6ccf6c;
+  --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  --display:"Avenir Next Condensed","Futura Condensed ExtraBold","Arial Narrow","Roboto Condensed",Impact,sans-serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:17px/1.6 var(--sans); }
+a { color:var(--blue); } a:hover { color:var(--yellow); }
+.wrap { max-width:1000px; margin:0 auto; padding:0 24px; }
+.stripe { height:6px; background:linear-gradient(90deg,var(--blue) 0 33%,var(--green) 33% 66%,var(--yellow) 66%); }
+nav { border-bottom:1px solid var(--line); }
+nav .wrap { display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; min-height:56px; }
+.mark { font:700 18px var(--mono); color:var(--yellow); text-decoration:none; }
+nav .links a { color:var(--muted); text-decoration:none; margin-left:20px; font-size:15px; }
+nav .links a:hover { color:var(--text); }
+header { padding:56px 0 40px; border-bottom:1px solid var(--line); }
+h1 { font:800 clamp(3rem,9vw,5.5rem)/0.95 var(--display); margin:0 0 18px; letter-spacing:.01em; }
+.bars { display:inline-flex; gap:8px; align-items:flex-end; height:.8em; margin-left:.2em; }
+.bars i { display:block; width:.22em; }
+.lede { font-size:1.25rem; max-width:40rem; color:var(--text); margin:0 0 12px; }
+.sub { color:var(--muted); max-width:40rem; margin:0 0 24px; }
+.btn { display:inline-block; font:700 1rem/1 var(--sans); padding:.75rem 1.2rem; border:2px solid var(--yellow);
+  background:var(--yellow); color:#141400; border-radius:4px; cursor:pointer; text-decoration:none; }
+.btn:hover { background:transparent; color:var(--yellow); }
+h2 { font:800 2rem/1.1 var(--display); margin:48px 0 8px; }
+.song { display:grid; grid-template-columns:minmax(0,300px) 1fr; gap:28px; padding:28px 0; border-bottom:1px solid var(--line); }
+.song img { width:100%; height:auto; display:block; border:1px solid var(--line); image-rendering:pixelated; }
+.song h3 { font:800 1.7rem/1.1 var(--display); margin:0 0 4px; }
+.song p { margin:0 0 10px; }
+.num { font:700 .9rem var(--mono); color:var(--yellow); margin:0 0 4px !important; }
+.game, .links { color:var(--muted); font-size:.95rem; }
+audio { width:100%; max-width:34rem; display:block; margin:12px 0; }
+.playing h3 { color:var(--yellow); }
+summary { cursor:pointer; color:var(--muted); }
+.words { white-space:pre-line; margin-top:10px !important; }
+.prose { max-width:44rem; }
+footer { border-top:1px solid var(--line); margin-top:56px; padding:28px 0 48px; color:var(--muted); font-size:.95rem; }
+@media (max-width:640px) { .song { grid-template-columns:minmax(0,1fr); gap:14px; } nav .links { display:flex; flex-wrap:wrap; gap:4px 16px; } nav .links a { margin:0; } }
+
+/* Document pages, made from the markdown by ../landing-kit/pages.mjs */
+.doc-head { padding:44px 0 28px; border-bottom:1px solid var(--line); }
+.doc-head .over { font:700 .85rem var(--mono); color:var(--yellow); margin:0 0 8px; letter-spacing:.04em; }
+.doc-head h1 { font-size:clamp(2.4rem,7vw,4rem); margin:0; }
+.doc-wrap { padding-top:28px; }
+.doc-wrap.has-toc { display:grid; grid-template-columns:minmax(0,220px) minmax(0,1fr); gap:40px; }
+.toc { position:sticky; top:16px; align-self:start; font-size:.92rem; }
+.toc ol { list-style:none; margin:0; padding:0; border-left:3px solid var(--line); }
+.toc li { margin:0 0 6px; padding-left:12px; }
+.toc li.l3 { padding-left:24px; font-size:.88rem; }
+.toc a { color:var(--muted); text-decoration:none; } .toc a:hover { color:var(--yellow); }
+.doc { max-width:44rem; min-width:0; }
+.doc h2 { font-size:1.8rem; margin:40px 0 10px; } .doc h2:first-child { margin-top:0; }
+.doc h3 { font:800 1.35rem/1.2 var(--display); margin:28px 0 8px; }
+.doc code { font:.9em var(--mono); background:var(--surface); padding:.1em .3em; border-radius:3px; }
+.doc pre { background:var(--surface); border:1px solid var(--line); padding:14px; overflow-x:auto; }
+.doc pre code { background:none; padding:0; }
+.doc table { border-collapse:collapse; display:block; overflow-x:auto; margin:16px 0; font-size:.95rem; }
+.doc th, .doc td { border:1px solid var(--line); padding:6px 10px; text-align:left; vertical-align:top; }
+.doc th { background:var(--surface); }
+.doc li { margin:0 0 6px; }
+.doc blockquote { margin:16px 0; padding:4px 16px; border-left:3px solid var(--yellow); color:var(--muted); }
+.pdf { display:inline-block; margin-top:16px; }
+@media (max-width:760px) { .doc-wrap.has-toc { display:block; } .toc { position:static; margin-bottom:24px; } }
+@media print {
+  body { background:#fff; color:#000; font-size:11pt; } a { color:#000; }
+  .stripe, nav, .toc, .pdf, footer { display:none; }
+  .doc-head, .doc th, .doc code, .doc pre { background:none; border-color:#999; }
+  .doc-head .over { color:#555; }
+}
+"""
 e = lambda s: html.escape(s, quote=False)
 a = lambda s: html.escape(s, quote=True)
 
@@ -62,46 +135,7 @@ page = f"""<!DOCTYPE html>
 <meta property="og:description" content="Free songs with lyrics, one for each of RetroVerse Studios' Atari 2600 games.">
 <meta property="og:image" content="https://third-voice.retroverse.studio/img/last-spur.png">
 <link rel="icon" href="favicon.svg">
-<style>
-:root {{ --bg:#0b0b0e; --surface:#18181f; --text:#ecebe4; --muted:#a3a2ac; --line:#2b2b36;
-  --yellow:#fcfc54; --blue:#75b5ef; --orange:#f0a040; --green:#6ccf6c;
-  --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
-  --display:"Avenir Next Condensed","Futura Condensed ExtraBold","Arial Narrow","Roboto Condensed",Impact,sans-serif;
-  --sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }}
-* {{ box-sizing:border-box; }}
-body {{ margin:0; background:var(--bg); color:var(--text); font:17px/1.6 var(--sans); }}
-a {{ color:var(--blue); }} a:hover {{ color:var(--yellow); }}
-.wrap {{ max-width:1000px; margin:0 auto; padding:0 24px; }}
-.stripe {{ height:6px; background:linear-gradient(90deg,var(--blue) 0 33%,var(--green) 33% 66%,var(--yellow) 66%); }}
-nav {{ border-bottom:1px solid var(--line); }}
-nav .wrap {{ display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; min-height:56px; }}
-.mark {{ font:700 18px var(--mono); color:var(--yellow); text-decoration:none; }}
-nav .links a {{ color:var(--muted); text-decoration:none; margin-left:20px; font-size:15px; }}
-nav .links a:hover {{ color:var(--text); }}
-header {{ padding:56px 0 40px; border-bottom:1px solid var(--line); }}
-h1 {{ font:800 clamp(3rem,9vw,5.5rem)/0.95 var(--display); margin:0 0 18px; letter-spacing:.01em; }}
-.bars {{ display:inline-flex; gap:8px; align-items:flex-end; height:.8em; margin-left:.2em; }}
-.bars i {{ display:block; width:.22em; }}
-.lede {{ font-size:1.25rem; max-width:40rem; color:var(--text); margin:0 0 12px; }}
-.sub {{ color:var(--muted); max-width:40rem; margin:0 0 24px; }}
-.btn {{ display:inline-block; font:700 1rem/1 var(--sans); padding:.75rem 1.2rem; border:2px solid var(--yellow);
-  background:var(--yellow); color:#141400; border-radius:4px; cursor:pointer; text-decoration:none; }}
-.btn:hover {{ background:transparent; color:var(--yellow); }}
-h2 {{ font:800 2rem/1.1 var(--display); margin:48px 0 8px; }}
-.song {{ display:grid; grid-template-columns:minmax(0,300px) 1fr; gap:28px; padding:28px 0; border-bottom:1px solid var(--line); }}
-.song img {{ width:100%; height:auto; display:block; border:1px solid var(--line); image-rendering:pixelated; }}
-.song h3 {{ font:800 1.7rem/1.1 var(--display); margin:0 0 4px; }}
-.song p {{ margin:0 0 10px; }}
-.num {{ font:700 .9rem var(--mono); color:var(--yellow); margin:0 0 4px !important; }}
-.game, .links {{ color:var(--muted); font-size:.95rem; }}
-audio {{ width:100%; max-width:34rem; display:block; margin:12px 0; }}
-.playing h3 {{ color:var(--yellow); }}
-summary {{ cursor:pointer; color:var(--muted); }}
-.words {{ white-space:pre-line; margin-top:10px !important; }}
-.prose {{ max-width:44rem; }}
-footer {{ border-top:1px solid var(--line); margin-top:56px; padding:28px 0 48px; color:var(--muted); font-size:.95rem; }}
-@media (max-width:640px) {{ .song {{ grid-template-columns:minmax(0,1fr); gap:14px; }} nav .links {{ display:flex; flex-wrap:wrap; gap:4px 16px; }} nav .links a {{ margin:0; }} }}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="stripe"></div>
@@ -122,12 +156,12 @@ footer {{ border-top:1px solid var(--line); margin-top:56px; padding:28px 0 48px
 </section>
 <section class="prose" id="made">
   <h2>How they are made</h2>
-  <p>A generative AI model drafts each song's words from the game's manual, book or comic. A music model on my own server sings them, through <a href="https://github.com/michael-borck/canturia">Canturía</a>, three times over. A program checks each take's words against the lyrics, and I listen to all three and keep one. <a href="{REPO}/blob/main/MAKING-OF.md">How the songs are made</a> has the steps, the software and every take's results.</p>
+  <p>A generative AI model drafts each song's words from the game's manual, book or comic. A music model on my own server sings them, through <a href="https://github.com/michael-borck/canturia">Canturía</a>, three times over. A program checks each take's words against the lyrics, and I listen to all three and keep one. <a href="making-of.html">How the songs are made</a> has the steps, the software and every take's results.</p>
 </section>
 </div>
 </main>
 <footer><div class="wrap prose">
-  <p><strong>Who made this, and how.</strong> I have followed the Atari 2600 scene for years, mostly from the edges, and I am not an expert; the people who built the scene are. Working with generative AI models lets me make things I could not make alone. The words, the music and the singing here were made by generative AI models under my direction, and I picked each song by listening. <a href="{REPO}/blob/main/AI-USE.md">AI-USE.md</a> says which parts the models made and how the work is checked.</p>
+  <p><strong>Who made this, and how.</strong> I have followed the Atari 2600 scene for years, mostly from the edges, and I am not an expert; the people who built the scene are. Working with generative AI models lets me make things I could not make alone. The words, the music and the singing here were made by generative AI models under my direction, and I picked each song by listening. <a href="ai-use.html">How AI was used</a> says which parts the models made and how the work is checked.</p>
   <p>More: <a href="https://2600.retroverse.studio/">RetroVerse 2600</a> · <a href="https://worlds.retroverse.studio/">Cartridge Worlds</a> · the book <a href="https://michael-borck.github.io/design-the-game-direct-ai/"><em>Design the Game, Direct the AI</em></a></p>
   <p>Songs and lyrics under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>, code under MIT. Michael Borck · <a href="https://retroverse.studio/">RetroVerse Studios</a></p>
 </div></footer>
@@ -149,4 +183,9 @@ document.getElementById('all').addEventListener('click', () => {{ playAll = true
 </html>
 """
 (ROOT / "site" / "index.html").write_text(page)
+(ROOT / "site" / "style.css").write_text(CSS)
+# The Pages workflow copies songs/ into the site when it publishes. A local
+# copy (ignored by git) lets the site be opened and checked here.
+shutil.copytree(ROOT / "songs", ROOT / "site" / "songs", dirs_exist_ok=True,
+                ignore=shutil.ignore_patterns("._*"))
 print(f"{len(live)} songs on the page, {len(later)} to come")

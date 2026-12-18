@@ -9,46 +9,7 @@
 <meta property="og:description" content="Free songs with lyrics, one for each of RetroVerse Studios' Atari 2600 games.">
 <meta property="og:image" content="https://third-voice.retroverse.studio/img/last-spur.png">
 <link rel="icon" href="favicon.svg">
-<style>
-:root { --bg:#0b0b0e; --surface:#18181f; --text:#ecebe4; --muted:#a3a2ac; --line:#2b2b36;
-  --yellow:#fcfc54; --blue:#75b5ef; --orange:#f0a040; --green:#6ccf6c;
-  --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
-  --display:"Avenir Next Condensed","Futura Condensed ExtraBold","Arial Narrow","Roboto Condensed",Impact,sans-serif;
-  --sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
-* { box-sizing:border-box; }
-body { margin:0; background:var(--bg); color:var(--text); font:17px/1.6 var(--sans); }
-a { color:var(--blue); } a:hover { color:var(--yellow); }
-.wrap { max-width:1000px; margin:0 auto; padding:0 24px; }
-.stripe { height:6px; background:linear-gradient(90deg,var(--blue) 0 33%,var(--green) 33% 66%,var(--yellow) 66%); }
-nav { border-bottom:1px solid var(--line); }
-nav .wrap { display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; min-height:56px; }
-.mark { font:700 18px var(--mono); color:var(--yellow); text-decoration:none; }
-nav .links a { color:var(--muted); text-decoration:none; margin-left:20px; font-size:15px; }
-nav .links a:hover { color:var(--text); }
-header { padding:56px 0 40px; border-bottom:1px solid var(--line); }
-h1 { font:800 clamp(3rem,9vw,5.5rem)/0.95 var(--display); margin:0 0 18px; letter-spacing:.01em; }
-.bars { display:inline-flex; gap:8px; align-items:flex-end; height:.8em; margin-left:.2em; }
-.bars i { display:block; width:.22em; }
-.lede { font-size:1.25rem; max-width:40rem; color:var(--text); margin:0 0 12px; }
-.sub { color:var(--muted); max-width:40rem; margin:0 0 24px; }
-.btn { display:inline-block; font:700 1rem/1 var(--sans); padding:.75rem 1.2rem; border:2px solid var(--yellow);
-  background:var(--yellow); color:#141400; border-radius:4px; cursor:pointer; text-decoration:none; }
-.btn:hover { background:transparent; color:var(--yellow); }
-h2 { font:800 2rem/1.1 var(--display); margin:48px 0 8px; }
-.song { display:grid; grid-template-columns:minmax(0,300px) 1fr; gap:28px; padding:28px 0; border-bottom:1px solid var(--line); }
-.song img { width:100%; height:auto; display:block; border:1px solid var(--line); image-rendering:pixelated; }
-.song h3 { font:800 1.7rem/1.1 var(--display); margin:0 0 4px; }
-.song p { margin:0 0 10px; }
-.num { font:700 .9rem var(--mono); color:var(--yellow); margin:0 0 4px !important; }
-.game, .links { color:var(--muted); font-size:.95rem; }
-audio { width:100%; max-width:34rem; display:block; margin:12px 0; }
-.playing h3 { color:var(--yellow); }
-summary { cursor:pointer; color:var(--muted); }
-.words { white-space:pre-line; margin-top:10px !important; }
-.prose { max-width:44rem; }
-footer { border-top:1px solid var(--line); margin-top:56px; padding:28px 0 48px; color:var(--muted); font-size:.95rem; }
-@media (max-width:640px) { .song { grid-template-columns:minmax(0,1fr); gap:14px; } nav .links { display:flex; flex-wrap:wrap; gap:4px 16px; } nav .links a { margin:0; } }
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="stripe"></div>
@@ -242,12 +203,12 @@ One lot, one block, one more day</p></details>
 </section>
 <section class="prose" id="made">
   <h2>How they are made</h2>
-  <p>A generative AI model drafts each song's words from the game's manual, book or comic. A music model on my own server sings them, through <a href="https://github.com/michael-borck/canturia">Canturía</a>, three times over. A program checks each take's words against the lyrics, and I listen to all three and keep one. <a href="https://github.com/retroverse-studios/third-voice/blob/main/MAKING-OF.md">How the songs are made</a> has the steps, the software and every take's results.</p>
+  <p>A generative AI model drafts each song's words from the game's manual, book or comic. A music model on my own server sings them, through <a href="https://github.com/michael-borck/canturia">Canturía</a>, three times over. A program checks each take's words against the lyrics, and I listen to all three and keep one. <a href="making-of.html">How the songs are made</a> has the steps, the software and every take's results.</p>
 </section>
 </div>
 </main>
 <footer><div class="wrap prose">
-  <p><strong>Who made this, and how.</strong> I have followed the Atari 2600 scene for years, mostly from the edges, and I am not an expert; the people who built the scene are. Working with generative AI models lets me make things I could not make alone. The words, the music and the singing here were made by generative AI models under my direction, and I picked each song by listening. <a href="https://github.com/retroverse-studios/third-voice/blob/main/AI-USE.md">AI-USE.md</a> says which parts the models made and how the work is checked.</p>
+  <p><strong>Who made this, and how.</strong> I have followed the Atari 2600 scene for years, mostly from the edges, and I am not an expert; the people who built the scene are. Working with generative AI models lets me make things I could not make alone. The words, the music and the singing here were made by generative AI models under my direction, and I picked each song by listening. <a href="ai-use.html">How AI was used</a> says which parts the models made and how the work is checked.</p>
   <p>More: <a href="https://2600.retroverse.studio/">RetroVerse 2600</a> · <a href="https://worlds.retroverse.studio/">Cartridge Worlds</a> · the book <a href="https://michael-borck.github.io/design-the-game-direct-ai/"><em>Design the Game, Direct the AI</em></a></p>
   <p>Songs and lyrics under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>, code under MIT. Michael Borck · <a href="https://retroverse.studio/">RetroVerse Studios</a></p>
 </div></footer>

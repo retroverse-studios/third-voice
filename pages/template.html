@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{plainTitle}} · Third Voice</title>
+<meta name="description" content="{{description}}">
+<meta property="og:title" content="{{plainTitle}} · Third Voice">
+<meta property="og:type" content="article">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page-{{name}}">
+<div class="stripe"></div>
+<nav><div class="wrap"><a class="mark" href="./">THIRD VOICE</a><span class="links">
+  <a href="./#songs">Songs</a><a href="making-of.html">How they are made</a><a href="journal.html">Journal</a><a href="https://github.com/retroverse-studios/third-voice">GitHub</a></span></div></nav>
+<main>
+<header class="doc-head"><div class="wrap">
+  <p class="over">THIRD VOICE · <a href="./">ALL THE SONGS</a></p>
+  <h1>{{title}}</h1>
+  {{pdf}}
+</div></header>
+<div class="wrap doc-wrap{{tocClass}}">
+  {{toc}}
+  <article class="doc">
+{{content}}
+  </article>
+</div>
+</main>
+<footer><div class="wrap prose">
+  <p>Made with the help of generative AI models: <a href="ai-use.html">how</a>. Songs, lyrics and documents under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>, code under MIT. Michael Borck · <a href="https://retroverse.studio/">RetroVerse Studios</a></p>
+  <p>This page is made from <code>{{from}}</code> in the <a href="{{repo}}">repository</a>.</p>
+</div></footer>
+</body>
+</html>
