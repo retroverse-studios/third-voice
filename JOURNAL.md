@@ -69,3 +69,8 @@ Kept as the writers chose: the Keepers six share a chorus about the keeper's clo
 **Lyrics pages.** On a game whose site uses the landing kit, `to_game.py` writes `LYRICS.md` in the game's repository (the title, the game, then each part under a label), adds it to the kit's list and builds `lyrics.html`. Only Last Spur uses the kit so far, so it has the first lyrics page. The other three keep the plain text file until their sites move to the kit.
 
 **The other 93 takes.** Once the server was fixed, all 31 songs were sung three times in one run, one take of each song per round: about seven hours. One take failed when the server dropped off the network for a moment, and was sung again at the end. The word check heard 74% to 98% of the words; the best take of every song but one scored 88% or more. The lowest, *Keepers Junction*, loses most of its score on a short repeated line, "Turn her round", which the transcriber misses in every take. *B3/S23*'s "B three, S twenty-three" is heard as letters and numbers in all three. Two takes stand out as garbled by the check (*Phosphor Deep* take 3 at 52%, *Cloudbase* take 1 at 63%), as *Wake Diver*'s take 3 was. The takes wait on the listening page for Michael to pick.
+
+## 2026-12-19: All 31 picked
+
+Michael picked a take for each of the 31 new songs on the listening page, with the words beside each take, and none was marked "none of these". His pick file is kept in `picks/`. `tools/pick.py` made each one a master in `songs/<slug>/`, version 1. With the first four, every RetroVerse game now has its song. They still have to go on their game pages and the album page.
+
