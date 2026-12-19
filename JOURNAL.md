@@ -80,3 +80,7 @@ With Michael's go-ahead, the 31 new songs went public. `tools/to_game.py` learnt
 
 The song sections were checked in screenshots on eight of the pages, in each of their layouts, before they were pushed. The album page now lists all 35, with pictures from the RetroVerse 2600 hub where it had one.
 
+## 2026-12-19: Four albums
+
+Michael's call: Third Voice is the third voice for any cartridge, not only his own games, so it holds every song. The site now has a front page and a page for each album: RetroVerse Games (35), Cartridge Worlds (12), The Machine (6), and Cartridge Classics, which is still being sung. The worlds and machine songs moved here from the Cartridge Classics workshop with a new tool, `tools/import_songs.py`, which also sets each MP3's album tag to "Third Voice: <album>". Each Cartridge World's page got a song section and a "Listen to the song" button, playing the MP3 from this site (`tools/to_world.py` writes the song into the world's file), and the worlds hub got a "Listen to the world songs" button. An old link to a song on the front page, such as `/#last-spur`, is sent on to the song's album page.
+

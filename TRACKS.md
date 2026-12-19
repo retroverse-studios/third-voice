@@ -11,12 +11,12 @@ Stages, in order: **to write**, **draft**, **sung**, **picked**, **on game page*
 | sung | 0 |
 | picked | 0 |
 | on game page | 0 |
-| in album | 35 |
-| **All** | **35** |
+| in album | 53 |
+| **All** | **53** |
 
 ## Adventures and Arcade
 
-| Game | Song | Style | Stage | Released |
+| For | Song | Style | Stage | Released |
 | --- | --- | --- | --- | --- |
 | [Last Spur](https://last-spur.retroverse.studio/) | [Pole Ten](lyrics/last-spur.txt) | western ballad | in album | v1 |
 | [Wake Diver](https://wake-diver.retroverse.studio/) | [Going Down at First Light](lyrics/wake-diver.txt) | sea shanty | in album | v1 |
@@ -31,7 +31,7 @@ Stages, in order: **to write**, **draft**, **sung**, **picked**, **on game page*
 
 ## Towns and Keepers
 
-| Game | Song | Style | Stage | Released |
+| For | Song | Style | Stage | Released |
 | --- | --- | --- | --- | --- |
 | [County Seat](https://county-seat.retroverse.studio/) | [Count Them Up](lyrics/county-seat.txt) | bluegrass | in album | v1 |
 | [Lot & Block](https://lot-and-block.retroverse.studio/) | [Give Them a Reason](lyrics/lot-and-block.txt) | 1980s synth-pop | in album | v1 |
@@ -45,7 +45,7 @@ Stages, in order: **to write**, **draft**, **sung**, **picked**, **on game page*
 
 ## Life and Labs
 
-| Game | Song | Style | Stage | Released |
+| For | Song | Style | Stage | Released |
 | --- | --- | --- | --- | --- |
 | [Still Life](https://still-life.retroverse.studio/) | [Hold Still](lyrics/still-life.txt) | chiptune synth-pop | in album | v1 |
 | [B3/S23](https://b3s23.retroverse.studio/) | [Two of Them Mine](lyrics/b3s23.txt) | electro-punk duet | in album | v1 |
@@ -57,7 +57,7 @@ Stages, in order: **to write**, **draft**, **sung**, **picked**, **on game page*
 
 ## The Deep Six
 
-| Game | Song | Style | Stage | Released |
+| For | Song | Style | Stage | Released |
 | --- | --- | --- | --- | --- |
 | [Soundings](https://deep-six.retroverse.studio/soundings/) | [Listen to the Hull](lyrics/deep-six-soundings.txt) | cinematic folk ballad | in album | v1 |
 | [Downclimb](https://deep-six.retroverse.studio/downclimb/) | [One for Home](lyrics/deep-six-downclimb.txt) | folk-rock | in album | v1 |
@@ -68,8 +68,36 @@ Stages, in order: **to write**, **draft**, **sung**, **picked**, **on game page*
 
 ## Later
 
-| Game | Song | Style | Stage | Released |
+| For | Song | Style | Stage | Released |
 | --- | --- | --- | --- | --- |
 | [Long Haul](https://long-haul.retroverse.studio/) | [As Old as the Trip](lyrics/long-haul.txt) | cosmic country | in album | v1 |
 | [Twenty-Seven Fields](https://twenty-seven-fields.retroverse.studio/) | [When the Bell Rings](lyrics/twenty-seven-fields.txt) | martial rock march | in album | v1 |
 | [Mind the Walls](https://mind-the-walls.retroverse.studio/) | [Every Room I Leave](lyrics/mind-the-walls.txt) | post-punk | in album | v1 |
+
+## Cartridge Worlds
+
+| For | Song | Style | Stage | Released |
+| --- | --- | --- | --- | --- |
+| [The Ark Cycle](https://ark-cycle.retroverse.studio/) | [Sail On, Little Ark](lyrics/ark-cycle.txt) | space rock sea shanty | in album | v1 |
+| [The Cartridge Games](https://cartridge-games.retroverse.studio/) | [A Nation of One](lyrics/cartridge-games.txt) | stadium pop anthem | in album | v1 |
+| [The Chalice Kingdom](https://chalice-kingdom.retroverse.studio/) | [What Became of the Chalice](lyrics/chalice-kingdom.txt) | folk ballad | in album | v1 |
+| [The Last Range](https://last-range.retroverse.studio/) | [The Silver Watch](lyrics/last-range.txt) | cowboy ballad | in album | v1 |
+| [Lights Out](https://lights-out.retroverse.studio/) | [One Small Light](lyrics/lights-out.txt) | dark synth ballad | in album | v1 |
+| [The Long War](https://long-war.retroverse.studio/) | [Nobody Remembers](lyrics/long-war.txt) | solemn marching folk | in album | v1 |
+| [One Bad Day](https://one-bad-day.retroverse.studio/) | [Stop the Presses](lyrics/one-bad-day.txt) | ska | in album | v1 |
+| [One Driver](https://one-driver.retroverse.studio/) | [Number Nine](lyrics/one-driver.txt) | heartland rock road song | in album | v1 |
+| [One Year](https://one-year.retroverse.studio/) | [The Almanac](lyrics/one-year.txt) | gentle folk | in album | v1 |
+| [The Other Expeditions](https://other-expeditions.retroverse.studio/) | [Leave a Rope](lyrics/other-expeditions.txt) | adventure folk rock | in album | v1 |
+| [The Space Age](https://space-age.retroverse.studio/) | [Flight One-Oh-One](lyrics/space-age.txt) | 1960s space-age pop | in album | v1 |
+| [The Resort](https://the-resort.retroverse.studio/) | [A Week at Halcyon Key](lyrics/the-resort.txt) | lounge pop | in album | v1 |
+
+## The Machine
+
+| For | Song | Style | Stage | Released |
+| --- | --- | --- | --- | --- |
+| The console | [Six Switches](lyrics/the-console.txt) | late-1970s funk pop | in album | v1 |
+| The 6507 | [The Cheaper Chip](lyrics/the-6507.txt) | blues shuffle | in album | v1 |
+| Racing the beam | [Racing the Beam](lyrics/racing-the-beam.txt) | driving synth-pop | in album | v1 |
+| 128 bytes of RAM | [A Hundred and Twenty-Eight](lyrics/128-bytes.txt) | quiet piano ballad | in album | v1 |
+| Bank switching | [Swap the Banks](lyrics/bank-switching.txt) | comic patter song | in album | v1 |
+| Design the Game, Direct the AI | [Keep the Thinking](lyrics/the-book.txt) | bright indie rock | in album | v1 |

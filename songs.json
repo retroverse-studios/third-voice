@@ -1,6 +1,7 @@
 [
   {
     "slug": "last-spur",
+    "album": "games",
     "game": "Last Spur",
     "volume": "Adventures and Arcade",
     "page": "https://last-spur.retroverse.studio/",
@@ -18,6 +19,7 @@
   },
   {
     "slug": "wake-diver",
+    "album": "games",
     "game": "Wake Diver",
     "volume": "Adventures and Arcade",
     "page": "https://wake-diver.retroverse.studio/",
@@ -35,6 +37,7 @@
   },
   {
     "slug": "dot-and-dash",
+    "album": "games",
     "game": "Dot & Dash",
     "volume": "Adventures and Arcade",
     "page": "https://dot-and-dash.retroverse.studio/",
@@ -52,6 +55,7 @@
   },
   {
     "slug": "dot-and-dash-open",
+    "album": "games",
     "game": "Dot & Dash: The Open World",
     "volume": "Adventures and Arcade",
     "page": "https://dot-and-dash.retroverse.studio/",
@@ -69,6 +73,7 @@
   },
   {
     "slug": "phosphor-deep",
+    "album": "games",
     "game": "Phosphor Deep",
     "volume": "Adventures and Arcade",
     "page": "https://phosphor-deep.retroverse.studio/",
@@ -86,6 +91,7 @@
   },
   {
     "slug": "please-go-on",
+    "album": "games",
     "game": "Please Go On",
     "volume": "Adventures and Arcade",
     "page": "https://please-go-on.retroverse.studio/",
@@ -103,6 +109,7 @@
   },
   {
     "slug": "many-worlds",
+    "album": "games",
     "game": "Many Worlds",
     "volume": "Adventures and Arcade",
     "page": "https://many-worlds.retroverse.studio/",
@@ -120,6 +127,7 @@
   },
   {
     "slug": "stellas-evolution-1",
+    "album": "games",
     "game": "Stella Was Alone",
     "volume": "Adventures and Arcade",
     "page": "https://stellasevolution.retroverse.studio/",
@@ -137,6 +145,7 @@
   },
   {
     "slug": "stellas-evolution-2",
+    "album": "games",
     "game": "Stella Was Together",
     "volume": "Adventures and Arcade",
     "page": "https://stellasevolution.retroverse.studio/",
@@ -154,6 +163,7 @@
   },
   {
     "slug": "spell-caster",
+    "album": "games",
     "game": "Spell Caster",
     "volume": "Adventures and Arcade",
     "page": "https://heystella.retroverse.studio/",
@@ -171,6 +181,7 @@
   },
   {
     "slug": "county-seat",
+    "album": "games",
     "game": "County Seat",
     "volume": "Towns and Keepers",
     "page": "https://county-seat.retroverse.studio/",
@@ -188,6 +199,7 @@
   },
   {
     "slug": "lot-and-block",
+    "album": "games",
     "game": "Lot & Block",
     "volume": "Towns and Keepers",
     "page": "https://lot-and-block.retroverse.studio/",
@@ -205,6 +217,7 @@
   },
   {
     "slug": "stake-and-claim",
+    "album": "games",
     "game": "Stake & Claim",
     "volume": "Towns and Keepers",
     "page": "https://stake-and-claim.retroverse.studio/",
@@ -222,6 +235,7 @@
   },
   {
     "slug": "keepers-arcade",
+    "album": "games",
     "game": "Keepers: Arcade",
     "volume": "Towns and Keepers",
     "page": "https://keepers.retroverse.studio/arcade/",
@@ -239,6 +253,7 @@
   },
   {
     "slug": "keepers-junction",
+    "album": "games",
     "game": "Keepers: Junction",
     "volume": "Towns and Keepers",
     "page": "https://keepers.retroverse.studio/junction/",
@@ -256,6 +271,7 @@
   },
   {
     "slug": "keepers-paddock",
+    "album": "games",
     "game": "Keepers: Paddock",
     "volume": "Towns and Keepers",
     "page": "https://keepers.retroverse.studio/paddock/",
@@ -273,6 +289,7 @@
   },
   {
     "slug": "keepers-roadside",
+    "album": "games",
     "game": "Keepers: Roadside",
     "volume": "Towns and Keepers",
     "page": "https://keepers.retroverse.studio/roadside/",
@@ -290,6 +307,7 @@
   },
   {
     "slug": "keepers-island",
+    "album": "games",
     "game": "Keepers: Island",
     "volume": "Towns and Keepers",
     "page": "https://keepers.retroverse.studio/island/",
@@ -307,6 +325,7 @@
   },
   {
     "slug": "keepers-airfield",
+    "album": "games",
     "game": "Keepers: Airfield",
     "volume": "Towns and Keepers",
     "page": "https://keepers.retroverse.studio/airfield/",
@@ -324,6 +343,7 @@
   },
   {
     "slug": "still-life",
+    "album": "games",
     "game": "Still Life",
     "volume": "Life and Labs",
     "page": "https://still-life.retroverse.studio/",
@@ -341,6 +361,7 @@
   },
   {
     "slug": "b3s23",
+    "album": "games",
     "game": "B3/S23",
     "volume": "Life and Labs",
     "page": "https://b3s23.retroverse.studio/",
@@ -358,6 +379,7 @@
   },
   {
     "slug": "agar",
+    "album": "games",
     "game": "Agar",
     "volume": "Life and Labs",
     "page": "https://agar.retroverse.studio/",
@@ -375,6 +397,7 @@
   },
   {
     "slug": "hands-on-ai",
+    "album": "games",
     "game": "Hands-on AI Lab",
     "volume": "Life and Labs",
     "page": "https://hands-on-ai.retroverse.studio/",
@@ -392,6 +415,7 @@
   },
   {
     "slug": "hands-on-security",
+    "album": "games",
     "game": "Hands-on Security Lab",
     "volume": "Life and Labs",
     "page": "https://hands-on-security.retroverse.studio/",
@@ -409,6 +433,7 @@
   },
   {
     "slug": "hands-on-algorithms",
+    "album": "games",
     "game": "Hands-on Algorithms Lab",
     "volume": "Life and Labs",
     "page": "https://hands-on-algorithms.retroverse.studio/",
@@ -426,6 +451,7 @@
   },
   {
     "slug": "hands-on-ca",
+    "album": "games",
     "game": "Hands-on CA Lab",
     "volume": "Life and Labs",
     "page": "https://hands-on-ca.retroverse.studio/",
@@ -443,6 +469,7 @@
   },
   {
     "slug": "deep-six-soundings",
+    "album": "games",
     "game": "Soundings",
     "volume": "The Deep Six",
     "page": "https://deep-six.retroverse.studio/soundings/",
@@ -460,6 +487,7 @@
   },
   {
     "slug": "deep-six-downclimb",
+    "album": "games",
     "game": "Downclimb",
     "volume": "The Deep Six",
     "page": "https://deep-six.retroverse.studio/downclimb/",
@@ -477,6 +505,7 @@
   },
   {
     "slug": "deep-six-undercut",
+    "album": "games",
     "game": "Undercut",
     "volume": "The Deep Six",
     "page": "https://deep-six.retroverse.studio/undercut/",
@@ -494,6 +523,7 @@
   },
   {
     "slug": "deep-six-piton",
+    "album": "games",
     "game": "Piton",
     "volume": "The Deep Six",
     "page": "https://deep-six.retroverse.studio/piton/",
@@ -511,6 +541,7 @@
   },
   {
     "slug": "deep-six-rail-ghost",
+    "album": "games",
     "game": "Rail Ghost",
     "volume": "The Deep Six",
     "page": "https://deep-six.retroverse.studio/rail-ghost/",
@@ -528,6 +559,7 @@
   },
   {
     "slug": "deep-six-cloudbase",
+    "album": "games",
     "game": "Cloudbase",
     "volume": "The Deep Six",
     "page": "https://deep-six.retroverse.studio/cloudbase/",
@@ -545,6 +577,7 @@
   },
   {
     "slug": "long-haul",
+    "album": "games",
     "game": "Long Haul",
     "volume": "Later",
     "page": "https://long-haul.retroverse.studio/",
@@ -562,6 +595,7 @@
   },
   {
     "slug": "twenty-seven-fields",
+    "album": "games",
     "game": "Twenty-Seven Fields",
     "volume": "Later",
     "page": "https://twenty-seven-fields.retroverse.studio/",
@@ -579,6 +613,7 @@
   },
   {
     "slug": "mind-the-walls",
+    "album": "games",
     "game": "Mind the Walls",
     "volume": "Later",
     "page": "https://mind-the-walls.retroverse.studio/",
@@ -593,5 +628,469 @@
     "source": "the landing page",
     "repo": "mind-the-walls",
     "seed": 1
+  },
+  {
+    "slug": "ark-cycle",
+    "album": "worlds",
+    "volume": "Cartridge Worlds",
+    "page": "https://ark-cycle.retroverse.studio/",
+    "game": "The Ark Cycle",
+    "title": "Sail On, Little Ark",
+    "genre": "space rock sea shanty",
+    "style": "rousing, stomping rhythm, male lead vocal with a group chorus, accordion and fiddle meeting analog synths and electric guitar, building to an anthem",
+    "engine": "yue2",
+    "picked": 1,
+    "version": 1,
+    "seed": 1,
+    "about": "A city under the sea falls, one small ship gets out, and the song follows it the long way home to the one planet that blinks on the map.",
+    "riddle": "",
+    "carts": [
+      "Atlantis",
+      "Cosmic Ark",
+      "Demon Attack",
+      "Star Raiders",
+      "Solaris"
+    ],
+    "sources": [
+      "the world's page, https://ark-cycle.retroverse.studio/ (cartridge-world/worlds/ark-cycle.json)"
+    ],
+    "stage": "in album",
+    "source": "the world's page"
+  },
+  {
+    "slug": "cartridge-games",
+    "album": "worlds",
+    "volume": "Cartridge Worlds",
+    "page": "https://cartridge-games.retroverse.studio/",
+    "game": "The Cartridge Games",
+    "title": "A Nation of One",
+    "genre": "stadium pop anthem",
+    "style": "uplifting, big and bright, powerful female vocal, marching drums, brass fanfares, synth strings, crowd-sized chorus",
+    "engine": "yue2",
+    "picked": 1,
+    "version": 1,
+    "seed": 1,
+    "about": "One athlete for a country the listener made up, through every event of the island games, from the exhibition match to the closing ceremony.",
+    "riddle": "",
+    "carts": [
+      "Video Olympics",
+      "The Activision Decathlon",
+      "Skiing",
+      "Ice Hockey",
+      "Summer Games"
+    ],
+    "sources": [
+      "the world's page, https://cartridge-games.retroverse.studio/ (cartridge-world/worlds/cartridge-games.json)"
+    ],
+    "stage": "in album",
+    "source": "the world's page"
+  },
+  {
+    "slug": "chalice-kingdom",
+    "album": "worlds",
+    "volume": "Cartridge Worlds",
+    "page": "https://chalice-kingdom.retroverse.studio/",
+    "game": "The Chalice Kingdom",
+    "title": "What Became of the Chalice",
+    "genre": "folk ballad",
+    "style": "old-world folk, clear female vocal, fingerpicked acoustic guitar, fiddle and low drone, slow and haunting, growing darker toward the end",
+    "engine": "yue2",
+    "picked": 2,
+    "version": 1,
+    "seed": 2,
+    "about": "The chalice a knight once carried home, followed down the centuries: into a dragon's hoard, broken in a dark manor, and lost under the floor.",
+    "riddle": "",
+    "carts": [
+      "Adventure",
+      "Dragonfire",
+      "Haunted House",
+      "Dark Chambers"
+    ],
+    "sources": [
+      "the world's page, https://chalice-kingdom.retroverse.studio/ (cartridge-world/worlds/chalice-kingdom.json)"
+    ],
+    "stage": "in album",
+    "source": "the world's page"
+  },
+  {
+    "slug": "last-range",
+    "album": "worlds",
+    "volume": "Cartridge Worlds",
+    "page": "https://last-range.retroverse.studio/",
+    "game": "The Last Range",
+    "title": "The Silver Watch",
+    "genre": "cowboy ballad",
+    "style": "classic western, warm male tenor vocal, acoustic guitar, harmonica, upright bass, easy loping rhythm, a little lonesome",
+    "engine": "yue2",
+    "picked": 1,
+    "version": 1,
+    "seed": 1,
+    "about": "A silver watch bought with a drover's pay passes from hand to hand through a cattle town, a gold train and a duel, and is still ticking in a pilot's pocket fifty years on.",
+    "riddle": "",
+    "carts": [
+      "Stampede",
+      "Outlaw",
+      "Casey's Gold",
+      "Gunfight",
+      "Barnstorming"
+    ],
+    "sources": [
+      "the world's page, https://last-range.retroverse.studio/ (cartridge-world/worlds/last-range.json)"
+    ],
+    "stage": "in album",
+    "source": "the world's page"
+  },
+  {
+    "slug": "lights-out",
+    "album": "worlds",
+    "volume": "Cartridge Worlds",
+    "page": "https://lights-out.retroverse.studio/",
+    "game": "Lights Out",
+    "title": "One Small Light",
+    "genre": "dark synth ballad",
+    "style": "slow and eerie, breathy female vocal, analog synth pads, soft pulsing bass, sparse echoing drums, warm at the very end",
+    "engine": "yue2",
+    "picked": 3,
+    "version": 1,
+    "seed": 3,
+    "about": "The night of the blackout: a dark road, an old house, the catacombs under a castle and a house of children playing hide and seek, with one small light that is never enough.",
+    "riddle": "",
+    "carts": [
+      "Night Driver",
+      "Haunted House",
+      "Adventure",
+      "Sneak 'n Peek"
+    ],
+    "sources": [
+      "the world's page, https://lights-out.retroverse.studio/ (cartridge-world/worlds/lights-out.json)"
+    ],
+    "stage": "in album",
+    "source": "the world's page"
+  },
+  {
+    "slug": "long-war",
+    "album": "worlds",
+    "volume": "Cartridge Worlds",
+    "page": "https://long-war.retroverse.studio/",
+    "game": "The Long War",
+    "title": "Nobody Remembers",
+    "genre": "solemn marching folk",
+    "style": "slow march, low male vocal, snare drum, low brass, acoustic guitar, a men's choir joining on the chorus, grave and steady",
+    "engine": "yue2",
+    "picked": 2,
+    "version": 1,
+    "seed": 2,
+    "about": "A war that starts with two tanks and an argument over a field and ends with one base on a hill, followed through one radio callsign, Wren.",
+    "riddle": "",
+    "carts": [
+      "Combat",
+      "Air-Sea Battle",
+      "River Raid",
+      "Chopper Command",
+      "Missile Command"
+    ],
+    "sources": [
+      "the world's page, https://long-war.retroverse.studio/ (cartridge-world/worlds/long-war.json)"
+    ],
+    "stage": "in album",
+    "source": "the world's page"
+  },
+  {
+    "slug": "one-bad-day",
+    "album": "worlds",
+    "volume": "Cartridge Worlds",
+    "page": "https://one-bad-day.retroverse.studio/",
+    "game": "One Bad Day",
+    "title": "Stop the Presses",
+    "genre": "ska",
+    "style": "fast and frantic, upbeat ska, energetic male vocal, bright horn section, offbeat guitar skank, walking bass, a big gang chorus at the end",
+    "engine": "yue2",
+    "picked": 3,
+    "version": 1,
+    "seed": 3,
+    "about": "One Tuesday in a town where nothing happens: a crook, a bomber, a jammed highway, a lunch rush and a fire, told as the evening paper's headlines.",
+    "riddle": "",
+    "carts": [
+      "Keystone Kapers",
+      "Kaboom!",
+      "Freeway",
+      "Pressure Cooker",
+      "Fire Fighter"
+    ],
+    "sources": [
+      "the world's page, https://one-bad-day.retroverse.studio/ (cartridge-world/worlds/one-bad-day.json)"
+    ],
+    "stage": "in album",
+    "source": "the world's page"
+  },
+  {
+    "slug": "one-driver",
+    "album": "worlds",
+    "volume": "Cartridge Worlds",
+    "page": "https://one-driver.retroverse.studio/",
+    "game": "One Driver",
+    "title": "Number Nine",
+    "genre": "heartland rock road song",
+    "style": "mid-tempo, raspy male vocal, jangling electric guitars, organ, steady driving drums, wide open and a little wistful",
+    "engine": "yue2",
+    "picked": 3,
+    "version": 1,
+    "seed": 3,
+    "about": "A whole racing career, from a desert drag strip to a race that runs day and night, and then the drive home in an ordinary car with a 9 on the door.",
+    "riddle": "",
+    "carts": [
+      "Dragster",
+      "Street Racer",
+      "Indy 500",
+      "Grand Prix",
+      "Enduro",
+      "Night Driver"
+    ],
+    "sources": [
+      "the world's page, https://one-driver.retroverse.studio/ (cartridge-world/worlds/one-driver.json)"
+    ],
+    "stage": "in album",
+    "source": "the world's page"
+  },
+  {
+    "slug": "one-year",
+    "album": "worlds",
+    "volume": "Cartridge Worlds",
+    "page": "https://one-year.retroverse.studio/",
+    "game": "One Year",
+    "title": "The Almanac",
+    "genre": "gentle folk",
+    "style": "warm acoustic folk, male and female vocals in harmony, acoustic guitar, mandolin, soft fiddle, unhurried, like a kitchen on a Sunday",
+    "engine": "yue2",
+    "picked": 3,
+    "version": 1,
+    "seed": 3,
+    "about": "One year on one small farm, season by season, each written down in the almanac on the kitchen shelf.",
+    "riddle": "",
+    "carts": [
+      "Spider Fighter",
+      "Fishing Derby",
+      "Barnstorming",
+      "Frostbite"
+    ],
+    "sources": [
+      "the world's page, https://one-year.retroverse.studio/ (cartridge-world/worlds/one-year.json)"
+    ],
+    "stage": "in album",
+    "source": "the world's page"
+  },
+  {
+    "slug": "other-expeditions",
+    "album": "worlds",
+    "volume": "Cartridge Worlds",
+    "page": "https://other-expeditions.retroverse.studio/",
+    "game": "The Other Expeditions",
+    "title": "Leave a Rope",
+    "genre": "adventure folk rock",
+    "style": "cinematic and driving, strong female vocal, tribal floor toms, acoustic and electric guitars, rising strings, a sense of going deeper",
+    "engine": "yue2",
+    "picked": 2,
+    "version": 1,
+    "seed": 2,
+    "about": "Three expeditions that went down before anyone went down the trench, through a jungle, a mine and the lost caverns, each leaving a rope for the next.",
+    "riddle": "",
+    "carts": [
+      "Pitfall!",
+      "H.E.R.O.",
+      "Pitfall II: Lost Caverns"
+    ],
+    "sources": [
+      "the world's page, https://other-expeditions.retroverse.studio/ (cartridge-world/worlds/other-expeditions.json)"
+    ],
+    "stage": "in album",
+    "source": "the world's page"
+  },
+  {
+    "slug": "space-age",
+    "album": "worlds",
+    "volume": "Cartridge Worlds",
+    "page": "https://space-age.retroverse.studio/",
+    "game": "The Space Age",
+    "title": "Flight One-Oh-One",
+    "genre": "1960s space-age pop",
+    "style": "bright and optimistic, clear female vocal, vintage organ, twangy guitar, warbling synth lead, light swinging drums, a countdown feel",
+    "engine": "yue2",
+    "picked": 3,
+    "version": 1,
+    "seed": 3,
+    "about": "One flight number across three generations: the first launch, then a commuter bus between the domes, then a warship at the edge of known space.",
+    "riddle": "",
+    "carts": [
+      "Space Shuttle: A Journey Into Space",
+      "Cosmic Commuter",
+      "Star Voyager"
+    ],
+    "sources": [
+      "the world's page, https://space-age.retroverse.studio/ (cartridge-world/worlds/space-age.json)"
+    ],
+    "stage": "in album",
+    "source": "the world's page"
+  },
+  {
+    "slug": "the-resort",
+    "album": "worlds",
+    "volume": "Cartridge Worlds",
+    "page": "https://the-resort.retroverse.studio/",
+    "game": "The Resort",
+    "title": "A Week at Halcyon Key",
+    "genre": "lounge pop",
+    "style": "relaxed and sunny, smooth male crooner vocal, electric piano, soft bossa nova drums, vibraphone, muted trumpet, a holiday feel",
+    "engine": "yue2",
+    "picked": 3,
+    "version": 1,
+    "seed": 3,
+    "about": "One week at an island resort, one sport a day, with the front desk keeping score and the room key's brass tag on the card.",
+    "riddle": "",
+    "carts": [
+      "Tennis",
+      "Home Run",
+      "Bowling",
+      "Golf",
+      "Boxing"
+    ],
+    "sources": [
+      "the world's page, https://the-resort.retroverse.studio/ (cartridge-world/worlds/the-resort.json)"
+    ],
+    "stage": "in album",
+    "source": "the world's page"
+  },
+  {
+    "slug": "the-console",
+    "album": "machine",
+    "volume": "The Machine",
+    "page": null,
+    "game": "The console",
+    "title": "Six Switches",
+    "genre": "late-1970s funk pop",
+    "style": "groovy and warm, confident female vocal, clavinet, wah guitar, slap bass, string stabs, four-on-the-floor drums, a 1977 feel",
+    "engine": "yue2",
+    "picked": 2,
+    "version": 1,
+    "seed": 2,
+    "about": "The console itself: on sale in 1977 as the Video Computer System, six switches on a wood-grain front, two joysticks and a pair of paddles in the box, renamed in 1982 and made until 1992.",
+    "riddle": "",
+    "sources": [
+      "the book: The Machine (chapter 1)",
+      "https://en.wikipedia.org/wiki/Atari_2600"
+    ],
+    "stage": "in album",
+    "source": "the book and published references"
+  },
+  {
+    "slug": "the-6507",
+    "album": "machine",
+    "volume": "The Machine",
+    "page": null,
+    "game": "The 6507",
+    "title": "The Cheaper Chip",
+    "genre": "blues shuffle",
+    "style": "swaggering twelve-bar shuffle, gravelly male vocal, honky-tonk piano, harmonica, walking bass, brushed drums, good-humoured",
+    "engine": "yue2",
+    "picked": 3,
+    "version": 1,
+    "seed": 3,
+    "about": "The 6507, the cut-down 6502 in the 2600: the same instructions at the same speed, but fewer pins, only 8K of addresses and no interrupt lines, so the program has to keep its own time.",
+    "riddle": "",
+    "sources": [
+      "the book: The Machine (chapter 1)",
+      "the atari-2600 skill's references: Stella Programmer's Guide; bankswitching.txt (Kevin Horton); 6502_instructions.md",
+      "https://en.wikipedia.org/wiki/MOS_Technology_6507"
+    ],
+    "stage": "in album",
+    "source": "the book and published references"
+  },
+  {
+    "slug": "racing-the-beam",
+    "album": "machine",
+    "volume": "The Machine",
+    "page": null,
+    "game": "Racing the beam",
+    "title": "Racing the Beam",
+    "genre": "driving synth-pop",
+    "style": "fast and urgent, bright male vocal, pulsing arpeggiated synths, motorik drums, gated snare, a chase feeling",
+    "engine": "yue2",
+    "picked": 1,
+    "version": 1,
+    "seed": 1,
+    "about": "The 2600 has no frame buffer, so the program redraws the picture a line at a time, sixty times a second, one step ahead of the television's beam.",
+    "riddle": "",
+    "sources": [
+      "the book: The Machine (chapter 1)",
+      "the atari-2600 skill's references: Stella Programmer's Guide; bankswitching.txt (Kevin Horton); 6502_instructions.md"
+    ],
+    "stage": "in album",
+    "source": "the book and published references"
+  },
+  {
+    "slug": "128-bytes",
+    "album": "machine",
+    "volume": "The Machine",
+    "page": null,
+    "game": "128 bytes of RAM",
+    "title": "A Hundred and Twenty-Eight",
+    "genre": "quiet piano ballad",
+    "style": "intimate and tender, soft female vocal, solo piano, light strings later, slow, close and warm",
+    "engine": "yue2",
+    "picked": 2,
+    "version": 1,
+    "seed": 2,
+    "about": "The 2600's only memory is 128 bytes, shared with the stack, so every score, position and change to the world has to fit, and a world has to be made from rules.",
+    "riddle": "",
+    "sources": [
+      "the book: The Machine (chapter 1)",
+      "the atari-2600 skill's references: Stella Programmer's Guide; bankswitching.txt (Kevin Horton); 6502_instructions.md",
+      "https://en.wikipedia.org/wiki/Atari_2600"
+    ],
+    "stage": "in album",
+    "source": "the book and published references"
+  },
+  {
+    "slug": "bank-switching",
+    "album": "machine",
+    "volume": "The Machine",
+    "page": null,
+    "game": "Bank switching",
+    "title": "Swap the Banks",
+    "genre": "comic patter song",
+    "style": "very fast comic patter, operetta style, nimble male baritone vocal, bouncy piano, pizzicato strings, oom-pah brass, playful",
+    "engine": "yue2",
+    "picked": 1,
+    "version": 1,
+    "seed": 1,
+    "about": "A patter song through the ways a cartridge bigger than four K swaps its pieces through the one small window the chip can see.",
+    "riddle": "",
+    "sources": [
+      "the book: The Machine (chapter 1)",
+      "the atari-2600 skill's references: Stella Programmer's Guide; bankswitching.txt (Kevin Horton); 6502_instructions.md"
+    ],
+    "stage": "in album",
+    "source": "the book and published references"
+  },
+  {
+    "slug": "the-book",
+    "album": "machine",
+    "volume": "The Machine",
+    "page": null,
+    "game": "Design the Game, Direct the AI",
+    "title": "Keep the Thinking",
+    "genre": "bright indie rock",
+    "style": "upbeat and warm, male and female vocals together, jangly guitars, driving bass, handclaps, a big friendly chorus, radio-station theme feel",
+    "engine": "yue2",
+    "picked": 3,
+    "version": 1,
+    "seed": 3,
+    "about": "The book the station's songs come from: a model will build whatever you ask for, so the work is knowing what to ask for and checking what comes back.",
+    "riddle": "",
+    "sources": [
+      "the book: introduction (index.qmd) and chapter 1",
+      "https://michael-borck.github.io/design-the-game-direct-ai/"
+    ],
+    "stage": "in album",
+    "source": "the book and published references"
   }
 ]

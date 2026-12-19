@@ -1,4 +1,6 @@
-"""Write site/index.html, the album page, from songs.json and songs/.
+"""Write the site from songs.json and songs/: index.html, the front page, and
+one page for each album (games.html, worlds.html, classics.html,
+machine.html). An album appears once it has a released song.
 
 Songs at the "on game page" or "in album" stage are listed with a player;
 the rest are listed as still to come. Also writes site/style.css, which the
@@ -8,7 +10,9 @@ the site locally.
 """
 import html
 import json
+import re
 import shutil
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -52,6 +56,22 @@ summary { cursor:pointer; color:var(--muted); }
 .words { white-space:pre-line; margin-top:10px !important; }
 .prose { max-width:44rem; }
 footer { border-top:1px solid var(--line); margin-top:56px; padding:28px 0 48px; color:var(--muted); font-size:.95rem; }
+.song.nopic { grid-template-columns:minmax(0,1fr); }
+.carts { color:var(--muted); font-size:.9rem; }
+.riddle summary { color:var(--yellow); }
+.nav-albums a[aria-current] { color:var(--yellow); }
+.albums { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr)); gap:28px; padding:40px 0 8px; }
+.album { background:var(--surface); border:1px solid var(--line); border-radius:6px; overflow:hidden; display:flex; flex-direction:column; }
+.album .pic { aspect-ratio:16/9; background:#000; display:flex; align-items:flex-end; justify-content:center; gap:10%; overflow:hidden; }
+.album .pic img { width:100%; height:100%; object-fit:cover; display:block; image-rendering:auto; }
+.album .pic i { display:block; width:14%; }
+.album .pic.bars-pic { padding:14% 0 0; }
+.album .in { padding:20px 22px 24px; display:flex; flex-direction:column; gap:10px; flex:1; }
+.album h2 { margin:0; }
+.album p { margin:0; }
+.album .count { font:700 .9rem var(--mono); color:var(--yellow); }
+.album .btn { align-self:flex-start; margin-top:auto; }
+.soon { color:var(--muted); }
 @media (max-width:640px) { .song { grid-template-columns:minmax(0,1fr); gap:14px; } nav .links { display:flex; flex-wrap:wrap; gap:4px 16px; } nav .links a { margin:0; } }
 
 /* Document pages, made from the markdown by ../landing-kit/pages.mjs */
@@ -88,103 +108,200 @@ footer { border-top:1px solid var(--line); margin-top:56px; padding:28px 0 48px;
 e = lambda s: html.escape(s, quote=False)
 a = lambda s: html.escape(s, quote=True)
 
+ALBUMS = {
+    "games": dict(file="games.html", name="RetroVerse Games",
+                  blurb="One song for each of RetroVerse Studios' own Atari 2600 games, made from the game's own world: its manual, its book or its comic.",
+                  pic="img/last-spur.png"),
+    "worlds": dict(file="worlds.html", name="Cartridge Worlds",
+                   blurb="One song for each <a href=\"https://worlds.retroverse.studio/\">Cartridge World</a>, where old carts by different makers are read as the chapters of one story.",
+                   pic="img/album-worlds.jpg"),
+    "classics": dict(file="classics.html", name="Cartridge Classics",
+                     blurb="Tribute songs about classic 2600 cartridges and the stories around them. Some are riddles: the song never names its cartridge.",
+                     pic=None),
+    "machine": dict(file="machine.html", name="The Machine",
+                    blurb="Songs about the console itself: its switches, its cheaper chip, its 128 bytes and the beam it races.",
+                    pic=None),
+}
+TRADEMARKS = ("Atari and Atari 2600 are trademarks of their owner. The cartridges named on these pages belong to their makers "
+              "and owners, who have no part in these songs.")
+
 songs = json.loads((ROOT / "songs.json").read_text())
 live = [s for s in songs if s["stage"] in LIVE]
 later = [s for s in songs if s["stage"] not in LIVE]
 
 
+def picture(s):
+    for ext in ("png", "jpg"):
+        img = ROOT / "site" / "img" / f"{s['slug']}.{ext}"
+        if img.exists():
+            from PIL import Image
+            w, h = Image.open(img).size
+            alt = f"A frame from {s['game']}" if ext == "png" else f"The painting for the Cartridge World {s['game']}"
+            link = s.get("page")
+            tag = f'<img src="img/{img.name}" width="{w}" height="{h}" alt="{a(alt)}" loading="lazy">'
+            return f'<a href="{a(link)}">{tag}</a>' if link else tag
+    return ""
+
+
+def credit(s):
+    g = f'<a href="{a(s["page"])}">{e(s["game"])}</a>' if s.get("page") else e(s["game"])
+    if s["album"] == "worlds":
+        return f'A song for the Cartridge World {g} · {e(s["genre"])}'
+    if s["album"] == "machine":
+        return f'A song about the 2600: {g} · {e(s["genre"])}'
+    if s["album"] == "classics":
+        return (f'A riddle · {e(s["genre"])}' if s.get("riddle") else f'A tribute to {g} · {e(s["genre"])}')
+    return f'A song for {g} · {e(s["genre"])}'
+
+
 def card(s, n):
-    mp3 = next((ROOT / "songs" / s["slug"]).glob("*.mp3"))
+    mp3 = next(p for p in (ROOT / "songs" / s["slug"]).glob("*.mp3") if not p.name.startswith("._"))
     txt = mp3.with_suffix(".txt")
     words = txt.read_text().split("\n\n", 1)[1].rsplit("\n\nWords and music", 1)[0].strip()
-    img = f"img/{s['slug']}.png"
-    pic = (f'<a href="{a(s["page"])}"><img src="{img}" width="640" height="424" alt="A frame from {a(s["game"])}" loading="lazy"></a>'
-           if (ROOT / "site" / img).exists() else "")
-    return f"""<article class="song" id="{s['slug']}">
+    pic = picture(s)
+    carts = (f'<p class="carts">The carts: {e(", ".join(s["carts"]))}</p>' if s.get("carts") else "")
+    riddle = (f'<details class="riddle"><summary>Which cartridge?</summary><p>{e(s["riddle"])}</p></details>'
+              if s.get("riddle") else "")
+    return f"""<article class="song{'' if pic else ' nopic'}" id="{s['slug']}">
   {pic}
   <div>
     <p class="num">{n:02d}</p>
     <h3>{e(s['title'])}</h3>
-    <p class="game">A song for <a href="{a(s['page'])}">{e(s['game'])}</a> · {e(s['genre'])}</p>
+    <p class="game">{credit(s)}</p>
     <p>{e(s['about'])}</p>
+    {carts}
     <audio controls preload="none" src="songs/{s['slug']}/{mp3.name}"></audio>
     <p class="links"><a href="songs/{s['slug']}/{mp3.name}" download>MP3, {mp3.stat().st_size / 1e6:.1f} MB</a> · <a href="songs/{s['slug']}/{txt.name}">Lyrics</a> · version {s['version']}</p>
+    {riddle}
     <details><summary>The words</summary><p class="words">{e(words)}</p></details>
   </div>
 </article>"""
 
 
-parts, n = [], 0
-for vol in dict.fromkeys(s["volume"] for s in live):
-    label = f"{VOLUMES[vol]}: {vol}" if vol in VOLUMES else vol
-    cards = []
-    for s in (x for x in live if x["volume"] == vol):
-        n += 1
-        cards.append(card(s, n))
-    parts.append(f'<section class="volume"><h2>{e(label)}</h2>\n' + "\n".join(cards) + "</section>")
-still = (f'<section class="prose">\n  <h2>Still to come</h2>\n  <p>{len(later)} more songs, one for each of these: '
-         + ", ".join(f'<a href="{a(s["page"])}">{e(s["game"])}</a>' for s in later) + '.</p>\n</section>') if later else ""
-to_come = ", ".join(f'<a href="{a(s["page"])}">{e(s["game"])}</a>' for s in later)
-
-page = f"""<!DOCTYPE html>
+def shell(title, desc, here, body, script=""):
+    albums = "".join(f'<a href="{x["file"]}"{" aria-current=page" if k == here else ""}>{e(x["name"])}</a>'
+                     for k, x in ALBUMS.items() if any(s["album"] == k for s in live))
+    return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Third Voice: songs for Atari 2600 games</title>
-<meta name="description" content="Free songs with lyrics, one for each of RetroVerse Studios' Atari 2600 games. The console has two sound channels. These songs are the third.">
-<meta property="og:title" content="Third Voice">
-<meta property="og:description" content="Free songs with lyrics, one for each of RetroVerse Studios' Atari 2600 games.">
+<title>{e(title)}</title>
+<meta name="description" content="{a(desc)}">
+<meta property="og:title" content="{a(title)}">
+<meta property="og:description" content="{a(desc)}">
 <meta property="og:image" content="https://third-voice.retroverse.studio/img/last-spur.png">
 <link rel="icon" href="favicon.svg">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="stripe"></div>
-<nav><div class="wrap"><a class="mark" href="./">THIRD VOICE</a><span class="links">
-  <a href="#songs">Songs</a><a href="#made">How they are made</a><a href="{REPO}">GitHub</a><a href="https://2600.retroverse.studio/">RetroVerse 2600</a></span></div></nav>
+<nav><div class="wrap"><a class="mark" href="./">THIRD VOICE</a><span class="links nav-albums">
+  {albums}<a href="making-of.html">How they are made</a><a href="{REPO}">GitHub</a></span></div></nav>
 <main>
-<header><div class="wrap">
-  <h1>Third Voice<span class="bars" aria-hidden="true"><i style="height:45%;background:var(--blue)"></i><i style="height:70%;background:var(--green)"></i><i style="height:100%;background:var(--yellow)"></i></span></h1>
-  <p class="lede">Songs for Atari 2600 games. The console has two sound channels. These songs are the third.</p>
-  <p class="sub">One song for each of <a href="https://2600.retroverse.studio/">RetroVerse Studios' games</a>, made from the game's own world. They are for listening, not music from the cartridges. Every song is free to download, with its lyrics.</p>
-  <button class="btn" id="all" type="button">Play all {len(live)} songs</button>
-</div></header>
-<div class="wrap" id="songs">
-{chr(10).join(parts)}
-{still}
-<section class="prose" id="made">
-  <h2>How they are made</h2>
-  <p>A generative AI model drafts each song's words from the game's manual, book or comic. A music model on my own server sings them, through <a href="https://github.com/michael-borck/canturia">Canturía</a>, three times over. A program checks each take's words against the lyrics, and I listen to all three and keep one. <a href="making-of.html">How the songs are made</a> has the steps, the software and every take's results.</p>
-</section>
-</div>
+{body}
 </main>
 <footer><div class="wrap prose">
   <p><strong>Who made this, and how.</strong> I have followed the Atari 2600 scene for years, mostly from the edges, and I am not an expert; the people who built the scene are. Working with generative AI models lets me make things I could not make alone. The words, the music and the singing here were made by generative AI models under my direction, and I picked each song by listening. <a href="ai-use.html">How AI was used</a> says which parts the models made and how the work is checked.</p>
   <p>More: <a href="https://2600.retroverse.studio/">RetroVerse 2600</a> · <a href="https://worlds.retroverse.studio/">Cartridge Worlds</a> · the book <a href="https://michael-borck.github.io/design-the-game-direct-ai/"><em>Design the Game, Direct the AI</em></a></p>
-  <p>Songs and lyrics under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>, code under MIT. Michael Borck · <a href="https://retroverse.studio/">RetroVerse Studios</a></p>
+  <p>Songs and lyrics under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>, code under MIT. {TRADEMARKS} Michael Borck · <a href="https://retroverse.studio/">RetroVerse Studios</a></p>
 </div></footer>
-<script>
-// One song at a time; "Play all" plays each song in order.
-const players = [...document.querySelectorAll('audio')];
-let playAll = false;
-document.addEventListener('play', e => {{
-  players.forEach(p => {{ if (p !== e.target) p.pause(); p.closest('.song').classList.toggle('playing', p === e.target); }});
-}}, true);
-players.forEach((p, i) => p.addEventListener('ended', () => {{
-  p.closest('.song').classList.remove('playing');
-  if (playAll && players[i + 1]) {{ players[i + 1].scrollIntoView({{behavior: 'smooth', block: 'center'}}); players[i + 1].play(); }}
-  else playAll = false;
-}}));
-document.getElementById('all').addEventListener('click', () => {{ playAll = true; players[0].currentTime = 0; players[0].play(); }});
-</script>
+{script}
 </body>
 </html>
 """
-(ROOT / "site" / "index.html").write_text(page)
+
+
+BARS = ('<span class="bars" aria-hidden="true"><i style="height:45%;background:var(--blue)"></i>'
+        '<i style="height:70%;background:var(--green)"></i><i style="height:100%;background:var(--yellow)"></i></span>')
+PLAYER_JS = """<script>
+// One song at a time; "Play all" plays each song on the page in order.
+const players = [...document.querySelectorAll('audio')];
+let playAll = false;
+document.addEventListener('play', e => {
+  players.forEach(p => { if (p !== e.target) p.pause(); p.closest('.song').classList.toggle('playing', p === e.target); });
+}, true);
+players.forEach((p, i) => p.addEventListener('ended', () => {
+  p.closest('.song').classList.remove('playing');
+  if (playAll && players[i + 1]) { players[i + 1].scrollIntoView({behavior: 'smooth', block: 'center'}); players[i + 1].play(); }
+  else playAll = false;
+}));
+document.getElementById('all').addEventListener('click', () => { playAll = true; players[0].currentTime = 0; players[0].play(); });
+</script>"""
+
+written = []
+for key, al in ALBUMS.items():
+    mine = [s for s in live if s["album"] == key]
+    out = ROOT / "site" / al["file"]
+    if not mine:
+        out.unlink(missing_ok=True)
+        continue
+    parts, n = [], 0
+    for vol in dict.fromkeys(s["volume"] for s in mine):
+        label = f"{VOLUMES[vol]}: {vol}" if vol in VOLUMES else ""
+        cards = []
+        for s in (x for x in mine if x["volume"] == vol):
+            n += 1
+            cards.append(card(s, n))
+        h2 = f"<h2>{e(label)}</h2>\n" if label else ""
+        parts.append(f'<section class="volume">{h2}' + "\n".join(cards) + "</section>")
+    todo = [s for s in later if s["album"] == key]
+    still = (f'<section class="prose">\n  <h2>Still to come</h2>\n  <p>{len(todo)} more songs, one for each of these: '
+             + ", ".join(f'<a href="{a(s["page"])}">{e(s["game"])}</a>' if s.get("page") else e(s["game"]) for s in todo)
+             + '.</p>\n</section>') if todo and key == "games" else ""
+    body = f"""<header><div class="wrap">
+  <p class="num">THIRD VOICE · {len(mine)} SONGS</p>
+  <h1>{e(al['name'])}{BARS}</h1>
+  <p class="lede">{al['blurb']}</p>
+  <p class="sub">They are for listening, not music from the cartridges. Every song is free to download, with its lyrics.</p>
+  <button class="btn" id="all" type="button">Play all {len(mine)} songs</button>
+</div></header>
+<div class="wrap" id="songs">
+{chr(10).join(parts)}
+{still}
+</div>"""
+    out.write_text(shell(f"{al['name']}: Third Voice", re.sub("<[^>]+>", "", al["blurb"]), key, body, PLAYER_JS))
+    written.append((key, len(mine)))
+
+tiles = []
+for key, al in ALBUMS.items():
+    count = sum(s["album"] == key for s in live)
+    pic = (f'<img src="{al["pic"]}" alt="" loading="lazy">' if al["pic"] else
+           '<i style="height:45%;background:var(--blue)"></i><i style="height:70%;background:var(--green)"></i><i style="height:100%;background:var(--yellow)"></i>')
+    if count:
+        act = f'<p class="count">{count} SONGS</p>', f'<a class="btn" href="{al["file"]}">Listen</a>'
+    else:
+        act = '<p class="count soon">COMING SOON</p>', ""
+    tiles.append(f"""<article class="album"><div class="pic{'' if al['pic'] else ' bars-pic'}">{pic}</div><div class="in">
+  {act[0]}<h2>{e(al['name'])}</h2><p>{al['blurb']}</p>{act[1]}
+</div></article>""")
+slugs = {s["slug"]: ALBUMS[s["album"]]["file"] for s in live}
+index = f"""<header><div class="wrap">
+  <h1>Third Voice{BARS}</h1>
+  <p class="lede">Songs for Atari 2600 cartridges. The console has two sound channels. These songs are the third.</p>
+  <p class="sub">{len(live)} songs in {len(written)} albums, for listening, not music from the cartridges. Every song is free to download, with its lyrics.</p>
+</div></header>
+<div class="wrap">
+<div class="albums">
+{chr(10).join(tiles)}
+</div>
+<section class="prose" id="made">
+  <h2>How they are made</h2>
+  <p>A generative AI model drafts each song's words from its sources: a game's manual, book or comic, a Cartridge World's page, or, for the classics and the machine, the book <a href="https://michael-borck.github.io/design-the-game-direct-ai/"><em>Design the Game, Direct the AI</em></a> and published histories, with each fact checked. A music model on my own server sings them, through <a href="https://github.com/michael-borck/canturia">Canturía</a>, three times over. A program checks each take's words against the lyrics, and I listen to all three and keep one. <a href="making-of.html">How the songs are made</a> has the steps, the software and the results.</p>
+</section>
+</div>"""
+# Songs used to sit on this page; send an old link such as /#last-spur to the song's album.
+redirect = f"""<script>
+const where = {json.dumps(slugs)};
+const h = location.hash.slice(1);
+if (where[h]) location.replace(where[h] + '#' + h);
+</script>"""
+(ROOT / "site" / "index.html").write_text(shell("Third Voice: songs for Atari 2600 cartridges",
+    "Free songs with lyrics about Atari 2600 cartridges. The console has two sound channels. These songs are the third.",
+    "", index, redirect))
 (ROOT / "site" / "style.css").write_text(CSS)
 # The Pages workflow copies songs/ into the site when it publishes. A local
 # copy (ignored by git) lets the site be opened and checked here.
 shutil.copytree(ROOT / "songs", ROOT / "site" / "songs", dirs_exist_ok=True,
                 ignore=shutil.ignore_patterns("._*"))
-print(f"{len(live)} songs on the page, {len(later)} to come")
+print(", ".join(f"{k} {n}" for k, n in written), f"· {len(later)} to come")

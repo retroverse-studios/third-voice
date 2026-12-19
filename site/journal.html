@@ -13,7 +13,7 @@
 <body class="page-journal">
 <div class="stripe"></div>
 <nav><div class="wrap"><a class="mark" href="./">THIRD VOICE</a><span class="links">
-  <a href="./#songs">Songs</a><a href="making-of.html">How they are made</a><a href="journal.html">Journal</a><a href="https://github.com/retroverse-studios/third-voice">GitHub</a></span></div></nav>
+  <a href="./">The albums</a><a href="making-of.html">How they are made</a><a href="journal.html">Journal</a><a href="https://github.com/retroverse-studios/third-voice">GitHub</a></span></div></nav>
 <main>
 <header class="doc-head"><div class="wrap">
   <p class="over">THIRD VOICE · <a href="./">ALL THE SONGS</a></p>
@@ -21,7 +21,7 @@
   
 </div></header>
 <div class="wrap doc-wrap has-toc">
-  <nav class="toc" aria-label="Contents"><ol><li class="l2"><a href="#2026-12-17-the-idea-and-four-lyrics">2026-12-17: the idea, and four lyrics</a></li><li class="l2"><a href="#2026-12-18-the-picks">2026-12-18: the picks</a></li><li class="l2"><a href="#2026-12-19-all-31-picked">2026-12-19: All 31 picked</a></li><li class="l2"><a href="#2026-12-19-all-35-out">2026-12-19: All 35 out</a></li></ol></nav>
+  <nav class="toc" aria-label="Contents"><ol><li class="l2"><a href="#2026-12-17-the-idea-and-four-lyrics">2026-12-17: the idea, and four lyrics</a></li><li class="l2"><a href="#2026-12-18-the-picks">2026-12-18: the picks</a></li><li class="l2"><a href="#2026-12-19-all-31-picked">2026-12-19: All 31 picked</a></li><li class="l2"><a href="#2026-12-19-all-35-out">2026-12-19: All 35 out</a></li><li class="l2"><a href="#2026-12-19-four-albums">2026-12-19: Four albums</a></li></ol></nav>
   <article class="doc">
 <p>Raw notes for a later account of how this was made.</p>
 <h2 id="2026-12-17-the-idea-and-four-lyrics">2026-12-17: the idea, and four lyrics</h2>
@@ -128,6 +128,8 @@
 <h2 id="2026-12-19-all-35-out">2026-12-19: All 35 out</h2>
 <p>With Michael's go-ahead, the 31 new songs went public. <code>tools/to_game.py</code> learnt the other game pages: where each one's song section goes, how its headings and buttons are written, and that some pages hold several songs (Dot &amp; Dash and Stella's Evolution have two each, in <code>song/&lt;slug&gt;/</code> folders). Each song went onto its game's page with a player, the download, the words and a "Listen" button near the top, and each repo's <code>AI-USE.md</code> got a note on its song or songs. The Keepers and Deep Six songs went on each game's own page. Twenty-Seven Fields, built with the landing kit, got a lyrics page; its kit check passed. Long Haul had another session's work in progress, so only the song's own changes were committed there. Stella's Evolution has no <code>AI-USE.md</code>, so its note could not be added.</p>
 <p>The song sections were checked in screenshots on eight of the pages, in each of their layouts, before they were pushed. The album page now lists all 35, with pictures from the RetroVerse 2600 hub where it had one.</p>
+<h2 id="2026-12-19-four-albums">2026-12-19: Four albums</h2>
+<p>Michael's call: Third Voice is the third voice for any cartridge, not only his own games, so it holds every song. The site now has a front page and a page for each album: RetroVerse Games (35), Cartridge Worlds (12), The Machine (6), and Cartridge Classics, which is still being sung. The worlds and machine songs moved here from the Cartridge Classics workshop with a new tool, <code>tools/import_songs.py</code>, which also sets each MP3's album tag to "Third Voice: <album>". Each Cartridge World's page got a song section and a "Listen to the song" button, playing the MP3 from this site (<code>tools/to_world.py</code> writes the song into the world's file), and the worlds hub got a "Listen to the world songs" button. An old link to a song on the front page, such as <code>/#last-spur</code>, is sent on to the song's album page.</p>
 
   </article>
 </div>

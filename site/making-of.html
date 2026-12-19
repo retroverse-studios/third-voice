@@ -13,7 +13,7 @@
 <body class="page-making-of">
 <div class="stripe"></div>
 <nav><div class="wrap"><a class="mark" href="./">THIRD VOICE</a><span class="links">
-  <a href="./#songs">Songs</a><a href="making-of.html">How they are made</a><a href="journal.html">Journal</a><a href="https://github.com/retroverse-studios/third-voice">GitHub</a></span></div></nav>
+  <a href="./">The albums</a><a href="making-of.html">How they are made</a><a href="journal.html">Journal</a><a href="https://github.com/retroverse-studios/third-voice">GitHub</a></span></div></nav>
 <main>
 <header class="doc-head"><div class="wrap">
   <p class="over">THIRD VOICE · <a href="./">ALL THE SONGS</a></p>
@@ -21,7 +21,7 @@
   
 </div></header>
 <div class="wrap doc-wrap has-toc">
-  <nav class="toc" aria-label="Contents"><ol><li class="l2"><a href="#the-steps">The steps</a></li><li class="l2"><a href="#the-software">The software</a></li><li class="l2"><a href="#the-first-four-songs">The first four songs</a></li><li class="l2"><a href="#the-other-31-songs">The other 31 songs</a></li><li class="l2"><a href="#what-was-decided-along-the-way">What was decided along the way</a></li><li class="l2"><a href="#making-a-song-again">Making a song again</a></li></ol></nav>
+  <nav class="toc" aria-label="Contents"><ol><li class="l2"><a href="#the-steps">The steps</a></li><li class="l2"><a href="#the-software">The software</a></li><li class="l2"><a href="#the-first-four-songs">The first four songs</a></li><li class="l2"><a href="#the-other-31-songs">The other 31 songs</a></li><li class="l2"><a href="#the-cartridge-worlds-and-the-machine">The Cartridge Worlds and the Machine</a></li><li class="l2"><a href="#what-was-decided-along-the-way">What was decided along the way</a></li><li class="l2"><a href="#making-a-song-again">Making a song again</a></li></ol></nav>
   <article class="doc">
 <p>Each song starts from a game's own documents, is sung several times by a music model on my own server, and is released only after I have listened to every take and chosen one. This page describes the steps, the software and what was tried, and grows as songs are added. The day-by-day notes are in <a href="journal.html">the journal</a>.</p>
 <h2 id="the-steps">The steps</h2>
@@ -438,6 +438,182 @@
 <li>Two takes clearly lost their words: the third of Phosphor Deep (52%) and the first of Cloudbase (63%). Neither was chosen.</li>
 <li>The singing stopped partway once, when an update on the music server broke it. <code>sing.py</code> now stops after three failures in a row instead of failing every song.</li>
 </ul>
+<h2 id="the-cartridge-worlds-and-the-machine">The Cartridge Worlds and the Machine</h2>
+<p>These songs are not about RetroVerse Studios' own games, so they were written in a separate workshop, Cartridge Classics, with the same tools, and brought here when they were picked (<code>tools/import_songs.py</code>). Each Cartridge World's song keeps to what the world's own page says, and names none of its carts, makers or characters. The Machine's songs were checked, fact by fact, against the book <em>Design the Game, Direct the AI</em>, the Stella Programmer's Guide, Kevin Horton's notes on bank switching and encyclopedia articles on the 2600 and its chip. A fact the sources disagreed on, such as the console's launch price, was left out.</p>
+<p>Each song had three takes, and I picked one of each on the same kind of listening page.</p>
+<table>
+<thead>
+<tr>
+<th>For</th>
+<th>Song</th>
+<th>Style</th>
+<th>Chosen</th>
+<th>Chosen take</th>
+<th>Word check, all three takes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The Ark Cycle</td>
+<td>Sail On, Little Ark</td>
+<td>space rock sea shanty</td>
+<td>Take 1</td>
+<td>2:51, 93%</td>
+<td>93–96%</td>
+</tr>
+<tr>
+<td>The Cartridge Games</td>
+<td>A Nation of One</td>
+<td>stadium pop anthem</td>
+<td>Take 1</td>
+<td>2:57, 90%</td>
+<td>90–92%</td>
+</tr>
+<tr>
+<td>The Chalice Kingdom</td>
+<td>What Became of the Chalice</td>
+<td>folk ballad</td>
+<td>Take 2</td>
+<td>3:47, 92%</td>
+<td>92–95%</td>
+</tr>
+<tr>
+<td>The Last Range</td>
+<td>The Silver Watch</td>
+<td>cowboy ballad</td>
+<td>Take 1</td>
+<td>3:13, 97%</td>
+<td>92–97%</td>
+</tr>
+<tr>
+<td>Lights Out</td>
+<td>One Small Light</td>
+<td>dark synth ballad</td>
+<td>Take 3</td>
+<td>3:46, 99%</td>
+<td>97–99%</td>
+</tr>
+<tr>
+<td>The Long War</td>
+<td>Nobody Remembers</td>
+<td>solemn marching folk</td>
+<td>Take 2</td>
+<td>3:14, 84%</td>
+<td>84–98%</td>
+</tr>
+<tr>
+<td>One Bad Day</td>
+<td>Stop the Presses</td>
+<td>ska</td>
+<td>Take 3</td>
+<td>2:44, 92%</td>
+<td>87–92%</td>
+</tr>
+<tr>
+<td>One Driver</td>
+<td>Number Nine</td>
+<td>heartland rock road song</td>
+<td>Take 3</td>
+<td>3:48, 92%</td>
+<td>91–94%</td>
+</tr>
+<tr>
+<td>One Year</td>
+<td>The Almanac</td>
+<td>gentle folk</td>
+<td>Take 3</td>
+<td>3:27, 98%</td>
+<td>94–98%</td>
+</tr>
+<tr>
+<td>The Other Expeditions</td>
+<td>Leave a Rope</td>
+<td>adventure folk rock</td>
+<td>Take 2</td>
+<td>3:27, 97%</td>
+<td>92–97%</td>
+</tr>
+<tr>
+<td>The Space Age</td>
+<td>Flight One-Oh-One</td>
+<td>1960s space-age pop</td>
+<td>Take 3</td>
+<td>3:37, 84%</td>
+<td>82–88%</td>
+</tr>
+<tr>
+<td>The Resort</td>
+<td>A Week at Halcyon Key</td>
+<td>lounge pop</td>
+<td>Take 3</td>
+<td>3:51, 89%</td>
+<td>52–89%</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>For</th>
+<th>Song</th>
+<th>Style</th>
+<th>Chosen</th>
+<th>Chosen take</th>
+<th>Word check, all three takes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The console</td>
+<td>Six Switches</td>
+<td>late-1970s funk pop</td>
+<td>Take 2</td>
+<td>3:26, 86%</td>
+<td>86–90%</td>
+</tr>
+<tr>
+<td>The 6507</td>
+<td>The Cheaper Chip</td>
+<td>blues shuffle</td>
+<td>Take 3</td>
+<td>4:26, 93%</td>
+<td>91–93%</td>
+</tr>
+<tr>
+<td>Racing the beam</td>
+<td>Racing the Beam</td>
+<td>driving synth-pop</td>
+<td>Take 1</td>
+<td>3:32, 89%</td>
+<td>89–95%</td>
+</tr>
+<tr>
+<td>128 bytes of RAM</td>
+<td>A Hundred and Twenty-Eight</td>
+<td>quiet piano ballad</td>
+<td>Take 2</td>
+<td>3:18, 83%</td>
+<td>83–96%</td>
+</tr>
+<tr>
+<td>Bank switching</td>
+<td>Swap the Banks</td>
+<td>comic patter song</td>
+<td>Take 1</td>
+<td>2:29, 89%</td>
+<td>89–90%</td>
+</tr>
+<tr>
+<td>Design the Game, Direct the AI</td>
+<td>Keep the Thinking</td>
+<td>bright indie rock</td>
+<td>Take 3</td>
+<td>2:47, 92%</td>
+<td>90–92%</td>
+</tr>
+</tbody>
+</table>
+<p>One take was clearly lost: the second of A Week at Halcyon Key, heard at 52%. "One-oh-one" in Flight One-Oh-One was rarely transcribed as sung, which is why that song scored lower.</p>
 <h2 id="what-was-decided-along-the-way">What was decided along the way</h2>
 <ul>
 <li><strong>Music to listen to, separate from the cartridges.</strong> The songs are not in the games, and the first songs do not borrow from the games' own tunes.</li>

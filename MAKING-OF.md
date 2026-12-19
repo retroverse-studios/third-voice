@@ -94,6 +94,38 @@ Some things the check found:
 - Two takes clearly lost their words: the third of Phosphor Deep (52%) and the first of Cloudbase (63%). Neither was chosen.
 - The singing stopped partway once, when an update on the music server broke it. `sing.py` now stops after three failures in a row instead of failing every song.
 
+## The Cartridge Worlds and the Machine
+
+These songs are not about RetroVerse Studios' own games, so they were written in a separate workshop, Cartridge Classics, with the same tools, and brought here when they were picked (`tools/import_songs.py`). Each Cartridge World's song keeps to what the world's own page says, and names none of its carts, makers or characters. The Machine's songs were checked, fact by fact, against the book *Design the Game, Direct the AI*, the Stella Programmer's Guide, Kevin Horton's notes on bank switching and encyclopedia articles on the 2600 and its chip. A fact the sources disagreed on, such as the console's launch price, was left out.
+
+Each song had three takes, and I picked one of each on the same kind of listening page.
+
+| For | Song | Style | Chosen | Chosen take | Word check, all three takes |
+| --- | --- | --- | --- | --- | --- |
+| The Ark Cycle | Sail On, Little Ark | space rock sea shanty | Take 1 | 2:51, 93% | 93–96% |
+| The Cartridge Games | A Nation of One | stadium pop anthem | Take 1 | 2:57, 90% | 90–92% |
+| The Chalice Kingdom | What Became of the Chalice | folk ballad | Take 2 | 3:47, 92% | 92–95% |
+| The Last Range | The Silver Watch | cowboy ballad | Take 1 | 3:13, 97% | 92–97% |
+| Lights Out | One Small Light | dark synth ballad | Take 3 | 3:46, 99% | 97–99% |
+| The Long War | Nobody Remembers | solemn marching folk | Take 2 | 3:14, 84% | 84–98% |
+| One Bad Day | Stop the Presses | ska | Take 3 | 2:44, 92% | 87–92% |
+| One Driver | Number Nine | heartland rock road song | Take 3 | 3:48, 92% | 91–94% |
+| One Year | The Almanac | gentle folk | Take 3 | 3:27, 98% | 94–98% |
+| The Other Expeditions | Leave a Rope | adventure folk rock | Take 2 | 3:27, 97% | 92–97% |
+| The Space Age | Flight One-Oh-One | 1960s space-age pop | Take 3 | 3:37, 84% | 82–88% |
+| The Resort | A Week at Halcyon Key | lounge pop | Take 3 | 3:51, 89% | 52–89% |
+
+| For | Song | Style | Chosen | Chosen take | Word check, all three takes |
+| --- | --- | --- | --- | --- | --- |
+| The console | Six Switches | late-1970s funk pop | Take 2 | 3:26, 86% | 86–90% |
+| The 6507 | The Cheaper Chip | blues shuffle | Take 3 | 4:26, 93% | 91–93% |
+| Racing the beam | Racing the Beam | driving synth-pop | Take 1 | 3:32, 89% | 89–95% |
+| 128 bytes of RAM | A Hundred and Twenty-Eight | quiet piano ballad | Take 2 | 3:18, 83% | 83–96% |
+| Bank switching | Swap the Banks | comic patter song | Take 1 | 2:29, 89% | 89–90% |
+| Design the Game, Direct the AI | Keep the Thinking | bright indie rock | Take 3 | 2:47, 92% | 90–92% |
+
+One take was clearly lost: the second of A Week at Halcyon Key, heard at 52%. "One-oh-one" in Flight One-Oh-One was rarely transcribed as sung, which is why that song scored lower.
+
 ## What was decided along the way
 
 - **Music to listen to, separate from the cartridges.** The songs are not in the games, and the first songs do not borrow from the games' own tunes.

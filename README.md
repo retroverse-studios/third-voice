@@ -1,18 +1,27 @@
 # Third Voice
 
-Songs for [RetroVerse Studios' Atari 2600 games](https://2600.retroverse.studio/). The console has two sound channels. These songs are the third.
+Songs for Atari 2600 cartridges. The console has two sound channels. These songs are the third.
 
 They are music to listen to, free to download with their lyrics. They are not in the cartridges.
 
 **Listen:** https://third-voice.retroverse.studio/
 
-**Status, 2026-12-19:** all 35 songs are out, on the album page and on their games' pages. [`TRACKS.md`](TRACKS.md) lists them and where each one is.
+**Status, 2026-12-19:** 53 songs are out, in three albums. Cartridge Classics comes next. [`TRACKS.md`](TRACKS.md) lists every song and where it is.
+
+| Album | Songs | About |
+| --- | --- | --- |
+| RetroVerse Games | 35 | One for each of [RetroVerse Studios' own games](https://2600.retroverse.studio/), made from the game's manual, book or comic |
+| Cartridge Worlds | 12 | One for each [Cartridge World](https://worlds.retroverse.studio/), where old carts by different makers are read as one story |
+| Cartridge Classics | coming | Tributes to classic 2600 cartridges from the book [*Design the Game, Direct the AI*](https://michael-borck.github.io/design-the-game-direct-ai/); some are riddles |
+| The Machine | 6 | Songs about the console itself |
 
 ## How it fits together
 
-- Each game's own page has its song: a player, an MP3 and the lyrics.
+- Each game's own page has its song: a player, an MP3 and the lyrics. Each Cartridge World's page plays its song from this site.
 - This repository keeps the masters, so it holds every released version of every song. The game pages get copies.
-- [The album page](https://third-voice.retroverse.studio/) lists every song in one place, grouped into volumes, with a button that plays them all.
+- [The site](https://third-voice.retroverse.studio/) has a page for each album, with a button that plays the whole album.
+- The songs for the Cartridge Worlds, the Classics and the Machine are written, sung and picked in a separate workshop, Cartridge Classics, and come here when they are released (`tools/import_songs.py`).
+- Switchbox Radio, the station that plays these songs, takes the released ones from this site. The album in each MP3's tags says which album it belongs to.
 
 | File | What |
 | --- | --- |
@@ -24,7 +33,9 @@ They are music to listen to, free to download with their lyrics. They are not in
 | [`tools/check_words.py`](tools/check_words.py) | Transcribes a take and compares it with the lyrics |
 | [`tools/pick.py`](tools/pick.py) | Makes a take the released version of its song, in `songs/` |
 | [`tools/to_game.py`](tools/to_game.py) | Puts a song on its game's page, and a note on it in the game's `AI-USE.md` |
-| [`tools/site.py`](tools/site.py) | Writes the album page, `site/index.html` |
+| [`tools/to_world.py`](tools/to_world.py) | Puts a world song on its Cartridge World page |
+| [`tools/import_songs.py`](tools/import_songs.py) | Brings released songs in from the Cartridge Classics workshop |
+| [`tools/site.py`](tools/site.py) | Writes the front page and a page for each album |
 | [`tools/listen.py`](tools/listen.py) | Makes a local page with every take beside its lyrics, for picking |
 | [`MAKING-OF.md`](MAKING-OF.md) | How the songs are made: the steps, the software, the takes and what was chosen |
 | [`JOURNAL.md`](JOURNAL.md) | Day-by-day notes behind the making-of |

@@ -2,7 +2,7 @@
 
 ## What generative AI models did
 
-- **Lyrics:** drafted the words, from the manuals, books and comics of the games.
+- **Lyrics:** drafted the words. For RetroVerse Studios' games, from their manuals, books and comics. For the Cartridge Worlds, from each world's page only. For the Machine and the Classics, from the book *Design the Game, Direct the AI* and published sources, such as the Stella Programmer's Guide and encyclopedia articles; a model checked each fact against them, and lines that could not be confirmed were left out.
 - **Music and singing:** a generative music model makes each recording from the lyrics and a short description of the style. No person sings or plays on them.
 - **Code:** wrote the tools in [`tools/`](tools/).
 - **Text:** wrote the documents.
@@ -11,17 +11,17 @@ More than one model was used. The music model's weights are licensed for non-com
 
 [`MAKING-OF.md`](MAKING-OF.md) describes each step and the software used.
 
-- **Site:** wrote the album page and the song section on each game's page. The pictures of the games are frames from the cartridges, taken from [RetroVerse 2600](https://2600.retroverse.studio/).
+- **Site:** wrote the album pages and the song section on each game's and each world's page. The pictures of the games are frames from the cartridges, taken from [RetroVerse 2600](https://2600.retroverse.studio/). The world pictures are the Cartridge Worlds paintings, made with an open image model, as that project's [`AI-USE.md`](https://github.com/retroverse-studios/cartridge-worlds/blob/main/AI-USE.md) says. The Classics and the Machine have no pictures: no box art, labels or screens of other people's games are used.
 
 There is no cover art yet.
 
 ## What Michael did
 
-Michael Borck had the idea of a song for each game, with its lyrics, gathered into an album. He chose the music model and decided that the songs are for listening, separate from the sound in the cartridges, and that they are free. He directs the work, and a song is released only when he has listened to it and approved it.
+Michael Borck had the idea of a song for each game, with its lyrics, gathered into an album, and then of the other albums: the worlds, the classics from his book, and the console itself. He chose the music model and decided that the songs are for listening, separate from the sound in the cartridges, and that they are free. He directs the work, and a song is released only when he has listened to it and approved it.
 
 ## What AI did not make
 
-The Python language and the open-source libraries the tools use were written by people. The games' own pages credit the earlier games and tools they learn from.
+The Python language and the open-source libraries the tools use were written by people. The games' own pages credit the earlier games and tools they learn from. The classic cartridges the songs are about were made by their designers and belong to their owners, who have no part in these songs; the songs sing about the cartridges, not as their characters, and use none of their music or art. The facts about the console come from the people who documented it, among them the Stella Programmer's Guide and Kevin Horton's notes on bank switching.
 
 ## How the work is checked
 

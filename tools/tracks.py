@@ -13,7 +13,7 @@ for stage in STAGES:
     out.append(f"| {stage} | {sum(s['stage'] == stage for s in songs)} |")
 out.append(f"| **All** | **{len(songs)}** |")
 for volume in dict.fromkeys(s["volume"] for s in songs):
-    out += ["", f"## {volume}", "", "| Game | Song | Style | Stage | Released |",
+    out += ["", f"## {volume}", "", "| For | Song | Style | Stage | Released |",
             "| --- | --- | --- | --- | --- |"]
     for s in songs:
         if s["volume"] != volume:
@@ -21,6 +21,7 @@ for volume in dict.fromkeys(s["volume"] for s in songs):
         assert s["stage"] in STAGES, s
         title = f"[{s['title']}](lyrics/{s['slug']}.txt)" if s["title"] else ""
         version = f"v{s['version']}" if s["version"] else ""
-        out.append(f"| [{s['game']}]({s['page']}) | {title} | {s['genre']} | {s['stage']} | {version} |")
+        game = f"[{s['game']}]({s['page']})" if s.get("page") else s["game"]
+        out.append(f"| {game} | {title} | {s['genre']} | {s['stage']} | {version} |")
 (ROOT / "TRACKS.md").write_text("\n".join(out) + "\n")
 print(f"{len(songs)} songs")
