@@ -122,6 +122,8 @@ for vol in dict.fromkeys(s["volume"] for s in live):
         n += 1
         cards.append(card(s, n))
     parts.append(f'<section class="volume"><h2>{e(label)}</h2>\n' + "\n".join(cards) + "</section>")
+still = (f'<section class="prose">\n  <h2>Still to come</h2>\n  <p>{len(later)} more songs, one for each of these: '
+         + ", ".join(f'<a href="{a(s["page"])}">{e(s["game"])}</a>' for s in later) + '.</p>\n</section>') if later else ""
 to_come = ", ".join(f'<a href="{a(s["page"])}">{e(s["game"])}</a>' for s in later)
 
 page = f"""<!DOCTYPE html>
@@ -150,10 +152,7 @@ page = f"""<!DOCTYPE html>
 </div></header>
 <div class="wrap" id="songs">
 {chr(10).join(parts)}
-<section class="prose">
-  <h2>Still to come</h2>
-  <p>{len(later)} more songs, one for each of these: {to_come}.</p>
-</section>
+{still}
 <section class="prose" id="made">
   <h2>How they are made</h2>
   <p>A generative AI model drafts each song's words from the game's manual, book or comic. A music model on my own server sings them, through <a href="https://github.com/michael-borck/canturia">Canturía</a>, three times over. A program checks each take's words against the lyrics, and I listen to all three and keep one. <a href="making-of.html">How the songs are made</a> has the steps, the software and every take's results.</p>

@@ -6,7 +6,7 @@ They are music to listen to, free to download with their lyrics. They are not in
 
 **Listen:** https://third-voice.retroverse.studio/
 
-**Status, 2026-12-18:** four songs are out, on the album page and on their games' pages: Last Spur, Wake Diver, County Seat and Lot & Block. [`TRACKS.md`](TRACKS.md) lists all 35 and where each one is.
+**Status, 2026-12-19:** all 35 songs are out, on the album page and on their games' pages. [`TRACKS.md`](TRACKS.md) lists them and where each one is.
 
 ## How it fits together
 

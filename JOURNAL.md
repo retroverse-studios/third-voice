@@ -74,3 +74,9 @@ Kept as the writers chose: the Keepers six share a chorus about the keeper's clo
 
 Michael picked a take for each of the 31 new songs on the listening page, with the words beside each take, and none was marked "none of these". His pick file is kept in `picks/`. `tools/pick.py` made each one a master in `songs/<slug>/`, version 1. With the first four, every RetroVerse game now has its song. They still have to go on their game pages and the album page.
 
+## 2026-12-19: All 35 out
+
+With Michael's go-ahead, the 31 new songs went public. `tools/to_game.py` learnt the other game pages: where each one's song section goes, how its headings and buttons are written, and that some pages hold several songs (Dot & Dash and Stella's Evolution have two each, in `song/<slug>/` folders). Each song went onto its game's page with a player, the download, the words and a "Listen" button near the top, and each repo's `AI-USE.md` got a note on its song or songs. The Keepers and Deep Six songs went on each game's own page. Twenty-Seven Fields, built with the landing kit, got a lyrics page; its kit check passed. Long Haul had another session's work in progress, so only the song's own changes were committed there. Stella's Evolution has no `AI-USE.md`, so its note could not be added.
+
+The song sections were checked in screenshots on eight of the pages, in each of their layouts, before they were pushed. The album page now lists all 35, with pictures from the RetroVerse 2600 hub where it had one.
+

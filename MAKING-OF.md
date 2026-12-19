@@ -49,6 +49,51 @@ The chosen takes are in bold. The clearest take was not always the one chosen: w
 - The shanty's answering line, "Haul away down", was never heard as written. Two takes were heard as "All the way down", which still works as a line.
 - The third take of the shanty lost its words near the end, and was the one take that clearly failed.
 
+## The other 31 songs
+
+The other 31 were made the same way, all at once. Their words were drafted from each game's own documents, and their style lines chosen to keep the album varied. Each song got three takes, and I picked every one on a listening page that shows each take's length and word-check score beside the words, then saves the picks as a file for [`tools/pick.py`](tools/pick.py). None was sent back to be sung again.
+
+| Game | Song | Style | Chosen | Chosen take | Word check, all three takes |
+| --- | --- | --- | --- | --- | --- |
+| Dot & Dash | Mind the Dots | 1980s new wave | Take 3 | 2:28, 94% | 89–94% |
+| Dot & Dash: The Open World | Hale Watches | 1970s cop-show funk | Take 3 | 2:55, 90% | 89–90% |
+| Phosphor Deep | Nothing Moves Until You Do | dark minimal synth | Take 3 | 4:29, 52% | 52–89% |
+| Please Go On | Only One Word | film-noir jazz ballad | Take 1 | 3:26, 97% | 94–97% |
+| Many Worlds | Nothing Comes Free | chamber pop | Take 2 | 2:28, 97% | 96–97% |
+| Stella Was Alone | There Had to Be More | dream pop | Take 3 | 3:12, 77% | 77–94% |
+| Stella Was Together | Not Every Climb | electropop | Take 1 | 3:26, 96% | 96–97% |
+| Spell Caster | Frost for the Ember | power metal | Take 3 | 3:40, 89% | 89–93% |
+| Stake & Claim | Stake Beside Stake | Celtic folk rock | Take 3 | 3:15, 96% | 84–97% |
+| Keepers: Arcade | Three on a Saturday | early-1980s synth rock | Take 3 | 2:52, 89% | 89–90% |
+| Keepers: Junction | Turn Her Round | railroad work song | Take 3 | 3:16, 74% | 74–81% |
+| Keepers: Paddock | Feed 'Em and Fence 'Em | 1920s hot jazz | Take 2 | 2:04, 84% | 84–88% |
+| Keepers: Roadside | Four Seconds | 1950s doo-wop rock and roll | Take 3 | 2:31, 86% | 86–90% |
+| Keepers: Island | Shore to Shore | island folk | Take 1 | 2:57, 90% | 82–90% |
+| Keepers: Airfield | Keep the Grass Down | 1940s swing | Take 2 | 2:26, 92% | 90–92% |
+| Still Life | Hold Still | chiptune synth-pop | Take 3 | 2:30, 95% | 94–95% |
+| B3/S23 | Two of Them Mine | electro-punk duet | Take 3 | 2:23, 92% | 84–92% |
+| Agar | Born by the Lamp | acoustic folk | Take 3 | 3:16, 96% | 96–97% |
+| Hands-on AI Lab | One Bead Less | 1980s synth-pop | Take 3 | 3:38, 94% | 91–94% |
+| Hands-on Security Lab | Make Them Slow | dark industrial electro | Take 3 | 2:23, 97% | 96–97% |
+| Hands-on Algorithms Lab | The Next One Better | bossa nova lounge | Take 1 | 2:50, 90% | 83–90% |
+| Hands-on CA Lab | The Only Way to Know | math rock | Take 3 | 3:58, 91% | 91–93% |
+| Soundings | Listen to the Hull | cinematic folk ballad | Take 3 | 3:23, 94% | 91–96% |
+| Downclimb | One for Home | folk-rock | Take 2 | 3:37, 92% | 90–93% |
+| Undercut | Dig On Down | dark folk-rock | Take 1 | 3:29, 92% | 85–92% |
+| Piton | Grey Rock Will Hold | cinematic folk waltz | Take 2 | 3:10, 92% | 92–93% |
+| Rail Ghost | Keep It Lit | driving folk-rock | Take 3 | 3:30, 92% | 87–92% |
+| Cloudbase | Above the Cloud | cinematic folk-rock | Take 2 | 3:13, 94% | 63–94% |
+| Long Haul | As Old as the Trip | cosmic country | Take 3 | 3:18, 92% | 89–94% |
+| Twenty-Seven Fields | When the Bell Rings | martial rock march | Take 3 | 3:11, 89% | 89–96% |
+| Mind the Walls | Every Room I Leave | post-punk | Take 1 | 3:29, 92% | 92–98% |
+
+Some things the check found:
+
+- The best take of every song but one had at least 88% of its words heard. Keepers: Junction's takes were heard at 74 to 81%, mostly on its call "Turn her round".
+- "B three, S twenty-three", the name of the Life rule in the B3/S23 song, was never transcribed as written.
+- Two takes clearly lost their words: the third of Phosphor Deep (52%) and the first of Cloudbase (63%). Neither was chosen.
+- The singing stopped partway once, when an update on the music server broke it. `sing.py` now stops after three failures in a row instead of failing every song.
+
 ## What was decided along the way
 
 - **Music to listen to, separate from the cartridges.** The songs are not in the games, and the first songs do not borrow from the games' own tunes.

@@ -1,8 +1,11 @@
 """Put a song on its game's page: python3 tools/to_game.py last-spur
 
-Copies the released MP3 into ../<repo>/site/song/, writes a section for the
-song into ../<repo>/site/index.html between two marker comments (so a new
-version replaces it), and adds a section on the song to ../<repo>/AI-USE.md.
+Copies the released MP3 into the page's song/ folder, writes a section for the
+song into the page's index.html between two marker comments (so a new version
+replaces it), adds a button near the top that jumps to it, and adds a section
+on the song to ../<repo>/AI-USE.md. PAGES says where each page is and how its
+own sections are written. Where one page carries several songs (Dot & Dash,
+Stella's Evolution), each has its own section and folder, song/<slug>/.
 
 The lyrics: if the game's site is built with the landing kit (it has
 pages/pages.json), writes ../<repo>/LYRICS.md from lyrics/<slug>.txt and
@@ -40,76 +43,167 @@ PAGES = {
                           cta_block=True),
 }
 
+# The pages added later. Keys: repo; dir (the page's folder in the repo, "" for
+# the top); before (the text the section goes in front of); inner (a wrapper
+# inside the section); h2; h2span; go and alt (button classes); wrap (the class
+# of the div around the buttons, or "" for a plain paragraph); cta_in (the first button row near the
+# top, where the "Listen" button is added); cta_cls; attrs (on the section tag).
+RETRO = dict(dir="", before='<section id="download">', inner=('<div class="container">', '</div>'),
+             h2="THE SONG", go="btn", alt="btn btn-ghost", wrap="cta-row", cta_in='<div class="cta-row">',
+             cta_cls="btn btn-ghost")
+LAB = dict(dir="", before='<section id="how">', go="btn primary", wrap="buttons", cta_in='<div class="buttons">')
+PULP = dict(dir="", before='<section id="made" style="border-top:1px solid var(--line)">',
+            attrs=' style="border-top:1px solid var(--line)"', go="btn go", wrap="buttons",
+            cta_in='<div class="buttons">')
+SERIES = dict(before='<section id="download">', go="btn primary", wrap="buttons", cta_in='<div class="buttons">')
+OPEN = dict(before='<section id="made"><div class="in">', inner=('<div class="in">', '</div>'), go="btn main",
+            wrap="go", cta_in='<div class="go">')
+LATER = {
+    "dot-and-dash": dict(repo="dot-and-dash", before='<section id="made">', h2span=True, go="btn go",
+                         wrap="buttons", cta_in='<div class="buttons">'),
+    "phosphor-deep": dict(RETRO, repo="phosphor-deep"),
+    "please-go-on": dict(PULP, repo="please-go-on"),
+    "many-worlds": dict(PULP, repo="many-worlds"),
+    "stellas-evolution-1": dict(LAB, repo="stellas-evolution", before='<section id="the-arc">'),
+    "spell-caster": dict(repo="hey-stella", dir="landing", before='  <section id="how">',
+                         inner=('<div class="container">', '</div>'), go="btn", alt="btn btn-ghost",
+                         wrap="cta-row", cta_in='<p class="cta-row">', cta_cls="btn btn-ghost"),
+    "stake-and-claim": dict(repo="stake-and-claim", before='<section id="made" class="prose">', go="btn go",
+                            wrap="buttons", cta_in='<div class="buttons">'),
+    "still-life": dict(RETRO, repo="still-life"),
+    "b3s23": dict(RETRO, repo="b3s23"),
+    "agar": dict(RETRO, repo="agar", h2="The song"),
+    "hands-on-ai": dict(LAB, repo="hands-on-ai-lab"),
+    "hands-on-security": dict(LAB, repo="hands-on-security-lab"),
+    "hands-on-algorithms": dict(LAB, repo="hands-on-algorithms-lab"),
+    "hands-on-ca": dict(LAB, repo="hands-on-ca-lab"),
+    "long-haul": dict(repo="long-haul", before='<section id="made">', go="btn go", wrap="buttons",
+                      cta_in='<div class="buttons">'),
+    "twenty-seven-fields": dict(OPEN, repo="twenty-seven-fields"),
+    "mind-the-walls": dict(OPEN, repo="mind-the-walls"),
+}
+LATER["dot-and-dash-open"] = LATER["dot-and-dash"]
+LATER["stellas-evolution-2"] = LATER["stellas-evolution-1"]
+for g in ("arcade", "junction", "paddock", "roadside", "island", "airfield"):
+    LATER[f"keepers-{g}"] = dict(SERIES, repo="keepers", dir=f"site/{g}")
+for g in ("soundings", "downclimb", "undercut", "piton", "rail-ghost", "cloudbase"):
+    LATER[f"deep-six-{g}"] = dict(SERIES, repo="deep-six", dir=f"hub/{g}")
+DEFAULTS = dict(dir="site", inner=None, h2="The song", h2span=False, alt="btn", over="", attrs="",
+                cta_cls="btn", cta="Listen to the song")
+PAGES = {k: dict(v, repo=k) for k, v in PAGES.items()}
+PAGES.update(LATER)
+
 slug = sys.argv[1]
-song = next(s for s in json.loads((ROOT / "songs.json").read_text()) if s["slug"] == slug)
-page = PAGES[song["repo"]]
-game = ROOT.parent / song["repo"]
+songs = json.loads((ROOT / "songs.json").read_text())
+song = next(s for s in songs if s["slug"] == slug)
+page = {**DEFAULTS, **PAGES[slug]}
+game = ROOT.parent / page["repo"]
+pagedir = game / page["dir"]
+# The songs that share this page, in songs.json order.
+mates = [s["slug"] for s in songs if s["slug"] in PAGES
+         and PAGES[s["slug"]]["repo"] == page["repo"] and {**DEFAULTS, **PAGES[s["slug"]]}["dir"] == page["dir"]]
+multi = len(mates) > 1
+first = mates[0] == slug
+sid = "song" if first else f"song-{slug}"
+rel = f"song/{slug}/" if multi else "song/"
+if multi:
+    START, END = f"<!-- third-voice:song:{slug} -->", f"<!-- /third-voice:song:{slug} -->"
 src = ROOT / "songs" / slug
-mp3 = next(src.glob("*.mp3"))
+mp3 = next(p for p in src.glob("*.mp3") if not p.name.startswith("._"))
 txt = mp3.with_suffix(".txt")
-dest = game / "site" / "song"
+dest = pagedir / rel
 if dest.exists():
     shutil.rmtree(dest)
 dest.mkdir(parents=True)
 shutil.copy2(mp3, dest / mp3.name)
 kit = (game / "pages" / "pages.json").exists()
+assert not (kit and multi), "a kit page with several songs needs a lyrics page for each"
 if kit:
     lyrics_href = "lyrics.html"
 else:
     shutil.copy2(txt, dest / txt.name)
-    lyrics_href = f"song/{txt.name}"
+    lyrics_href = f"{rel}{txt.name}"
 
 title = html.escape(song["title"], quote=False)
 size = f"{mp3.stat().st_size / 1e6:.1f} MB"
 words = txt.read_text().split("\n\n", 1)[1].rsplit("\n\nWords and music", 1)[0].strip()
-buttons = (f'<a class="{page["go"]}" href="song/{mp3.name}" download>Download the MP3 <small>{size}</small></a>\n'
-           f'    <a class="btn" href="{lyrics_href}">The lyrics</a>')
-buttons = f'<div class="buttons">\n    {buttons}\n  </div>' if page["wrap"] else f"<p>{buttons}</p>"
+buttons = (f'<a class="{page["go"]}" href="{rel}{mp3.name}" download>Download the MP3&nbsp;<small>{size}</small></a>\n'
+           f'    <a class="{page["alt"]}" href="{lyrics_href}">The lyrics</a>')
+if page["wrap"]:
+    buttons = f'<div class="{page["wrap"]}">\n    {buttons}\n  </div>'
+else:
+    buttons = f"<p>{buttons}</p>"
 over = f'<p class="over">{page["over"]}</p>\n  ' if page["over"] else ""
-body = f"""{over}<h2>{page['h2']}</h2>
+h2 = page["h2"] if not multi else f"A song for {html.escape(song['game'], quote=False)}"
+h2 = f"<h2><span>{h2}</span></h2>" if page["h2span"] else f"<h2>{h2}</h2>"
+body = f"""{over}{h2}
   <p><em>{title}</em>, {html.escape(song['genre'], quote=False)}. {html.escape(song['about'], quote=False)} It is a song to listen to, not music from the cartridge.</p>
-  <audio controls preload="none" src="song/{mp3.name}" style="display:block;width:100%;max-width:36rem;margin:1rem 0"></audio>
+  <audio controls preload="none" src="{rel}{mp3.name}" style="display:block;width:100%;max-width:36rem;margin:1rem 0"></audio>
   {buttons}
   <details style="margin:1rem 0"><summary>The words</summary><p style="white-space:pre-line">{html.escape(words, quote=False)}</p></details>
-  <p class="small">Words and music made with generative AI models, and picked by ear by Michael Borck from three takes. <a href="{MAKING_OF}">How the song was made</a> · <a href="{ALBUM}">A song for every game, on Third Voice</a> · CC BY-NC-SA 4.0</p>"""
+  <p class="small" style="font-size:.9em">Words and music made with generative AI models, and picked by ear by Michael Borck from three takes. <a href="{MAKING_OF}">How the song was made</a> · <a href="{ALBUM}">A song for every game, on Third Voice</a> · CC BY-NC-SA 4.0</p>"""
 if page.get("sheet"):
     body = f'<div class="sheet">\n  {body}\n  </div>'
-section = f'{START}\n<section id="song">\n  {body}\n</section>\n{END}\n\n'
+elif page["inner"]:
+    body = f'{page["inner"][0]}\n  {body}\n  {page["inner"][1]}'
+section = f'{START}\n<section id="{sid}"{page["attrs"]}>\n  {body}\n</section>\n{END}\n\n'
 
-index = game / "site" / "index.html"
+index = pagedir / "index.html"
 text = index.read_text()
 if START in text:
     text = re.sub(re.escape(START) + ".*?" + re.escape(END) + "\n\n", lambda m: section, text, flags=re.S)
 else:
     assert text.count(page["before"]) == 1, f"{index}: anchor not found once"
     text = text.replace(page["before"], section + page["before"])
-# A button at the top of the page that jumps to the song.
+# A button at the top of the page that jumps to the song (or to the first of them).
 CTA_START, CTA_END = "<!-- third-voice:cta -->", "<!-- /third-voice:cta -->"
-button = f'<a class="btn" href="#song">{page.get("cta", "Listen to the song")}</a>'
+button = f'<a class="{page["cta_cls"]}" href="#song">{page.get("cta") if not multi else "Listen to the songs"}</a>'
 if page.get("cta_block"):
     button = f'<p style="margin-top:1.2rem">{button}</p>'
 cta = f"{CTA_START}{button}{CTA_END}"
 if CTA_START in text:
     text = re.sub(re.escape(CTA_START) + ".*?" + re.escape(CTA_END), lambda m: cta, text, flags=re.S)
-else:
+elif page.get("cta_after"):
     after = page["cta_after"]
     assert text.count(after) == 1, f"{index}: button anchor not found once"
     indent = "\n    " if page.get("cta_block") else "\n      "
     text = text.replace(after, after + indent + cta)
+else:
+    at = text.index(page["cta_in"])
+    close = "</div>" if page["cta_in"].startswith("<div") else "</p>"
+    end = text.index(close, at)
+    indent = re.search(r"\n([ \t]*)" + re.escape(close), text[at:end + len(close)])
+    pad = indent.group(1) if indent else ""
+    text = text[:end].rstrip() + f"\n{pad}  {cta}\n{pad}" + text[end:]
 index.write_text(text)
 
 ai = game / "AI-USE.md"
-note = (f"## The song\n\n*{song['title']}*, the song on the game's page, is not in the cartridge. "
-        f"Generative AI models wrote its words, from {song['source']}, and made its music and singing. "
-        f"Michael Borck picked it by ear from three takes. [How the song was made]({MAKING_OF}) is told "
-        f"in the Third Voice project, which keeps a song for each game.\n\n")
-text = ai.read_text()
-if "## The song\n" in text:
-    text = re.sub(r"## The song\n\n.*?\n\n", lambda m: note, text, count=1, flags=re.S)
+family = [s for s in songs if s["slug"] in PAGES and PAGES[s["slug"]]["repo"] == page["repo"]
+          and s["stage"] in ("picked", "on game page", "in album")]
+if len(family) > 1:
+    names = [f"*{s['title']}* for {s['game']}" for s in family]
+    listed = ", ".join(names[:-1]) + " and " + names[-1]
+    note = (f"## The songs\n\nThe songs on the games' pages, {listed}, are not in the cartridges. "
+            "Generative AI models wrote their words, each from its game's own documents, and made their music "
+            "and singing. Michael Borck picked each one by ear from three takes. "
+            f"[How the songs were made]({MAKING_OF}) is told in the Third Voice project, which keeps a song "
+            "for each game.\n\n")
 else:
-    anchor = next(h for h in ("## What AI did not make", "## What was not done with AI") if h in text)
-    text = text.replace(anchor, note + anchor, 1)
-ai.write_text(text)
+    note = (f"## The song\n\n*{song['title']}*, the song on the game's page, is not in the cartridge. "
+            f"Generative AI models wrote its words, from {song['source']}, and made its music and singing. "
+            f"Michael Borck picked it by ear from three takes. [How the song was made]({MAKING_OF}) is told "
+            f"in the Third Voice project, which keeps a song for each game.\n\n")
+if ai.exists():
+    text = ai.read_text()
+    if re.search(r"^## The songs?\n", text, flags=re.M):
+        text = re.sub(r"^## The songs?\n\n.*?\n\n", lambda m: note, text, count=1, flags=re.S | re.M)
+    else:
+        anchor = next(h for h in ("## What AI did not make", "## What was not done with AI",
+                                  "## How the work is checked") if h in text)
+        text = text.replace(anchor, note + anchor, 1)
+    ai.write_text(text)
+else:
+    print(f"{slug}: {game.name} has no AI-USE.md, so no song note was added")
 
 
 def lyrics_markdown():
@@ -147,4 +241,4 @@ if kit:
             new = json.dumps(data, indent=2) + "\n"
         conf_path.write_text(new)
     subprocess.run(["node", str(ROOT.parent / "landing-kit" / "pages.mjs")], cwd=game, check=True)
-print(f"{slug}: {dest}, {index.name}, {ai.name}")
+print(f"{slug}: {dest.relative_to(ROOT.parent)}, {index.relative_to(ROOT.parent)}")
