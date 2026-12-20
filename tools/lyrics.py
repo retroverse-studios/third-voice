@@ -6,7 +6,7 @@ under its label, and the credit. A riddle keeps its answer folded away.
 
 Lists each file in pages/pages.json as lyrics-<slug>.html, so the landing kit
 (node ../landing-kit/pages.mjs) makes it a page in the site's own look.
-markdown() is also used by to_game.py for the LYRICS.md in a game's repository.
+repo_lyrics() is used by to_game.py for the LYRICS.md in a game's repository.
 """
 import json
 from pathlib import Path
@@ -63,6 +63,22 @@ def markdown(s, listen=None, heading="#"):
     if s.get("riddle"):
         out += ["<details><summary>Which cartridge?</summary>", "", s["riddle"], "", "</details>", ""]
     return out
+
+
+def repo_lyrics(family, listen):
+    """LYRICS.md for a game's repository. family: its songs; listen: slug -> where each is heard."""
+    if len(family) == 1:
+        s = family[0]
+        return "\n".join(markdown(s, listen[s["slug"]]) + ["---", "", foot(s), ""])
+    n = {2: "Two", 3: "Three", 4: "Four", 5: "Five", 6: "Six"}.get(len(family), str(len(family)))
+    out = ["# The songs", "", f"{n} songs, one for each game, from the Third Voice album "
+           f"[RetroVerse Games]({SITE}games.html).", ""]
+    for s in family:
+        out += markdown(s, listen[s["slug"]], heading="##") + [f"*Version {s['version']}.*", ""]
+    out += ["---", "", "Words and music made with generative AI models, and each song picked by ear by "
+            f"Michael Borck from three takes. [How the songs are made]({MAKING_OF}) · "
+            "[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)", ""]
+    return "\n".join(out)
 
 
 if __name__ == "__main__":

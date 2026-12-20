@@ -10,7 +10,9 @@ Stella's Evolution), each has its own section and folder, song/<slug>/.
 The lyrics: if the game's site is built with the landing kit (it has
 pages/pages.json), writes ../<repo>/LYRICS.md from lyrics/<slug>.txt and
 songs.json, lists it in pages.json, runs ../landing-kit/pages.mjs, and links
-the song section to lyrics.html. Otherwise the plain .txt goes beside the MP3.
+the song section to lyrics.html. Otherwise it writes ../<repo>/LYRICS.md with
+every song of that repository (tools/lyrics.py), ready for the kit, and the
+song section links the song's lyrics page on Third Voice until then.
 Run `node ../landing-kit/pages.mjs check` in the game's repository, then
 commit and push it.
 """
@@ -121,8 +123,7 @@ assert not (kit and multi), "a kit page with several songs needs a lyrics page f
 if kit:
     lyrics_href = "lyrics.html"
 else:
-    shutil.copy2(txt, dest / txt.name)
-    lyrics_href = f"{rel}{txt.name}"
+    lyrics_href = f"https://third-voice.retroverse.studio/lyrics-{slug}.html"
 
 title = html.escape(song["title"], quote=False)
 size = f"{mp3.stat().st_size / 1e6:.1f} MB"
@@ -227,6 +228,17 @@ def lyrics_markdown():
             "[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)", ""]
     return "\n".join(out)
 
+
+if not kit:
+    def heard(s):
+        """Where a song of this repository is played: its page, and its section there."""
+        p = {**DEFAULTS, **PAGES[s["slug"]]}
+        shared = [m["slug"] for m in songs if m["slug"] in PAGES and PAGES[m["slug"]]["repo"] == p["repo"]
+                  and {**DEFAULTS, **PAGES[m["slug"]]}["dir"] == p["dir"]]
+        return s["page"] + ("#song" if shared[0] == s["slug"] else f"#song-{s['slug']}")
+    sys.path.insert(0, str(ROOT / "tools"))
+    from lyrics import repo_lyrics
+    (game / "LYRICS.md").write_text(repo_lyrics(family, {s["slug"]: heard(s) for s in family}))
 
 if kit:
     (game / "LYRICS.md").write_text(lyrics_markdown())
