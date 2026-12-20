@@ -171,7 +171,7 @@ def card(s, n):
     <p>{e(s['about'])}</p>
     {carts}
     <audio controls preload="none" src="songs/{s['slug']}/{mp3.name}"></audio>
-    <p class="links"><a href="songs/{s['slug']}/{mp3.name}" download>MP3, {mp3.stat().st_size / 1e6:.1f} MB</a> · <a href="songs/{s['slug']}/{txt.name}">Lyrics</a> · version {s['version']}</p>
+    <p class="links"><a href="songs/{s['slug']}/{mp3.name}" download>MP3, {mp3.stat().st_size / 1e6:.1f} MB</a> · <a href="lyrics-{s['slug']}.html">Lyrics</a> · version {s['version']}</p>
     {riddle}
     <details><summary>The words</summary><p class="words">{e(words)}</p></details>
   </div>

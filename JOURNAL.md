@@ -84,3 +84,9 @@ The song sections were checked in screenshots on eight of the pages, in each of 
 
 Michael's call: Third Voice is the third voice for any cartridge, not only his own games, so it holds every song. The site now has a front page and a page for each album: RetroVerse Games (35), Cartridge Worlds (12), The Machine (6), and Cartridge Classics, which is still being sung. The worlds and machine songs moved here from the Cartridge Classics workshop with a new tool, `tools/import_songs.py`, which also sets each MP3's album tag to "Third Voice: <album>". Each Cartridge World's page got a song section and a "Listen to the song" button, playing the MP3 from this site (`tools/to_world.py` writes the song into the world's file), and the worlds hub got a "Listen to the world songs" button. An old link to a song on the front page, such as `/#last-spur`, is sent on to the song's album page.
 
+
+## 2026-12-20: The classics, and lyrics in markdown
+
+The last 16 classics were sung, three takes each, after a network drop stopped the first run partway. The word check scored two takes of H.E.R.O.'s song at 0%: the transcriber had stuck on the long instrumental opening, and both were sung in full. `check_words.py` was changed so it no longer carries text from one stretch to the next, and the two scored 96% and 94%. Michael picked one take of each, and all 20 came here with `tools/import_songs.py classics`. Before they went public, each riddle song's description, tags and lyrics were checked for its cartridge's name. With that, all four albums are out: 73 songs.
+
+Michael asked for every song's lyrics in markdown, since the landing kit makes a page in each site's own look from markdown. `tools/lyrics.py` writes `lyrics/<slug>.md` for every song, and the kit makes each one a lyrics page here, which the album pages and the Cartridge World pages now link instead of the plain text file. Each game's repository gets the same markdown as `LYRICS.md`.

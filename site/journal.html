@@ -21,7 +21,7 @@
   
 </div></header>
 <div class="wrap doc-wrap has-toc">
-  <nav class="toc" aria-label="Contents"><ol><li class="l2"><a href="#2026-12-17-the-idea-and-four-lyrics">2026-12-17: the idea, and four lyrics</a></li><li class="l2"><a href="#2026-12-18-the-picks">2026-12-18: the picks</a></li><li class="l2"><a href="#2026-12-19-all-31-picked">2026-12-19: All 31 picked</a></li><li class="l2"><a href="#2026-12-19-all-35-out">2026-12-19: All 35 out</a></li><li class="l2"><a href="#2026-12-19-four-albums">2026-12-19: Four albums</a></li></ol></nav>
+  <nav class="toc" aria-label="Contents"><ol><li class="l2"><a href="#2026-12-17-the-idea-and-four-lyrics">2026-12-17: the idea, and four lyrics</a></li><li class="l2"><a href="#2026-12-18-the-picks">2026-12-18: the picks</a></li><li class="l2"><a href="#2026-12-19-all-31-picked">2026-12-19: All 31 picked</a></li><li class="l2"><a href="#2026-12-19-all-35-out">2026-12-19: All 35 out</a></li><li class="l2"><a href="#2026-12-19-four-albums">2026-12-19: Four albums</a></li><li class="l2"><a href="#2026-12-20-the-classics-and-lyrics-in-markdown">2026-12-20: The classics, and lyrics in markdown</a></li></ol></nav>
   <article class="doc">
 <p>Raw notes for a later account of how this was made.</p>
 <h2 id="2026-12-17-the-idea-and-four-lyrics">2026-12-17: the idea, and four lyrics</h2>
@@ -130,6 +130,9 @@
 <p>The song sections were checked in screenshots on eight of the pages, in each of their layouts, before they were pushed. The album page now lists all 35, with pictures from the RetroVerse 2600 hub where it had one.</p>
 <h2 id="2026-12-19-four-albums">2026-12-19: Four albums</h2>
 <p>Michael's call: Third Voice is the third voice for any cartridge, not only his own games, so it holds every song. The site now has a front page and a page for each album: RetroVerse Games (35), Cartridge Worlds (12), The Machine (6), and Cartridge Classics, which is still being sung. The worlds and machine songs moved here from the Cartridge Classics workshop with a new tool, <code>tools/import_songs.py</code>, which also sets each MP3's album tag to "Third Voice: <album>". Each Cartridge World's page got a song section and a "Listen to the song" button, playing the MP3 from this site (<code>tools/to_world.py</code> writes the song into the world's file), and the worlds hub got a "Listen to the world songs" button. An old link to a song on the front page, such as <code>/#last-spur</code>, is sent on to the song's album page.</p>
+<h2 id="2026-12-20-the-classics-and-lyrics-in-markdown">2026-12-20: The classics, and lyrics in markdown</h2>
+<p>The last 16 classics were sung, three takes each, after a network drop stopped the first run partway. The word check scored two takes of H.E.R.O.'s song at 0%: the transcriber had stuck on the long instrumental opening, and both were sung in full. <code>check_words.py</code> was changed so it no longer carries text from one stretch to the next, and the two scored 96% and 94%. Michael picked one take of each, and all 20 came here with <code>tools/import_songs.py classics</code>. Before they went public, each riddle song's description, tags and lyrics were checked for its cartridge's name. With that, all four albums are out: 73 songs.</p>
+<p>Michael asked for every song's lyrics in markdown, since the landing kit makes a page in each site's own look from markdown. <code>tools/lyrics.py</code> writes <code>lyrics/&lt;slug&gt;.md</code> for every song, and the kit makes each one a lyrics page here, which the album pages and the Cartridge World pages now link instead of the plain text file. Each game's repository gets the same markdown as <code>LYRICS.md</code>.</p>
 
   </article>
 </div>

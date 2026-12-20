@@ -126,6 +126,39 @@ Each song had three takes, and I picked one of each on the same kind of listenin
 
 One take was clearly lost: the second of A Week at Halcyon Key, heard at 52%. "One-oh-one" in Flight One-Oh-One was rarely transcribed as sung, which is why that song scored lower.
 
+## The Cartridge Classics
+
+Twenty tributes to classic 2600 cartridges, written in the same workshop from the book *Design the Game, Direct the AI* and published histories, with each fact checked. The songs sing about the cartridges and the stories around them, not as their characters, and use none of their music. Five are riddles: the song never names its cartridge, and the album page keeps the answer folded away.
+
+| For | Song | Style | Chosen | Chosen take | Word check, all three takes |
+| --- | --- | --- | --- | --- | --- |
+| A riddle | A Name in the Wall | baroque pop | Take 2 | 3:14, 93% | 93–96% |
+| Combat | One More Round | garage rock | Take 2 | 2:40, 91% | 90–91% |
+| Pitfall! | Twenty Minutes | jungle surf rock | Take 3 | 3:38, 87% | 79–87% |
+| Enduro | Pass Them by Morning | night-drive synthwave | Take 1 | 3:51, 90% | 85–90% |
+| Berzerk | Through the Walls | new wave | Take 3 | 3:46, 93% | 93–96% |
+| River Raid | Fly Up the River | 1980s arena rock | Take 3 | 4:03, 89% | 87–93% |
+| A riddle | Eight Million | bittersweet bubblegum pop | Take 1 | 2:35, 90% | 87–90% |
+| Warlords | Four Castles | galloping hard rock | Take 2 | 3:16, 95% | 94–95% |
+| Superman | The City in Any Order | bright 1970s power pop | Take 1 | 3:15, 93% | 93–96% |
+| Raiders of the Lost Ark | Two Joysticks | desert blues rock | Take 3 | 4:29, 92% | 92–95% |
+| A riddle | The Sword Nobody Won | epic prog rock ballad | Take 2 | 4:39, 96% | 87–96% |
+| A riddle | Spelled Backwards | glitchy synth funk | Take 1 | 2:20, 88% | 88–92% |
+| Haunted House | Nine Lives and a Box of Matches | gothic cabaret | Take 3 | 2:19, 98% | 97–98% |
+| A riddle | What the Desert Kept | desert country ballad | Take 3 | 4:18, 96% | 91–96% |
+| Space Invaders | The One That Sold the Box | new wave march | Take 1 | 3:08, 93% | 76–93% |
+| Kaboom! | Catch | frantic rockabilly | Take 1 | 3:21, 95% | 87–98% |
+| Breakout | Two Walls | power pop | Take 1 | 2:47, 98% | 93–98% |
+| Montezuma's Revenge | Keys and Doors | big band swing | Take 2 | 3:27, 95% | 92–98% |
+| Video Chess | Ten Hours to Think | cool jazz ballad | Take 3 | 3:37, 95% | 93–95% |
+| H.E.R.O. | Power Running Down | 1980s action synth rock | Take 2 | 5:14, 94% | 94–96% |
+
+The word check first scored two takes of Power Running Down at 0%. Both were sung in full: the transcriber had stuck on a long instrumental opening and written "music" over and over. `check_words.py` now transcribes each stretch on its own, and the two takes scored 96% and 94%. The lowest take kept was 87%; the lowest heard was the second take of The One That Sold the Box, at 76%.
+
+## Lyrics pages
+
+Each song's lyrics are also written as markdown (`tools/lyrics.py`), and the [landing kit](https://github.com/retroverse-studios/landing-kit) turns each one into a page of this site, with the parts labelled and a riddle's answer folded away. The game repositories get the same markdown as `LYRICS.md`, so each game's site can show its lyrics in its own look.
+
 ## What was decided along the way
 
 - **Music to listen to, separate from the cartridges.** The songs are not in the games, and the first songs do not borrow from the games' own tunes.

@@ -11,8 +11,8 @@ Stages, in order: **to write**, **draft**, **sung**, **picked**, **on game page*
 | sung | 0 |
 | picked | 0 |
 | on game page | 0 |
-| in album | 53 |
-| **All** | **53** |
+| in album | 73 |
+| **All** | **73** |
 
 ## Adventures and Arcade
 
@@ -101,3 +101,28 @@ Stages, in order: **to write**, **draft**, **sung**, **picked**, **on game page*
 | 128 bytes of RAM | [A Hundred and Twenty-Eight](lyrics/128-bytes.txt) | quiet piano ballad | in album | v1 |
 | Bank switching | [Swap the Banks](lyrics/bank-switching.txt) | comic patter song | in album | v1 |
 | Design the Game, Direct the AI | [Keep the Thinking](lyrics/the-book.txt) | bright indie rock | in album | v1 |
+
+## Cartridge Classics
+
+| For | Song | Style | Stage | Released |
+| --- | --- | --- | --- | --- |
+| Adventure | [A Name in the Wall](lyrics/adventure.txt) | baroque pop | in album | v1 |
+| Combat | [One More Round](lyrics/combat.txt) | garage rock | in album | v1 |
+| Pitfall! | [Twenty Minutes](lyrics/pitfall.txt) | jungle surf rock | in album | v1 |
+| Enduro | [Pass Them by Morning](lyrics/enduro.txt) | night-drive synthwave | in album | v1 |
+| Berzerk | [Through the Walls](lyrics/berzerk.txt) | new wave | in album | v1 |
+| River Raid | [Fly Up the River](lyrics/river-raid.txt) | 1980s arena rock | in album | v1 |
+| Pac-Man | [Eight Million](lyrics/pac-man.txt) | bittersweet bubblegum pop | in album | v1 |
+| Warlords | [Four Castles](lyrics/warlords.txt) | galloping hard rock | in album | v1 |
+| Superman | [The City in Any Order](lyrics/superman.txt) | bright 1970s power pop | in album | v1 |
+| Raiders of the Lost Ark | [Two Joysticks](lyrics/raiders-of-the-lost-ark.txt) | desert blues rock | in album | v1 |
+| Swordquest | [The Sword Nobody Won](lyrics/swordquest.txt) | epic prog rock ballad | in album | v1 |
+| Yars' Revenge | [Spelled Backwards](lyrics/yars-revenge.txt) | glitchy synth funk | in album | v1 |
+| Haunted House | [Nine Lives and a Box of Matches](lyrics/haunted-house.txt) | gothic cabaret | in album | v1 |
+| E.T. the Extra-Terrestrial | [What the Desert Kept](lyrics/et.txt) | desert country ballad | in album | v1 |
+| Space Invaders | [The One That Sold the Box](lyrics/space-invaders.txt) | new wave march | in album | v1 |
+| Kaboom! | [Catch](lyrics/kaboom.txt) | frantic rockabilly | in album | v1 |
+| Breakout | [Two Walls](lyrics/breakout.txt) | power pop | in album | v1 |
+| Montezuma's Revenge | [Keys and Doors](lyrics/montezumas-revenge.txt) | big band swing | in album | v1 |
+| Video Chess | [Ten Hours to Think](lyrics/video-chess.txt) | cool jazz ballad | in album | v1 |
+| H.E.R.O. | [Power Running Down](lyrics/hero.txt) | 1980s action synth rock | in album | v1 |

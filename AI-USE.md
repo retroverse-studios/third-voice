@@ -11,7 +11,7 @@ More than one model was used. The music model's weights are licensed for non-com
 
 [`MAKING-OF.md`](MAKING-OF.md) describes each step and the software used.
 
-- **Site:** wrote the album pages and the song section on each game's and each world's page. The pictures of the games are frames from the cartridges, taken from [RetroVerse 2600](https://2600.retroverse.studio/). The world pictures are the Cartridge Worlds paintings, made with an open image model, as that project's [`AI-USE.md`](https://github.com/retroverse-studios/cartridge-worlds/blob/main/AI-USE.md) says. The Classics and the Machine have no pictures: no box art, labels or screens of other people's games are used.
+- **Site:** wrote the album pages, a lyrics page for each song, and the song section on each game's and each world's page. The pictures of the games are frames from the cartridges, taken from [RetroVerse 2600](https://2600.retroverse.studio/). The world pictures are the Cartridge Worlds paintings, made with an open image model, as that project's [`AI-USE.md`](https://github.com/retroverse-studios/cartridge-worlds/blob/main/AI-USE.md) says. The Classics and the Machine have no pictures: no box art, labels or screens of other people's games are used.
 
 There is no cover art yet.
 

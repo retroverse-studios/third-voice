@@ -1,8 +1,384 @@
 {
   "repo": "https://github.com/retroverse-studios/third-voice",
   "pages": [
-    { "from": "MAKING-OF.md", "to": "making-of.html", "toc": 2 },
-    { "from": "JOURNAL.md", "to": "journal.html", "toc": 2 },
-    { "from": "AI-USE.md", "to": "ai-use.html" }
+    {
+      "from": "MAKING-OF.md",
+      "to": "making-of.html",
+      "toc": 2
+    },
+    {
+      "from": "JOURNAL.md",
+      "to": "journal.html",
+      "toc": 2
+    },
+    {
+      "from": "AI-USE.md",
+      "to": "ai-use.html"
+    },
+    {
+      "from": "lyrics/last-spur.md",
+      "to": "lyrics-last-spur.html",
+      "description": "The words of Pole Ten, a Third Voice song."
+    },
+    {
+      "from": "lyrics/wake-diver.md",
+      "to": "lyrics-wake-diver.html",
+      "description": "The words of Going Down at First Light, a Third Voice song."
+    },
+    {
+      "from": "lyrics/dot-and-dash.md",
+      "to": "lyrics-dot-and-dash.html",
+      "description": "The words of Mind the Dots, a Third Voice song."
+    },
+    {
+      "from": "lyrics/dot-and-dash-open.md",
+      "to": "lyrics-dot-and-dash-open.html",
+      "description": "The words of Hale Watches, a Third Voice song."
+    },
+    {
+      "from": "lyrics/phosphor-deep.md",
+      "to": "lyrics-phosphor-deep.html",
+      "description": "The words of Nothing Moves Until You Do, a Third Voice song."
+    },
+    {
+      "from": "lyrics/please-go-on.md",
+      "to": "lyrics-please-go-on.html",
+      "description": "The words of Only One Word, a Third Voice song."
+    },
+    {
+      "from": "lyrics/many-worlds.md",
+      "to": "lyrics-many-worlds.html",
+      "description": "The words of Nothing Comes Free, a Third Voice song."
+    },
+    {
+      "from": "lyrics/stellas-evolution-1.md",
+      "to": "lyrics-stellas-evolution-1.html",
+      "description": "The words of There Had to Be More, a Third Voice song."
+    },
+    {
+      "from": "lyrics/stellas-evolution-2.md",
+      "to": "lyrics-stellas-evolution-2.html",
+      "description": "The words of Not Every Climb, a Third Voice song."
+    },
+    {
+      "from": "lyrics/spell-caster.md",
+      "to": "lyrics-spell-caster.html",
+      "description": "The words of Frost for the Ember, a Third Voice song."
+    },
+    {
+      "from": "lyrics/county-seat.md",
+      "to": "lyrics-county-seat.html",
+      "description": "The words of Count Them Up, a Third Voice song."
+    },
+    {
+      "from": "lyrics/lot-and-block.md",
+      "to": "lyrics-lot-and-block.html",
+      "description": "The words of Give Them a Reason, a Third Voice song."
+    },
+    {
+      "from": "lyrics/stake-and-claim.md",
+      "to": "lyrics-stake-and-claim.html",
+      "description": "The words of Stake Beside Stake, a Third Voice song."
+    },
+    {
+      "from": "lyrics/keepers-arcade.md",
+      "to": "lyrics-keepers-arcade.html",
+      "description": "The words of Three on a Saturday, a Third Voice song."
+    },
+    {
+      "from": "lyrics/keepers-junction.md",
+      "to": "lyrics-keepers-junction.html",
+      "description": "The words of Turn Her Round, a Third Voice song."
+    },
+    {
+      "from": "lyrics/keepers-paddock.md",
+      "to": "lyrics-keepers-paddock.html",
+      "description": "The words of Feed 'Em and Fence 'Em, a Third Voice song."
+    },
+    {
+      "from": "lyrics/keepers-roadside.md",
+      "to": "lyrics-keepers-roadside.html",
+      "description": "The words of Four Seconds, a Third Voice song."
+    },
+    {
+      "from": "lyrics/keepers-island.md",
+      "to": "lyrics-keepers-island.html",
+      "description": "The words of Shore to Shore, a Third Voice song."
+    },
+    {
+      "from": "lyrics/keepers-airfield.md",
+      "to": "lyrics-keepers-airfield.html",
+      "description": "The words of Keep the Grass Down, a Third Voice song."
+    },
+    {
+      "from": "lyrics/still-life.md",
+      "to": "lyrics-still-life.html",
+      "description": "The words of Hold Still, a Third Voice song."
+    },
+    {
+      "from": "lyrics/b3s23.md",
+      "to": "lyrics-b3s23.html",
+      "description": "The words of Two of Them Mine, a Third Voice song."
+    },
+    {
+      "from": "lyrics/agar.md",
+      "to": "lyrics-agar.html",
+      "description": "The words of Born by the Lamp, a Third Voice song."
+    },
+    {
+      "from": "lyrics/hands-on-ai.md",
+      "to": "lyrics-hands-on-ai.html",
+      "description": "The words of One Bead Less, a Third Voice song."
+    },
+    {
+      "from": "lyrics/hands-on-security.md",
+      "to": "lyrics-hands-on-security.html",
+      "description": "The words of Make Them Slow, a Third Voice song."
+    },
+    {
+      "from": "lyrics/hands-on-algorithms.md",
+      "to": "lyrics-hands-on-algorithms.html",
+      "description": "The words of The Next One Better, a Third Voice song."
+    },
+    {
+      "from": "lyrics/hands-on-ca.md",
+      "to": "lyrics-hands-on-ca.html",
+      "description": "The words of The Only Way to Know, a Third Voice song."
+    },
+    {
+      "from": "lyrics/deep-six-soundings.md",
+      "to": "lyrics-deep-six-soundings.html",
+      "description": "The words of Listen to the Hull, a Third Voice song."
+    },
+    {
+      "from": "lyrics/deep-six-downclimb.md",
+      "to": "lyrics-deep-six-downclimb.html",
+      "description": "The words of One for Home, a Third Voice song."
+    },
+    {
+      "from": "lyrics/deep-six-undercut.md",
+      "to": "lyrics-deep-six-undercut.html",
+      "description": "The words of Dig On Down, a Third Voice song."
+    },
+    {
+      "from": "lyrics/deep-six-piton.md",
+      "to": "lyrics-deep-six-piton.html",
+      "description": "The words of Grey Rock Will Hold, a Third Voice song."
+    },
+    {
+      "from": "lyrics/deep-six-rail-ghost.md",
+      "to": "lyrics-deep-six-rail-ghost.html",
+      "description": "The words of Keep It Lit, a Third Voice song."
+    },
+    {
+      "from": "lyrics/deep-six-cloudbase.md",
+      "to": "lyrics-deep-six-cloudbase.html",
+      "description": "The words of Above the Cloud, a Third Voice song."
+    },
+    {
+      "from": "lyrics/long-haul.md",
+      "to": "lyrics-long-haul.html",
+      "description": "The words of As Old as the Trip, a Third Voice song."
+    },
+    {
+      "from": "lyrics/twenty-seven-fields.md",
+      "to": "lyrics-twenty-seven-fields.html",
+      "description": "The words of When the Bell Rings, a Third Voice song."
+    },
+    {
+      "from": "lyrics/mind-the-walls.md",
+      "to": "lyrics-mind-the-walls.html",
+      "description": "The words of Every Room I Leave, a Third Voice song."
+    },
+    {
+      "from": "lyrics/ark-cycle.md",
+      "to": "lyrics-ark-cycle.html",
+      "description": "The words of Sail On, Little Ark, a Third Voice song."
+    },
+    {
+      "from": "lyrics/cartridge-games.md",
+      "to": "lyrics-cartridge-games.html",
+      "description": "The words of A Nation of One, a Third Voice song."
+    },
+    {
+      "from": "lyrics/chalice-kingdom.md",
+      "to": "lyrics-chalice-kingdom.html",
+      "description": "The words of What Became of the Chalice, a Third Voice song."
+    },
+    {
+      "from": "lyrics/last-range.md",
+      "to": "lyrics-last-range.html",
+      "description": "The words of The Silver Watch, a Third Voice song."
+    },
+    {
+      "from": "lyrics/lights-out.md",
+      "to": "lyrics-lights-out.html",
+      "description": "The words of One Small Light, a Third Voice song."
+    },
+    {
+      "from": "lyrics/long-war.md",
+      "to": "lyrics-long-war.html",
+      "description": "The words of Nobody Remembers, a Third Voice song."
+    },
+    {
+      "from": "lyrics/one-bad-day.md",
+      "to": "lyrics-one-bad-day.html",
+      "description": "The words of Stop the Presses, a Third Voice song."
+    },
+    {
+      "from": "lyrics/one-driver.md",
+      "to": "lyrics-one-driver.html",
+      "description": "The words of Number Nine, a Third Voice song."
+    },
+    {
+      "from": "lyrics/one-year.md",
+      "to": "lyrics-one-year.html",
+      "description": "The words of The Almanac, a Third Voice song."
+    },
+    {
+      "from": "lyrics/other-expeditions.md",
+      "to": "lyrics-other-expeditions.html",
+      "description": "The words of Leave a Rope, a Third Voice song."
+    },
+    {
+      "from": "lyrics/space-age.md",
+      "to": "lyrics-space-age.html",
+      "description": "The words of Flight One-Oh-One, a Third Voice song."
+    },
+    {
+      "from": "lyrics/the-resort.md",
+      "to": "lyrics-the-resort.html",
+      "description": "The words of A Week at Halcyon Key, a Third Voice song."
+    },
+    {
+      "from": "lyrics/the-console.md",
+      "to": "lyrics-the-console.html",
+      "description": "The words of Six Switches, a Third Voice song."
+    },
+    {
+      "from": "lyrics/the-6507.md",
+      "to": "lyrics-the-6507.html",
+      "description": "The words of The Cheaper Chip, a Third Voice song."
+    },
+    {
+      "from": "lyrics/racing-the-beam.md",
+      "to": "lyrics-racing-the-beam.html",
+      "description": "The words of Racing the Beam, a Third Voice song."
+    },
+    {
+      "from": "lyrics/128-bytes.md",
+      "to": "lyrics-128-bytes.html",
+      "description": "The words of A Hundred and Twenty-Eight, a Third Voice song."
+    },
+    {
+      "from": "lyrics/bank-switching.md",
+      "to": "lyrics-bank-switching.html",
+      "description": "The words of Swap the Banks, a Third Voice song."
+    },
+    {
+      "from": "lyrics/the-book.md",
+      "to": "lyrics-the-book.html",
+      "description": "The words of Keep the Thinking, a Third Voice song."
+    },
+    {
+      "from": "lyrics/adventure.md",
+      "to": "lyrics-adventure.html",
+      "description": "The words of A Name in the Wall, a Third Voice song."
+    },
+    {
+      "from": "lyrics/combat.md",
+      "to": "lyrics-combat.html",
+      "description": "The words of One More Round, a Third Voice song."
+    },
+    {
+      "from": "lyrics/pitfall.md",
+      "to": "lyrics-pitfall.html",
+      "description": "The words of Twenty Minutes, a Third Voice song."
+    },
+    {
+      "from": "lyrics/enduro.md",
+      "to": "lyrics-enduro.html",
+      "description": "The words of Pass Them by Morning, a Third Voice song."
+    },
+    {
+      "from": "lyrics/berzerk.md",
+      "to": "lyrics-berzerk.html",
+      "description": "The words of Through the Walls, a Third Voice song."
+    },
+    {
+      "from": "lyrics/river-raid.md",
+      "to": "lyrics-river-raid.html",
+      "description": "The words of Fly Up the River, a Third Voice song."
+    },
+    {
+      "from": "lyrics/pac-man.md",
+      "to": "lyrics-pac-man.html",
+      "description": "The words of Eight Million, a Third Voice song."
+    },
+    {
+      "from": "lyrics/warlords.md",
+      "to": "lyrics-warlords.html",
+      "description": "The words of Four Castles, a Third Voice song."
+    },
+    {
+      "from": "lyrics/superman.md",
+      "to": "lyrics-superman.html",
+      "description": "The words of The City in Any Order, a Third Voice song."
+    },
+    {
+      "from": "lyrics/raiders-of-the-lost-ark.md",
+      "to": "lyrics-raiders-of-the-lost-ark.html",
+      "description": "The words of Two Joysticks, a Third Voice song."
+    },
+    {
+      "from": "lyrics/swordquest.md",
+      "to": "lyrics-swordquest.html",
+      "description": "The words of The Sword Nobody Won, a Third Voice song."
+    },
+    {
+      "from": "lyrics/yars-revenge.md",
+      "to": "lyrics-yars-revenge.html",
+      "description": "The words of Spelled Backwards, a Third Voice song."
+    },
+    {
+      "from": "lyrics/haunted-house.md",
+      "to": "lyrics-haunted-house.html",
+      "description": "The words of Nine Lives and a Box of Matches, a Third Voice song."
+    },
+    {
+      "from": "lyrics/et.md",
+      "to": "lyrics-et.html",
+      "description": "The words of What the Desert Kept, a Third Voice song."
+    },
+    {
+      "from": "lyrics/space-invaders.md",
+      "to": "lyrics-space-invaders.html",
+      "description": "The words of The One That Sold the Box, a Third Voice song."
+    },
+    {
+      "from": "lyrics/kaboom.md",
+      "to": "lyrics-kaboom.html",
+      "description": "The words of Catch, a Third Voice song."
+    },
+    {
+      "from": "lyrics/breakout.md",
+      "to": "lyrics-breakout.html",
+      "description": "The words of Two Walls, a Third Voice song."
+    },
+    {
+      "from": "lyrics/montezumas-revenge.md",
+      "to": "lyrics-montezumas-revenge.html",
+      "description": "The words of Keys and Doors, a Third Voice song."
+    },
+    {
+      "from": "lyrics/video-chess.md",
+      "to": "lyrics-video-chess.html",
+      "description": "The words of Ten Hours to Think, a Third Voice song."
+    },
+    {
+      "from": "lyrics/hero.md",
+      "to": "lyrics-hero.html",
+      "description": "The words of Power Running Down, a Third Voice song."
+    }
   ]
 }
