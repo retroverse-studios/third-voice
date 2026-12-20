@@ -11,7 +11,7 @@ a { color:var(--blue); } a:hover { color:var(--yellow); }
 nav { border-bottom:1px solid var(--line); }
 nav .wrap { display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; min-height:56px; }
 .mark { font:700 18px var(--mono); color:var(--yellow); text-decoration:none; }
-nav .links a { color:var(--muted); text-decoration:none; margin-left:20px; font-size:15px; }
+nav .links a { color:var(--muted); text-decoration:none; margin-left:16px; font-size:14.5px; }
 nav .links a:hover { color:var(--text); }
 header { padding:56px 0 40px; border-bottom:1px solid var(--line); }
 h1 { font:800 clamp(3rem,9vw,5.5rem)/0.95 var(--display); margin:0 0 18px; letter-spacing:.01em; }

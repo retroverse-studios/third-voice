@@ -6,7 +6,7 @@ They are music to listen to, free to download with their lyrics. They are not in
 
 **Listen:** https://third-voice.retroverse.studio/
 
-**Status, 2026-12-20:** all 73 songs are out, in four albums. [`TRACKS.md`](TRACKS.md) lists every song and where it is.
+**Status, 2026-12-20:** 78 songs are out, in five albums. [`TRACKS.md`](TRACKS.md) lists every song and where it is.
 
 | Album | Songs | About |
 | --- | --- | --- |
@@ -14,6 +14,7 @@ They are music to listen to, free to download with their lyrics. They are not in
 | Cartridge Worlds | 12 | One for each [Cartridge World](https://worlds.retroverse.studio/), where old carts by different makers are read as one story |
 | Cartridge Classics | 20 | Tributes to classic 2600 cartridges from the book [*Design the Game, Direct the AI*](https://michael-borck.github.io/design-the-game-direct-ai/); some are riddles |
 | The Machine | 6 | Songs about the console itself |
+| Seasons | 5 | Songs for a time of year, so far Christmas; Switchbox Radio plays them only in their season |
 
 ## How it fits together
 

@@ -21,7 +21,7 @@
   
 </div></header>
 <div class="wrap doc-wrap has-toc">
-  <nav class="toc" aria-label="Contents"><ol><li class="l2"><a href="#the-steps">The steps</a></li><li class="l2"><a href="#the-software">The software</a></li><li class="l2"><a href="#the-first-four-songs">The first four songs</a></li><li class="l2"><a href="#the-other-31-songs">The other 31 songs</a></li><li class="l2"><a href="#the-cartridge-worlds-and-the-machine">The Cartridge Worlds and the Machine</a></li><li class="l2"><a href="#the-cartridge-classics">The Cartridge Classics</a></li><li class="l2"><a href="#lyrics-pages">Lyrics pages</a></li><li class="l2"><a href="#what-was-decided-along-the-way">What was decided along the way</a></li><li class="l2"><a href="#making-a-song-again">Making a song again</a></li></ol></nav>
+  <nav class="toc" aria-label="Contents"><ol><li class="l2"><a href="#the-steps">The steps</a></li><li class="l2"><a href="#the-software">The software</a></li><li class="l2"><a href="#the-first-four-songs">The first four songs</a></li><li class="l2"><a href="#the-other-31-songs">The other 31 songs</a></li><li class="l2"><a href="#the-cartridge-worlds-and-the-machine">The Cartridge Worlds and the Machine</a></li><li class="l2"><a href="#the-cartridge-classics">The Cartridge Classics</a></li><li class="l2"><a href="#seasons-christmas">Seasons: Christmas</a></li><li class="l2"><a href="#lyrics-pages">Lyrics pages</a></li><li class="l2"><a href="#what-was-decided-along-the-way">What was decided along the way</a></li><li class="l2"><a href="#making-a-song-again">Making a song again</a></li></ol></nav>
   <article class="doc">
 <p>Each song starts from a game's own documents, is sung several times by a music model on my own server, and is released only after I have listened to every take and chosen one. This page describes the steps, the software and what was tried, and grows as songs are added. The day-by-day notes are in <a href="journal.html">the journal</a>.</p>
 <h2 id="the-steps">The steps</h2>
@@ -791,6 +791,51 @@
 </tbody>
 </table>
 <p>The word check first scored two takes of Power Running Down at 0%. Both were sung in full: the transcriber had stuck on a long instrumental opening and written "music" over and over. <code>check_words.py</code> now transcribes each stretch on its own, and the two takes scored 96% and 94%. The lowest take kept was 87%; the lowest heard was the second take of The One That Sold the Box, at 76%.</p>
+<h2 id="seasons-christmas">Seasons: Christmas</h2>
+<p>Five Christmas songs, written in the workshop on 20 December 2026 for Switchbox Radio to play in December: the box under the tree, setting it up on channel three, playing on Christmas night, a carol, and the old console still working decades later. Their facts are what came in the box: the wood-grain console, two joysticks, a pair of paddles and Combat, with its 27 games. <em>Deck the Den</em> puts new words to <em>Deck the Hall</em>, a carol in the public domain. The music model makes its own tune from the words, so it keeps the carol's rhythm and its "fa la la", not its melody.</p>
+<table>
+<thead>
+<tr>
+<th>Song</th>
+<th>Style</th>
+<th>Chosen take</th>
+<th>Word check, all three takes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The Box Under the Tree</td>
+<td>1970s Christmas soft rock</td>
+<td>Take 3, 2:24, 94%</td>
+<td>91–94%</td>
+</tr>
+<tr>
+<td>Channel Three</td>
+<td>Motown Christmas soul</td>
+<td>Take 1, 2:36, 79%</td>
+<td>79–88%</td>
+</tr>
+<tr>
+<td>One More Game</td>
+<td>late-1970s Christmas power pop</td>
+<td>Take 1, 2:49, 96%</td>
+<td>94–96%</td>
+</tr>
+<tr>
+<td>Deck the Den</td>
+<td>rousing Christmas carol</td>
+<td>Take 2, 2:34, 78%</td>
+<td>71–81%</td>
+</tr>
+<tr>
+<td>It Still Works</td>
+<td>nostalgic acoustic Christmas ballad</td>
+<td>Take 3, 3:00, 94%</td>
+<td>92–97%</td>
+</tr>
+</tbody>
+</table>
+<p>The "fa la la"s pull Deck the Den's scores down: the transcriber writes them as it hears them. The chosen take sings all three verses.</p>
 <h2 id="lyrics-pages">Lyrics pages</h2>
 <p>Each song's lyrics are also written as markdown (<code>tools/lyrics.py</code>), and the <a href="https://github.com/retroverse-studios/landing-kit">landing kit</a> turns each one into a page of this site, with the parts labelled and a riddle's answer folded away. The game repositories get the same markdown as <code>LYRICS.md</code>, so each game's site can show its lyrics in its own look.</p>
 <h2 id="what-was-decided-along-the-way">What was decided along the way</h2>

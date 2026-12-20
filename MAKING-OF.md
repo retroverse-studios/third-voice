@@ -155,6 +155,20 @@ Twenty tributes to classic 2600 cartridges, written in the same workshop from th
 
 The word check first scored two takes of Power Running Down at 0%. Both were sung in full: the transcriber had stuck on a long instrumental opening and written "music" over and over. `check_words.py` now transcribes each stretch on its own, and the two takes scored 96% and 94%. The lowest take kept was 87%; the lowest heard was the second take of The One That Sold the Box, at 76%.
 
+## Seasons: Christmas
+
+Five Christmas songs, written in the workshop on 20 December 2026 for Switchbox Radio to play in December: the box under the tree, setting it up on channel three, playing on Christmas night, a carol, and the old console still working decades later. Their facts are what came in the box: the wood-grain console, two joysticks, a pair of paddles and Combat, with its 27 games. *Deck the Den* puts new words to *Deck the Hall*, a carol in the public domain. The music model makes its own tune from the words, so it keeps the carol's rhythm and its "fa la la", not its melody.
+
+| Song | Style | Chosen take | Word check, all three takes |
+| --- | --- | --- | --- |
+| The Box Under the Tree | 1970s Christmas soft rock | Take 3, 2:24, 94% | 91–94% |
+| Channel Three | Motown Christmas soul | Take 1, 2:36, 79% | 79–88% |
+| One More Game | late-1970s Christmas power pop | Take 1, 2:49, 96% | 94–96% |
+| Deck the Den | rousing Christmas carol | Take 2, 2:34, 78% | 71–81% |
+| It Still Works | nostalgic acoustic Christmas ballad | Take 3, 3:00, 94% | 92–97% |
+
+The "fa la la"s pull Deck the Den's scores down: the transcriber writes them as it hears them. The chosen take sings all three verses.
+
 ## Lyrics pages
 
 Each song's lyrics are also written as markdown (`tools/lyrics.py`), and the [landing kit](https://github.com/retroverse-studios/landing-kit) turns each one into a page of this site, with the parts labelled and a riddle's answer folded away. The game repositories get the same markdown as `LYRICS.md`, so each game's site can show its lyrics in its own look.

@@ -379,6 +379,31 @@
       "from": "lyrics/hero.md",
       "to": "lyrics-hero.html",
       "description": "The words of Power Running Down, a Third Voice song."
+    },
+    {
+      "from": "lyrics/xmas-under-the-tree.md",
+      "to": "lyrics-xmas-under-the-tree.html",
+      "description": "The words of The Box Under the Tree, a Third Voice song."
+    },
+    {
+      "from": "lyrics/xmas-channel-three.md",
+      "to": "lyrics-xmas-channel-three.html",
+      "description": "The words of Channel Three, a Third Voice song."
+    },
+    {
+      "from": "lyrics/xmas-one-more-game.md",
+      "to": "lyrics-xmas-one-more-game.html",
+      "description": "The words of One More Game, a Third Voice song."
+    },
+    {
+      "from": "lyrics/xmas-deck-the-den.md",
+      "to": "lyrics-xmas-deck-the-den.html",
+      "description": "The words of Deck the Den, a Third Voice song."
+    },
+    {
+      "from": "lyrics/xmas-it-still-works.md",
+      "to": "lyrics-xmas-it-still-works.html",
+      "description": "The words of It Still Works, a Third Voice song."
     }
   ]
 }

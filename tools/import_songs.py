@@ -16,10 +16,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SHOP = ROOT.parent / "cartridge-classics"
-ALBUMS = {"worlds": "Cartridge Worlds", "machine": "The Machine", "classics": "Cartridge Classics"}
+ALBUMS = {"worlds": "Cartridge Worlds", "machine": "The Machine", "classics": "Cartridge Classics", "seasons": "Seasons"}
 SOURCE = {"worlds": "the world's page", "machine": "the book and published references",
-          "classics": "the book and published sources"}
-KEEP = ["game", "title", "genre", "style", "engine", "picked", "version", "seed", "about", "riddle", "carts", "sources"]
+          "classics": "the book and published sources", "seasons": "published sources"}
+KEEP = ["game", "season", "title", "genre", "style", "engine", "picked", "version", "seed", "about", "riddle", "carts", "sources"]
 
 sets = sys.argv[1:]
 assert sets and all(s in ALBUMS for s in sets), f"name one or more of {list(ALBUMS)}"
@@ -40,7 +40,7 @@ for w in shop:
                     "-metadata", f"album=Third Voice: {ALBUMS[album]}", str(dest / mp3.name)], check=True)
     shutil.copy(mp3.with_suffix(".txt"), dest / mp3.with_suffix(".txt").name)
     shutil.copy(SHOP / "lyrics" / f"{w['slug']}.txt", ROOT / "lyrics" / f"{w['slug']}.txt")
-    entry = {"slug": w["slug"], "album": album, "volume": ALBUMS[album], "page": w.get("world"),
+    entry = {"slug": w["slug"], "album": album, "volume": w["season"].title() if album == "seasons" else ALBUMS[album], "page": w.get("world"),
              **{k: w[k] for k in KEEP if k in w}, "stage": "in album", "source": SOURCE[album]}
     songs = [s for s in songs if s["slug"] != w["slug"]] + [entry]
     shutil.rmtree(src, ignore_errors=True)

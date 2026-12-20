@@ -1533,5 +1533,122 @@
     ],
     "stage": "in album",
     "source": "the book and published sources"
+  },
+  {
+    "slug": "xmas-under-the-tree",
+    "album": "seasons",
+    "volume": "Christmas",
+    "page": null,
+    "game": "Christmas",
+    "season": "christmas",
+    "title": "The Box Under the Tree",
+    "genre": "1970s Christmas soft rock",
+    "style": "warm and excited, male and female vocals in harmony, electric piano, sleigh bells, glockenspiel, a cosy 1970s Christmas feel",
+    "engine": "yue2",
+    "picked": 3,
+    "version": 1,
+    "seed": 3,
+    "about": "Christmas morning, a heavy flat box under the tree, and what was in it: a wood-grain console, two joysticks, a pair of paddles and Combat.",
+    "riddle": "",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Atari_2600 (what came in the box)",
+      "https://en.wikipedia.org/wiki/Combat_(video_game)"
+    ],
+    "stage": "in album",
+    "source": "published sources"
+  },
+  {
+    "slug": "xmas-channel-three",
+    "album": "seasons",
+    "volume": "Christmas",
+    "page": null,
+    "game": "Christmas",
+    "season": "christmas",
+    "title": "Channel Three",
+    "genre": "Motown Christmas soul",
+    "style": "joyful, lead female vocal with a backing choir, horn section, tambourine, handclaps, sleigh bells, a 1960s Christmas record feel",
+    "engine": "yue2",
+    "picked": 1,
+    "version": 1,
+    "seed": 1,
+    "about": "Christmas morning in the living room: the switch box on the TV's aerial wires, the hunt for channel three, and the first picture coming through the snow.",
+    "riddle": "",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Atari_2600 (what came in the box)",
+      "https://en.wikipedia.org/wiki/Combat_(video_game)",
+      "https://en.wikipedia.org/wiki/RF_modulator"
+    ],
+    "stage": "in album",
+    "source": "published sources"
+  },
+  {
+    "slug": "xmas-one-more-game",
+    "album": "seasons",
+    "volume": "Christmas",
+    "page": null,
+    "game": "Christmas",
+    "season": "christmas",
+    "title": "One More Game",
+    "genre": "late-1970s Christmas power pop",
+    "style": "bright and upbeat, boy and girl duet vocals, jangly electric guitars, sleigh bells, handclaps, a late-1970s Christmas single feel",
+    "engine": "yue2",
+    "picked": 1,
+    "version": 1,
+    "seed": 1,
+    "about": "Christmas night, the house asleep, two kids and the new console, and one more game until the clock says three.",
+    "riddle": "",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Atari_2600 (what came in the box)",
+      "https://en.wikipedia.org/wiki/Combat_(video_game)"
+    ],
+    "stage": "in album",
+    "source": "published sources"
+  },
+  {
+    "slug": "xmas-deck-the-den",
+    "album": "seasons",
+    "volume": "Christmas",
+    "page": null,
+    "game": "Christmas",
+    "season": "christmas",
+    "title": "Deck the Den",
+    "genre": "rousing Christmas carol",
+    "style": "joyful mixed choir, brass band, sleigh bells, timpani, carol-singers-at-the-door feel",
+    "engine": "yue2",
+    "picked": 2,
+    "version": 1,
+    "seed": 2,
+    "about": "New words for an old carol, Deck the Hall, whose words and tune are in the public domain: the den decked with joystick cables, and tanks on the screen.",
+    "riddle": "",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Atari_2600 (what came in the box)",
+      "https://en.wikipedia.org/wiki/Combat_(video_game)",
+      "Deck the Hall: traditional Welsh tune, English words from the 1860s, public domain; its last verse is kept nearly as it was"
+    ],
+    "stage": "in album",
+    "source": "published sources"
+  },
+  {
+    "slug": "xmas-it-still-works",
+    "album": "seasons",
+    "volume": "Christmas",
+    "page": null,
+    "game": "Christmas",
+    "season": "christmas",
+    "title": "It Still Works",
+    "genre": "nostalgic acoustic Christmas ballad",
+    "style": "gentle and warm, male vocal, fingerpicked acoustic guitar, piano, soft strings, sleigh bells at the end",
+    "engine": "yue2",
+    "picked": 3,
+    "version": 1,
+    "seed": 3,
+    "about": "Decades on, the old console comes down from a shelf at Christmas, gets plugged in for the children, and still works.",
+    "riddle": "",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Atari_2600 (what came in the box)",
+      "https://en.wikipedia.org/wiki/Combat_(video_game)"
+    ],
+    "stage": "in album",
+    "source": "published sources"
   }
 ]

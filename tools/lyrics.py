@@ -14,9 +14,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://third-voice.retroverse.studio/"
 MAKING_OF = SITE + "making-of.html"
-ALBUM_FILE = {"games": "games.html", "worlds": "worlds.html", "classics": "classics.html", "machine": "machine.html"}
+ALBUM_FILE = {"games": "games.html", "worlds": "worlds.html", "classics": "classics.html", "machine": "machine.html",
+              "seasons": "seasons.html"}
 ALBUM_NAME = {"games": "RetroVerse Games", "worlds": "Cartridge Worlds", "classics": "Cartridge Classics",
-              "machine": "The Machine"}
+              "machine": "The Machine", "seasons": "Seasons"}
 
 
 def credit(s):
@@ -26,6 +27,8 @@ def credit(s):
         return f"A song for the Cartridge World {g}"
     if s["album"] == "machine":
         return f"A song about the Atari 2600: {g}"
+    if s["album"] == "seasons":
+        return f"A {s['season'].title()} song about the Atari 2600"
     if s["album"] == "classics":
         return "A riddle" if s.get("riddle") else f"A tribute to {g}"
     return f"A song for {g}"
@@ -57,7 +60,7 @@ def markdown(s, listen=None, heading="#"):
     listen = listen or f"{SITE}{ALBUM_FILE[s['album']]}#{s['slug']}"
     out = [f"{heading} {s['title']}", "",
            f"{credit(s)}, {s['genre']}. {s['about']}"
-           + ("" if s["album"] == "machine" else " It is a song to listen to, not music from the cartridge."), "",
+           + ("" if s["album"] in ("machine", "seasons") else " It is a song to listen to, not music from the cartridge."), "",
            f"[Listen, or download the MP3]({listen})", ""]
     out += words(s["slug"])
     if s.get("riddle"):

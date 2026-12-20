@@ -1,6 +1,6 @@
 """Write the site from songs.json and songs/: index.html, the front page, and
 one page for each album (games.html, worlds.html, classics.html,
-machine.html). An album appears once it has a released song.
+machine.html, seasons.html). An album appears once it has a released song.
 
 Songs at the "on game page" or "in album" stage are listed with a player;
 the rest are listed as still to come. Also writes site/style.css, which the
@@ -32,7 +32,7 @@ a { color:var(--blue); } a:hover { color:var(--yellow); }
 nav { border-bottom:1px solid var(--line); }
 nav .wrap { display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; min-height:56px; }
 .mark { font:700 18px var(--mono); color:var(--yellow); text-decoration:none; }
-nav .links a { color:var(--muted); text-decoration:none; margin-left:20px; font-size:15px; }
+nav .links a { color:var(--muted); text-decoration:none; margin-left:16px; font-size:14.5px; }
 nav .links a:hover { color:var(--text); }
 header { padding:56px 0 40px; border-bottom:1px solid var(--line); }
 h1 { font:800 clamp(3rem,9vw,5.5rem)/0.95 var(--display); margin:0 0 18px; letter-spacing:.01em; }
@@ -121,6 +121,9 @@ ALBUMS = {
     "machine": dict(file="machine.html", name="The Machine",
                     blurb="Songs about the console itself: its switches, its cheaper chip, its 128 bytes and the beam it races.",
                     pic=None),
+    "seasons": dict(file="seasons.html", name="Seasons",
+                    blurb="Songs for a time of the year: Christmas mornings with a new console under the tree, and more seasons to come.",
+                    pic=None),
 }
 TRADEMARKS = ("Atari and Atari 2600 are trademarks of their owner. The cartridges named on these pages belong to their makers "
               "and owners, who have no part in these songs.")
@@ -149,6 +152,8 @@ def credit(s):
         return f'A song for the Cartridge World {g} · {e(s["genre"])}'
     if s["album"] == "machine":
         return f'A song about the 2600: {g} · {e(s["genre"])}'
+    if s["album"] == "seasons":
+        return f'A {e(s["season"].title())} song · {e(s["genre"])}'
     if s["album"] == "classics":
         return (f'A riddle · {e(s["genre"])}' if s.get("riddle") else f'A tribute to {g} · {e(s["genre"])}')
     return f'A song for {g} · {e(s["genre"])}'
@@ -197,7 +202,7 @@ def shell(title, desc, here, body, script=""):
 <body>
 <div class="stripe"></div>
 <nav><div class="wrap"><a class="mark" href="./">THIRD VOICE</a><span class="links nav-albums">
-  {albums}<a href="making-of.html">How they are made</a><a href="{REPO}">GitHub</a></span></div></nav>
+  {albums}<a href="making-of.html">Making of</a><a href="{REPO}">GitHub</a></span></div></nav>
 <main>
 {body}
 </main>
@@ -238,7 +243,7 @@ for key, al in ALBUMS.items():
         continue
     parts, n = [], 0
     for vol in dict.fromkeys(s["volume"] for s in mine):
-        label = f"{VOLUMES[vol]}: {vol}" if vol in VOLUMES else ""
+        label = f"{VOLUMES[vol]}: {vol}" if vol in VOLUMES else (vol if key == "seasons" else "")
         cards = []
         for s in (x for x in mine if x["volume"] == vol):
             n += 1

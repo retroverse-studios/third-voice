@@ -11,8 +11,8 @@ Stages, in order: **to write**, **draft**, **sung**, **picked**, **on game page*
 | sung | 0 |
 | picked | 0 |
 | on game page | 0 |
-| in album | 73 |
-| **All** | **73** |
+| in album | 78 |
+| **All** | **78** |
 
 ## Adventures and Arcade
 
@@ -126,3 +126,13 @@ Stages, in order: **to write**, **draft**, **sung**, **picked**, **on game page*
 | Montezuma's Revenge | [Keys and Doors](lyrics/montezumas-revenge.txt) | big band swing | in album | v1 |
 | Video Chess | [Ten Hours to Think](lyrics/video-chess.txt) | cool jazz ballad | in album | v1 |
 | H.E.R.O. | [Power Running Down](lyrics/hero.txt) | 1980s action synth rock | in album | v1 |
+
+## Christmas
+
+| For | Song | Style | Stage | Released |
+| --- | --- | --- | --- | --- |
+| Christmas | [The Box Under the Tree](lyrics/xmas-under-the-tree.txt) | 1970s Christmas soft rock | in album | v1 |
+| Christmas | [Channel Three](lyrics/xmas-channel-three.txt) | Motown Christmas soul | in album | v1 |
+| Christmas | [One More Game](lyrics/xmas-one-more-game.txt) | late-1970s Christmas power pop | in album | v1 |
+| Christmas | [Deck the Den](lyrics/xmas-deck-the-den.txt) | rousing Christmas carol | in album | v1 |
+| Christmas | [It Still Works](lyrics/xmas-it-still-works.txt) | nostalgic acoustic Christmas ballad | in album | v1 |

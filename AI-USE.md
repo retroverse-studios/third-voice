@@ -2,7 +2,7 @@
 
 ## What generative AI models did
 
-- **Lyrics:** drafted the words. For RetroVerse Studios' games, from their manuals, books and comics. For the Cartridge Worlds, from each world's page only. For the Machine and the Classics, from the book *Design the Game, Direct the AI* and published sources, such as the Stella Programmer's Guide and encyclopedia articles; a model checked each fact against them, and lines that could not be confirmed were left out.
+- **Lyrics:** drafted the words. For RetroVerse Studios' games, from their manuals, books and comics. For the Cartridge Worlds, from each world's page only. For the Machine and the Classics, from the book *Design the Game, Direct the AI* and published sources, such as the Stella Programmer's Guide and encyclopedia articles; a model checked each fact against them, and lines that could not be confirmed were left out. For the Seasons album, Christmas songs about a console under the tree, from the facts of what came in the box; one, *Deck the Den*, puts new words to the carol *Deck the Hall*, whose words and tune are in the public domain, and keeps its last verse nearly as it was.
 - **Music and singing:** a generative music model makes each recording from the lyrics and a short description of the style. No person sings or plays on them.
 - **Code:** wrote the tools in [`tools/`](tools/).
 - **Text:** wrote the documents.
@@ -21,7 +21,7 @@ Michael Borck had the idea of a song for each game, with its lyrics, gathered in
 
 ## What AI did not make
 
-The Python language and the open-source libraries the tools use were written by people. The games' own pages credit the earlier games and tools they learn from. The classic cartridges the songs are about were made by their designers and belong to their owners, who have no part in these songs; the songs sing about the cartridges, not as their characters, and use none of their music or art. The facts about the console come from the people who documented it, among them the Stella Programmer's Guide and Kevin Horton's notes on bank switching.
+The Python language and the open-source libraries the tools use were written by people. The games' own pages credit the earlier games and tools they learn from. The carol *Deck the Hall* is traditional, with English words from the 1860s. The classic cartridges the songs are about were made by their designers and belong to their owners, who have no part in these songs; the songs sing about the cartridges, not as their characters, and use none of their music or art. The facts about the console come from the people who documented it, among them the Stella Programmer's Guide and Kevin Horton's notes on bank switching.
 
 ## How the work is checked
 
