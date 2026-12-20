@@ -25,7 +25,7 @@ for s in json.loads((ROOT / "songs.json").read_text()):
     world["song"] = {
         "title": s["title"], "genre": s["genre"], "about": s["about"], "version": s["version"],
         "mp3": f"{SITE}songs/{s['slug']}/{mp3.name}", "mb": round(mp3.stat().st_size / 1e6, 1),
-        "lyrics": f"{SITE}songs/{s['slug']}/{txt.name}", "album": f"{SITE}worlds.html#{s['slug']}",
+        "lyrics": f"{SITE}lyrics-{s['slug']}.html", "album": f"{SITE}worlds.html#{s['slug']}",
         "making_of": f"{SITE}making-of.html", "words": words,
     }
     path.write_text(json.dumps(world, indent=2, ensure_ascii=False) + "\n")
