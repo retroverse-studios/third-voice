@@ -1,11 +1,11 @@
 # Publishes site/ to GitHub Pages, with the released songs copied in from
-# songs/ so the MP3s are kept in the repository only once.
+# songs/ and atari/ so the MP3s are kept in the repository only once.
 name: Publish the site
 
 on:
   push:
     branches: [main]
-    paths: ["site/**", "songs/**", ".github/workflows/pages.yml"]
+    paths: ["site/**", "songs/**", "atari/**", ".github/workflows/pages.yml"]
   workflow_dispatch:
 
 permissions:
@@ -25,7 +25,7 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - run: cp -R songs site/songs
+      - run: cp -R songs site/songs && cp -R atari site/atari
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

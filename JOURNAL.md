@@ -94,3 +94,11 @@ Michael asked for every song's lyrics in markdown, since the landing kit makes a
 ## 2026-12-20: Seasons, and Christmas
 
 With Switchbox Radio in mind, Michael asked for seasonal songs held back for their season. A fifth album, Seasons: each song has a season, and the radio plays it only then. Five Christmas songs were written and sung in the workshop the same day, three takes each, and he picked one of each: The Box Under the Tree, Channel Three, One More Game, Deck the Den and It Still Works. Deck the Den puts new words to the public-domain carol Deck the Hall. Canturía cannot give the model a tune, so the song keeps the carol's rhythm and its "fa la la" but not its melody; Michael is testing whether the music server can follow a given tune. Ideas for other seasons are in the workshop's brief: the 2600's 50th birthday in September 2027, Easter eggs at Easter, Halloween, New Year and more. The album pages' nav was tightened to fit five albums.
+
+## 2026-12-22: Through the Atari
+
+Song to Atari, a sister project, learnt to play a recording the way the console can: 16 levels of volume, about 7,850 a second. Michael liked the sound, and saw what it could add here and on Switchbox Radio. He considered three kinds of sound: the song as it was made, the song through the Atari, and the notes on the Two Voices cartridges. He ruled out turning these songs into Two Voices tunes. Two Voices works because people already know its songs, and these are new.
+
+`tools/to_atari.mjs` makes the new version of every released song with Song to Atari's own code, so both sound the same. All 78 came to 121 MB, as mono MP3s at 64 kbps and as loud as the originals. They have a folder of their own, `atari/`, because several tools take the first MP3 they find in a song's folder. Each song page has a switch between the two that carries on from the same moment, and each album has one for all its songs. `atari/atari.json` lists them, and the radio reads it.
+
+The model chose the name "Through the Atari" and the "Band" settings, for Michael to confirm by ear. The page says how the versions are made and that no cartridge holds them.

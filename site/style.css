@@ -30,6 +30,11 @@ h2 { font:800 2rem/1.1 var(--display); margin:48px 0 8px; }
 .num { font:700 .9rem var(--mono); color:var(--yellow); margin:0 0 4px !important; }
 .game, .links { color:var(--muted); font-size:.95rem; }
 audio { width:100%; max-width:34rem; display:block; margin:12px 0; }
+.take { display:inline-flex; border:2px solid var(--line); border-radius:4px; overflow:hidden; margin:4px 0 0; vertical-align:middle; }
+.take button { font:700 .9rem/1 var(--sans); padding:0 .9rem; min-height:44px; border:0; background:none; color:var(--muted); cursor:pointer; }
+.take button:hover { color:var(--text); } .take button:focus-visible { outline:3px solid var(--blue); outline-offset:-3px; }
+.take button[aria-pressed=true] { background:var(--orange); color:#1a1000; }
+.controls { display:flex; flex-wrap:wrap; gap:12px 20px; align-items:center; }
 .playing h3 { color:var(--yellow); }
 summary { cursor:pointer; color:var(--muted); }
 .words { white-space:pre-line; margin-top:10px !important; }

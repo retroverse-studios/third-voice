@@ -21,7 +21,8 @@
   <h1>Cartridge Classics<span class="bars" aria-hidden="true"><i style="height:45%;background:var(--blue)"></i><i style="height:70%;background:var(--green)"></i><i style="height:100%;background:var(--yellow)"></i></span></h1>
   <p class="lede">Tribute songs about classic 2600 cartridges and the stories around them. Some are riddles: the song never names its cartridge.</p>
   <p class="sub">They are for listening, not music from the cartridges. Every song is free to download, with its lyrics.</p>
-  <button class="btn" id="all" type="button">Play all 20 songs</button>
+  <p class="sub"><a href="./#through-the-atari">Through the Atari</a> is the same song as the console can play a recording: 16 levels of volume, and some hiss.</p>
+  <div class="controls"><button class="btn" id="all" type="button">Play all 20 songs</button><div class="take" id="album-take" role="group" aria-label="Which version of every song"><button type="button" aria-pressed="true">Original</button><button type="button" aria-pressed="false">Through the Atari</button></div></div>
 </div></header>
 <div class="wrap" id="songs">
 <section class="volume"><article class="song nopic" id="adventure">
@@ -32,8 +33,9 @@
     <p class="game">A riddle · baroque pop</p>
     <p>Riddle: a maker whose name was kept off the box hides it in a secret room of the kingdom, reached by carrying a grey dot out of the dark, and the hidden surprise gets a name.</p>
     
+    <div class="take" role="group" aria-label="Which version of A Name in the Wall"><button type="button" aria-pressed="true" data-src="songs/adventure/a-name-in-the-wall.mp3">Original</button><button type="button" aria-pressed="false" data-src="atari/adventure/a-name-in-the-wall.mp3">Through the Atari</button></div>
     <audio controls preload="none" src="songs/adventure/a-name-in-the-wall.mp3"></audio>
-    <p class="links"><a href="songs/adventure/a-name-in-the-wall.mp3" download>MP3, 4.7 MB</a> · <a href="lyrics-adventure.html">Lyrics</a> · version 1</p>
+    <p class="links"><a href="songs/adventure/a-name-in-the-wall.mp3" download>MP3, 4.7 MB</a> · <a href="atari/adventure/a-name-in-the-wall.mp3" download="a-name-in-the-wall-through-the-atari.mp3">Through the Atari, 1.6 MB</a> · <a href="lyrics-adventure.html">Lyrics</a> · version 1</p>
     <details class="riddle"><summary>Which cartridge?</summary><p>Adventure</p></details>
     <details><summary>The words</summary><p class="words">They kept the makers' names off every box that went to the shops
 As if the games had made themselves, and the credit simply stops
@@ -82,8 +84,9 @@ Shining there for you</p></details>
     <p class="game">A tribute to Combat · garage rock</p>
     <p>The game in the box with the console: two tanks, the same ground on both sides, and a friend on the other controller.</p>
     
+    <div class="take" role="group" aria-label="Which version of One More Round"><button type="button" aria-pressed="true" data-src="songs/combat/one-more-round.mp3">Original</button><button type="button" aria-pressed="false" data-src="atari/combat/one-more-round.mp3">Through the Atari</button></div>
     <audio controls preload="none" src="songs/combat/one-more-round.mp3"></audio>
-    <p class="links"><a href="songs/combat/one-more-round.mp3" download>MP3, 3.8 MB</a> · <a href="lyrics-combat.html">Lyrics</a> · version 1</p>
+    <p class="links"><a href="songs/combat/one-more-round.mp3" download>MP3, 3.8 MB</a> · <a href="atari/combat/one-more-round.mp3" download="one-more-round-through-the-atari.mp3">Through the Atari, 1.3 MB</a> · <a href="lyrics-combat.html">Lyrics</a> · version 1</p>
     
     <details><summary>The words</summary><p class="words">It came in the box with the console, it was always in the drawer
 Two controllers on the carpet and a friend to settle the score
@@ -127,8 +130,9 @@ One more round</p></details>
     <p class="game">A tribute to Pitfall! · jungle surf rock</p>
     <p>The jungle run against the clock: logs, vines, crocodiles and tar pits, across 255 screens made by a rule.</p>
     
+    <div class="take" role="group" aria-label="Which version of Twenty Minutes"><button type="button" aria-pressed="true" data-src="songs/pitfall/twenty-minutes.mp3">Original</button><button type="button" aria-pressed="false" data-src="atari/pitfall/twenty-minutes.mp3">Through the Atari</button></div>
     <audio controls preload="none" src="songs/pitfall/twenty-minutes.mp3"></audio>
-    <p class="links"><a href="songs/pitfall/twenty-minutes.mp3" download>MP3, 5.2 MB</a> · <a href="lyrics-pitfall.html">Lyrics</a> · version 1</p>
+    <p class="links"><a href="songs/pitfall/twenty-minutes.mp3" download>MP3, 5.2 MB</a> · <a href="atari/pitfall/twenty-minutes.mp3" download="twenty-minutes-through-the-atari.mp3">Through the Atari, 1.7 MB</a> · <a href="lyrics-pitfall.html">Lyrics</a> · version 1</p>
     
     <details><summary>The words</summary><p class="words">Twenty minutes on the clock and the jungle runs ahead
 Thirty-two treasures hidden, and the trail is mine to tread
@@ -172,8 +176,9 @@ Two hundred fifty-five, and I'm coming through</p></details>
     <p class="game">A tribute to Enduro · night-drive synthwave</p>
     <p>The long race through day, dusk, night, ice and fog on one straight road, with a quota of cars to pass before each day ends.</p>
     
+    <div class="take" role="group" aria-label="Which version of Pass Them by Morning"><button type="button" aria-pressed="true" data-src="songs/enduro/pass-them-by-morning.mp3">Original</button><button type="button" aria-pressed="false" data-src="atari/enduro/pass-them-by-morning.mp3">Through the Atari</button></div>
     <audio controls preload="none" src="songs/enduro/pass-them-by-morning.mp3"></audio>
-    <p class="links"><a href="songs/enduro/pass-them-by-morning.mp3" download>MP3, 5.5 MB</a> · <a href="lyrics-enduro.html">Lyrics</a> · version 1</p>
+    <p class="links"><a href="songs/enduro/pass-them-by-morning.mp3" download>MP3, 5.5 MB</a> · <a href="atari/enduro/pass-them-by-morning.mp3" download="pass-them-by-morning-through-the-atari.mp3">Through the Atari, 1.8 MB</a> · <a href="lyrics-enduro.html">Lyrics</a> · version 1</p>
     
     <details><summary>The words</summary><p class="words">Two hundred cars to pass before the first day's done
 One straight road, and the colours turning as the hours run
@@ -222,8 +227,9 @@ And go round again</p></details>
     <p class="game">A tribute to Berzerk · new wave</p>
     <p>Rooms of robots that shoot back, walls that kill to touch, and a grinning face that comes through the walls and cannot be stopped.</p>
     
+    <div class="take" role="group" aria-label="Which version of Through the Walls"><button type="button" aria-pressed="true" data-src="songs/berzerk/through-the-walls.mp3">Original</button><button type="button" aria-pressed="false" data-src="atari/berzerk/through-the-walls.mp3">Through the Atari</button></div>
     <audio controls preload="none" src="songs/berzerk/through-the-walls.mp3"></audio>
-    <p class="links"><a href="songs/berzerk/through-the-walls.mp3" download>MP3, 5.4 MB</a> · <a href="lyrics-berzerk.html">Lyrics</a> · version 1</p>
+    <p class="links"><a href="songs/berzerk/through-the-walls.mp3" download>MP3, 5.4 MB</a> · <a href="atari/berzerk/through-the-walls.mp3" download="through-the-walls-through-the-atari.mp3">Through the Atari, 1.8 MB</a> · <a href="lyrics-berzerk.html">Lyrics</a> · version 1</p>
     
     <details><summary>The words</summary><p class="words">Every room's a maze of walls and the robots move in slow
 They turn and fire, and I fire back, and I've got nowhere to go
@@ -272,8 +278,9 @@ Don't stay too long</p></details>
     <p class="game">A tribute to River Raid · 1980s arena rock</p>
     <p>A river that never ends and a fuel gauge that never stops falling: every depot is a choice between fuel and points.</p>
     
+    <div class="take" role="group" aria-label="Which version of Fly Up the River"><button type="button" aria-pressed="true" data-src="songs/river-raid/fly-up-the-river.mp3">Original</button><button type="button" aria-pressed="false" data-src="atari/river-raid/fly-up-the-river.mp3">Through the Atari</button></div>
     <audio controls preload="none" src="songs/river-raid/fly-up-the-river.mp3"></audio>
-    <p class="links"><a href="songs/river-raid/fly-up-the-river.mp3" download>MP3, 5.8 MB</a> · <a href="lyrics-river-raid.html">Lyrics</a> · version 1</p>
+    <p class="links"><a href="songs/river-raid/fly-up-the-river.mp3" download>MP3, 5.8 MB</a> · <a href="atari/river-raid/fly-up-the-river.mp3" download="fly-up-the-river-through-the-atari.mp3">Through the Atari, 1.9 MB</a> · <a href="lyrics-river-raid.html">Lyrics</a> · version 1</p>
     
     <details><summary>The words</summary><p class="words">There's a river with no ending and I'm flying up it fast
 The needle's falling all the time, the tank will never last
@@ -317,8 +324,9 @@ Fly up the river, and on</p></details>
     <p class="game">A riddle · bittersweet bubblegum pop</p>
     <p>Riddle: the best-selling cartridge on the console, panned by the critics, with flickering chasers and wafers for dots, and more made than anyone bought.</p>
     
+    <div class="take" role="group" aria-label="Which version of Eight Million"><button type="button" aria-pressed="true" data-src="songs/pac-man/eight-million.mp3">Original</button><button type="button" aria-pressed="false" data-src="atari/pac-man/eight-million.mp3">Through the Atari</button></div>
     <audio controls preload="none" src="songs/pac-man/eight-million.mp3"></audio>
-    <p class="links"><a href="songs/pac-man/eight-million.mp3" download>MP3, 3.7 MB</a> · <a href="lyrics-pac-man.html">Lyrics</a> · version 1</p>
+    <p class="links"><a href="songs/pac-man/eight-million.mp3" download>MP3, 3.7 MB</a> · <a href="atari/pac-man/eight-million.mp3" download="eight-million-through-the-atari.mp3">Through the Atari, 1.2 MB</a> · <a href="lyrics-pac-man.html">Lyrics</a> · version 1</p>
     <details class="riddle"><summary>Which cartridge?</summary><p>Pac-Man</p></details>
     <details><summary>The words</summary><p class="words">Everybody wanted it, the one from the arcade
 They squeezed it in four K to keep it cheap the way it's made
@@ -367,8 +375,9 @@ Every one</p></details>
     <p class="game">A tribute to Warlords · galloping hard rock</p>
     <p>Four castles in four corners, four paddle shields and a bouncing fireball: everyone hits the leader, and the last castle standing wins.</p>
     
+    <div class="take" role="group" aria-label="Which version of Four Castles"><button type="button" aria-pressed="true" data-src="songs/warlords/four-castles.mp3">Original</button><button type="button" aria-pressed="false" data-src="atari/warlords/four-castles.mp3">Through the Atari</button></div>
     <audio controls preload="none" src="songs/warlords/four-castles.mp3"></audio>
-    <p class="links"><a href="songs/warlords/four-castles.mp3" download>MP3, 4.7 MB</a> · <a href="lyrics-warlords.html">Lyrics</a> · version 1</p>
+    <p class="links"><a href="songs/warlords/four-castles.mp3" download>MP3, 4.7 MB</a> · <a href="atari/warlords/four-castles.mp3" download="four-castles-through-the-atari.mp3">Through the Atari, 1.6 MB</a> · <a href="lyrics-warlords.html">Lyrics</a> · version 1</p>
     
     <details><summary>The words</summary><p class="words">Four castles in the corners and a paddle for each player's hand
 A shield in front of every wall, and a fireball loose on the land
@@ -417,8 +426,9 @@ And the rest are gone</p></details>
     <p class="game">A tribute to Superman · bright 1970s power pop</p>
     <p>An early open city you could cross in any order, scored by your time: a broken bridge to rebuild, crooks to fly to jail, a subway shortcut and a green rock that grounds you. Built on another cartridge's code and on the shelves first.</p>
     
+    <div class="take" role="group" aria-label="Which version of The City in Any Order"><button type="button" aria-pressed="true" data-src="songs/superman/the-city-in-any-order.mp3">Original</button><button type="button" aria-pressed="false" data-src="atari/superman/the-city-in-any-order.mp3">Through the Atari</button></div>
     <audio controls preload="none" src="songs/superman/the-city-in-any-order.mp3"></audio>
-    <p class="links"><a href="songs/superman/the-city-in-any-order.mp3" download>MP3, 4.7 MB</a> · <a href="lyrics-superman.html">Lyrics</a> · version 1</p>
+    <p class="links"><a href="songs/superman/the-city-in-any-order.mp3" download>MP3, 4.7 MB</a> · <a href="atari/superman/the-city-in-any-order.mp3" download="the-city-in-any-order-through-the-atari.mp3">Through the Atari, 1.6 MB</a> · <a href="lyrics-superman.html">Lyrics</a> · version 1</p>
     
     <details><summary>The words</summary><p class="words">Nineteen seventy-nine, and the city's open wide
 Go any way you like, there's no right way to the other side
@@ -467,8 +477,9 @@ Fly it again</p></details>
     <p class="game">A tribute to Raiders of the Lost Ark · desert blues rock</p>
     <p>The cartridge that needed both joysticks for one player, with items carried along the bottom of the screen and puzzles that only made sense once you knew them.</p>
     
+    <div class="take" role="group" aria-label="Which version of Two Joysticks"><button type="button" aria-pressed="true" data-src="songs/raiders-of-the-lost-ark/two-joysticks.mp3">Original</button><button type="button" aria-pressed="false" data-src="atari/raiders-of-the-lost-ark/two-joysticks.mp3">Through the Atari</button></div>
     <audio controls preload="none" src="songs/raiders-of-the-lost-ark/two-joysticks.mp3"></audio>
-    <p class="links"><a href="songs/raiders-of-the-lost-ark/two-joysticks.mp3" download>MP3, 6.5 MB</a> · <a href="lyrics-raiders-of-the-lost-ark.html">Lyrics</a> · version 1</p>
+    <p class="links"><a href="songs/raiders-of-the-lost-ark/two-joysticks.mp3" download>MP3, 6.5 MB</a> · <a href="atari/raiders-of-the-lost-ark/two-joysticks.mp3" download="two-joysticks-through-the-atari.mp3">Through the Atari, 2.2 MB</a> · <a href="lyrics-raiders-of-the-lost-ark.html">Lyrics</a> · version 1</p>
     
     <details><summary>The words</summary><p class="words">One player and two joysticks, one in each of your hands
 The right one moves you through the dust and over the desert sands
@@ -517,8 +528,9 @@ Dig, and go</p></details>
     <p class="game">A riddle · epic prog rock ballad</p>
     <p>Riddle: four games of the elements, clues hidden between the games and comic books, and real treasures for the winners, until the contest stopped before the sword was won.</p>
     
+    <div class="take" role="group" aria-label="Which version of The Sword Nobody Won"><button type="button" aria-pressed="true" data-src="songs/swordquest/the-sword-nobody-won.mp3">Original</button><button type="button" aria-pressed="false" data-src="atari/swordquest/the-sword-nobody-won.mp3">Through the Atari</button></div>
     <audio controls preload="none" src="songs/swordquest/the-sword-nobody-won.mp3"></audio>
-    <p class="links"><a href="songs/swordquest/the-sword-nobody-won.mp3" download>MP3, 6.7 MB</a> · <a href="lyrics-swordquest.html">Lyrics</a> · version 1</p>
+    <p class="links"><a href="songs/swordquest/the-sword-nobody-won.mp3" download>MP3, 6.7 MB</a> · <a href="atari/swordquest/the-sword-nobody-won.mp3" download="the-sword-nobody-won-through-the-atari.mp3">Through the Atari, 2.2 MB</a> · <a href="lyrics-swordquest.html">Lyrics</a> · version 1</p>
     <details class="riddle"><summary>Which cartridge?</summary><p>Swordquest</p></details>
     <details><summary>The words</summary><p class="words">Earth and fire and water, and the air was still to come
 A game for every element, and a comic book for each one
@@ -569,8 +581,9 @@ The sword nobody won</p></details>
     <p class="game">A riddle · glitchy synth funk</p>
     <p>Riddle: a fly-like hero nibbling at a shield of cells, a cannon that tracks its line, a shimmering safe zone made from the program's own bytes, and a name that is the boss's name spelled backwards.</p>
     
+    <div class="take" role="group" aria-label="Which version of Spelled Backwards"><button type="button" aria-pressed="true" data-src="songs/yars-revenge/spelled-backwards.mp3">Original</button><button type="button" aria-pressed="false" data-src="atari/yars-revenge/spelled-backwards.mp3">Through the Atari</button></div>
     <audio controls preload="none" src="songs/yars-revenge/spelled-backwards.mp3"></audio>
-    <p class="links"><a href="songs/yars-revenge/spelled-backwards.mp3" download>MP3, 3.4 MB</a> · <a href="lyrics-yars-revenge.html">Lyrics</a> · version 1</p>
+    <p class="links"><a href="songs/yars-revenge/spelled-backwards.mp3" download>MP3, 3.4 MB</a> · <a href="atari/yars-revenge/spelled-backwards.mp3" download="spelled-backwards-through-the-atari.mp3">Through the Atari, 1.1 MB</a> · <a href="lyrics-yars-revenge.html">Lyrics</a> · version 1</p>
     <details class="riddle"><summary>Which cartridge?</summary><p>Yars' Revenge</p></details>
     <details><summary>The words</summary><p class="words">A little buzzing flyer that can go in any way
 Nibbling at a shield of cells that shifts and wants to stay
@@ -619,8 +632,9 @@ To this day</p></details>
     <p class="game">A tribute to Haunted House · gothic cabaret</p>
     <p>A pair of eyes in a dark mansion with a box of matches, hunting three pieces of an urn across twenty-four rooms on four floors, with nine lives to spend.</p>
     
+    <div class="take" role="group" aria-label="Which version of Nine Lives and a Box of Matches"><button type="button" aria-pressed="true" data-src="songs/haunted-house/nine-lives-and-a-box-of-matches.mp3">Original</button><button type="button" aria-pressed="false" data-src="atari/haunted-house/nine-lives-and-a-box-of-matches.mp3">Through the Atari</button></div>
     <audio controls preload="none" src="songs/haunted-house/nine-lives-and-a-box-of-matches.mp3"></audio>
-    <p class="links"><a href="songs/haunted-house/nine-lives-and-a-box-of-matches.mp3" download>MP3, 3.3 MB</a> · <a href="lyrics-haunted-house.html">Lyrics</a> · version 1</p>
+    <p class="links"><a href="songs/haunted-house/nine-lives-and-a-box-of-matches.mp3" download>MP3, 3.3 MB</a> · <a href="atari/haunted-house/nine-lives-and-a-box-of-matches.mp3" download="nine-lives-and-a-box-of-matches-through-the-atari.mp3">Through the Atari, 1.1 MB</a> · <a href="lyrics-haunted-house.html">Lyrics</a> · version 1</p>
     
     <details><summary>The words</summary><p class="words">A mansion on a hill at night, four floors and twenty-four rooms
 And all that you can see of me is two eyes in the gloom
@@ -669,8 +683,9 @@ And blow it out</p></details>
     <p class="game">A riddle · desert country ballad</p>
     <p>A riddle song: a cartridge made in five weeks for Christmas, returned by the hundred thousand, and buried in the desert.</p>
     
+    <div class="take" role="group" aria-label="Which version of What the Desert Kept"><button type="button" aria-pressed="true" data-src="songs/et/what-the-desert-kept.mp3">Original</button><button type="button" aria-pressed="false" data-src="atari/et/what-the-desert-kept.mp3">Through the Atari</button></div>
     <audio controls preload="none" src="songs/et/what-the-desert-kept.mp3"></audio>
-    <p class="links"><a href="songs/et/what-the-desert-kept.mp3" download>MP3, 6.2 MB</a> · <a href="lyrics-et.html">Lyrics</a> · version 1</p>
+    <p class="links"><a href="songs/et/what-the-desert-kept.mp3" download>MP3, 6.2 MB</a> · <a href="atari/et/what-the-desert-kept.mp3" download="what-the-desert-kept-through-the-atari.mp3">Through the Atari, 2.1 MB</a> · <a href="lyrics-et.html">Lyrics</a> · version 1</p>
     <details class="riddle"><summary>Which cartridge?</summary><p>E.T. the Extra-Terrestrial (Atari, 1982), and the Atari video game burial at Alamogordo, New Mexico</p></details>
     <details><summary>The words</summary><p class="words">They gave a man five weeks to make it, Christmas wouldn't wait
 A film the whole world loved, on a cartridge by the date
@@ -714,8 +729,9 @@ Guess what the desert kept</p></details>
     <p class="game">A tribute to Space Invaders · new wave march</p>
     <p>The arcade hit that came home in 1980 and sold the console: rows of invaders that speed up as they thin, bunkers to hide behind, and a box full of variations.</p>
     
+    <div class="take" role="group" aria-label="Which version of The One That Sold the Box"><button type="button" aria-pressed="true" data-src="songs/space-invaders/the-one-that-sold-the-box.mp3">Original</button><button type="button" aria-pressed="false" data-src="atari/space-invaders/the-one-that-sold-the-box.mp3">Through the Atari</button></div>
     <audio controls preload="none" src="songs/space-invaders/the-one-that-sold-the-box.mp3"></audio>
-    <p class="links"><a href="songs/space-invaders/the-one-that-sold-the-box.mp3" download>MP3, 4.5 MB</a> · <a href="lyrics-space-invaders.html">Lyrics</a> · version 1</p>
+    <p class="links"><a href="songs/space-invaders/the-one-that-sold-the-box.mp3" download>MP3, 4.5 MB</a> · <a href="atari/space-invaders/the-one-that-sold-the-box.mp3" download="the-one-that-sold-the-box-through-the-atari.mp3">Through the Atari, 1.5 MB</a> · <a href="lyrics-space-invaders.html">Lyrics</a> · version 1</p>
     
     <details><summary>The words</summary><p class="words">Nineteen eighty, March, and the arcade came home
 Rows of them marching down, and a laser cannon all alone
@@ -764,8 +780,9 @@ The one that sold the box</p></details>
     <p class="game">A tribute to Kaboom! · frantic rockabilly</p>
     <p>A grinning bomber on a roof, three water buckets on a paddle, and every wave falling faster: one verb, catch, on the controller everyone had put away.</p>
     
+    <div class="take" role="group" aria-label="Which version of Catch"><button type="button" aria-pressed="true" data-src="songs/kaboom/catch.mp3">Original</button><button type="button" aria-pressed="false" data-src="atari/kaboom/catch.mp3">Through the Atari</button></div>
     <audio controls preload="none" src="songs/kaboom/catch.mp3"></audio>
-    <p class="links"><a href="songs/kaboom/catch.mp3" download>MP3, 4.8 MB</a> · <a href="lyrics-kaboom.html">Lyrics</a> · version 1</p>
+    <p class="links"><a href="songs/kaboom/catch.mp3" download>MP3, 4.8 MB</a> · <a href="atari/kaboom/catch.mp3" download="catch-through-the-atari.mp3">Through the Atari, 1.6 MB</a> · <a href="lyrics-kaboom.html">Lyrics</a> · version 1</p>
     
     <details><summary>The words</summary><p class="words">Get the paddles out the drawer, the ones you put away
 There's a bomber on the roof and he's grinning down today
@@ -814,8 +831,9 @@ Catch them all</p></details>
     <p class="game">A tribute to Breakout · power pop</p>
     <p>A ball, a paddle on a knob, six rows of bricks and two walls to bring down with five turns.</p>
     
+    <div class="take" role="group" aria-label="Which version of Two Walls"><button type="button" aria-pressed="true" data-src="songs/breakout/two-walls.mp3">Original</button><button type="button" aria-pressed="false" data-src="atari/breakout/two-walls.mp3">Through the Atari</button></div>
     <audio controls preload="none" src="songs/breakout/two-walls.mp3"></audio>
-    <p class="links"><a href="songs/breakout/two-walls.mp3" download>MP3, 4.0 MB</a> · <a href="lyrics-breakout.html">Lyrics</a> · version 1</p>
+    <p class="links"><a href="songs/breakout/two-walls.mp3" download>MP3, 4.0 MB</a> · <a href="atari/breakout/two-walls.mp3" download="two-walls-through-the-atari.mp3">Through the Atari, 1.3 MB</a> · <a href="lyrics-breakout.html">Lyrics</a> · version 1</p>
     
     <details><summary>The words</summary><p class="words">A wall across the top, a ball, a paddle and a knob
 You only need a second, and you know you've got the job
@@ -864,8 +882,9 @@ Bring it round</p></details>
     <p class="game">A tribute to Montezuma's Revenge · big band swing</p>
     <p>A pyramid of rooms full of keys, doors, laser gates and fire pits, designed by a sixteen-year-old and squeezed into an 8K cartridge with half the levels of the bigger versions.</p>
     
+    <div class="take" role="group" aria-label="Which version of Keys and Doors"><button type="button" aria-pressed="true" data-src="songs/montezumas-revenge/keys-and-doors.mp3">Original</button><button type="button" aria-pressed="false" data-src="atari/montezumas-revenge/keys-and-doors.mp3">Through the Atari</button></div>
     <audio controls preload="none" src="songs/montezumas-revenge/keys-and-doors.mp3"></audio>
-    <p class="links"><a href="songs/montezumas-revenge/keys-and-doors.mp3" download>MP3, 5.0 MB</a> · <a href="lyrics-montezumas-revenge.html">Lyrics</a> · version 1</p>
+    <p class="links"><a href="songs/montezumas-revenge/keys-and-doors.mp3" download>MP3, 5.0 MB</a> · <a href="atari/montezumas-revenge/keys-and-doors.mp3" download="keys-and-doors-through-the-atari.mp3">Through the Atari, 1.7 MB</a> · <a href="lyrics-montezumas-revenge.html">Lyrics</a> · version 1</p>
     
     <details><summary>The words</summary><p class="words">Down into the pyramid, a room and then a room
 A key across a ledge, and a door across the gloom
@@ -914,8 +933,9 @@ And a way through</p></details>
     <p class="game">A tribute to Video Chess · cool jazz ballad</p>
     <p>A whole game of chess in a 4K cartridge, with eight pieces on a row drawn by a striped trick, and a computer that could think for a few seconds or for ten hours.</p>
     
+    <div class="take" role="group" aria-label="Which version of Ten Hours to Think"><button type="button" aria-pressed="true" data-src="songs/video-chess/ten-hours-to-think.mp3">Original</button><button type="button" aria-pressed="false" data-src="atari/video-chess/ten-hours-to-think.mp3">Through the Atari</button></div>
     <audio controls preload="none" src="songs/video-chess/ten-hours-to-think.mp3"></audio>
-    <p class="links"><a href="songs/video-chess/ten-hours-to-think.mp3" download>MP3, 5.2 MB</a> · <a href="lyrics-video-chess.html">Lyrics</a> · version 1</p>
+    <p class="links"><a href="songs/video-chess/ten-hours-to-think.mp3" download>MP3, 5.2 MB</a> · <a href="atari/video-chess/ten-hours-to-think.mp3" download="ten-hours-to-think-through-the-atari.mp3">Through the Atari, 1.7 MB</a> · <a href="lyrics-video-chess.html">Lyrics</a> · version 1</p>
     
     <details><summary>The words</summary><p class="words">Most of them were two K then, and this one needed four
 A whole game of chess inside, and they couldn't give it more
@@ -964,8 +984,9 @@ Take your time</p></details>
     <p class="game">A tribute to H.E.R.O. · 1980s action synth rock</p>
     <p>Down a mine shaft on a hoverpack with a helmet laser and six sticks of dynamite, with the power meter falling from the first move, to reach a trapped miner.</p>
     
+    <div class="take" role="group" aria-label="Which version of Power Running Down"><button type="button" aria-pressed="true" data-src="songs/hero/power-running-down.mp3">Original</button><button type="button" aria-pressed="false" data-src="atari/hero/power-running-down.mp3">Through the Atari</button></div>
     <audio controls preload="none" src="songs/hero/power-running-down.mp3"></audio>
-    <p class="links"><a href="songs/hero/power-running-down.mp3" download>MP3, 7.6 MB</a> · <a href="lyrics-hero.html">Lyrics</a> · version 1</p>
+    <p class="links"><a href="songs/hero/power-running-down.mp3" download>MP3, 7.6 MB</a> · <a href="atari/hero/power-running-down.mp3" download="power-running-down-through-the-atari.mp3">Through the Atari, 2.5 MB</a> · <a href="lyrics-hero.html">Lyrics</a> · version 1</p>
     
     <details><summary>The words</summary><p class="words">The mountain shook and the miners are trapped below the ground
 So I strap on the hoverpack, and I take the shaft straight down
@@ -1025,6 +1046,21 @@ players.forEach((p, i) => p.addEventListener('ended', () => {
   p.closest('.song').classList.remove('playing');
   if (playAll && players[i + 1]) { players[i + 1].scrollIntoView({behavior: 'smooth', block: 'center'}); players[i + 1].play(); }
   else playAll = false;
+}));
+// Original or Through the Atari: the song carries on from the same moment
+function take(song, which) {
+  const b = song.querySelectorAll('.take button')[which], p = song.querySelector('audio');
+  if (!b || b.getAttribute('aria-pressed') === 'true') return;
+  song.querySelectorAll('.take button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  const at = p.currentTime, on = !p.paused && !p.ended;
+  p.src = b.dataset.src;
+  if (at) { p.preload = 'metadata'; p.addEventListener('loadedmetadata', () => { p.currentTime = at; }, {once: true}); }
+  if (on) p.play();
+}
+document.querySelectorAll('.song .take button').forEach(b => b.addEventListener('click', () => take(b.closest('.song'), [...b.parentNode.children].indexOf(b))));
+document.querySelectorAll('#album-take button').forEach((b, i, all) => b.addEventListener('click', () => {
+  all.forEach(x => x.setAttribute('aria-pressed', x === b));
+  document.querySelectorAll('.song').forEach(s => take(s, i));
 }));
 document.getElementById('all').addEventListener('click', () => { playAll = true; players[0].currentTime = 0; players[0].play(); });
 </script>

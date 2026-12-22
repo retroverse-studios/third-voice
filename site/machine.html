@@ -21,7 +21,8 @@
   <h1>The Machine<span class="bars" aria-hidden="true"><i style="height:45%;background:var(--blue)"></i><i style="height:70%;background:var(--green)"></i><i style="height:100%;background:var(--yellow)"></i></span></h1>
   <p class="lede">Songs about the console itself: its switches, its cheaper chip, its 128 bytes and the beam it races.</p>
   <p class="sub">They are for listening, not music from the cartridges. Every song is free to download, with its lyrics.</p>
-  <button class="btn" id="all" type="button">Play all 6 songs</button>
+  <p class="sub"><a href="./#through-the-atari">Through the Atari</a> is the same song as the console can play a recording: 16 levels of volume, and some hiss.</p>
+  <div class="controls"><button class="btn" id="all" type="button">Play all 6 songs</button><div class="take" id="album-take" role="group" aria-label="Which version of every song"><button type="button" aria-pressed="true">Original</button><button type="button" aria-pressed="false">Through the Atari</button></div></div>
 </div></header>
 <div class="wrap" id="songs">
 <section class="volume"><article class="song nopic" id="the-console">
@@ -32,8 +33,9 @@
     <p class="game">A song about the 2600: The console · late-1970s funk pop</p>
     <p>The console itself: on sale in 1977 as the Video Computer System, six switches on a wood-grain front, two joysticks and a pair of paddles in the box, renamed in 1982 and made until 1992.</p>
     
+    <div class="take" role="group" aria-label="Which version of Six Switches"><button type="button" aria-pressed="true" data-src="songs/the-console/six-switches.mp3">Original</button><button type="button" aria-pressed="false" data-src="atari/the-console/six-switches.mp3">Through the Atari</button></div>
     <audio controls preload="none" src="songs/the-console/six-switches.mp3"></audio>
-    <p class="links"><a href="songs/the-console/six-switches.mp3" download>MP3, 4.9 MB</a> · <a href="lyrics-the-console.html">Lyrics</a> · version 1</p>
+    <p class="links"><a href="songs/the-console/six-switches.mp3" download>MP3, 4.9 MB</a> · <a href="atari/the-console/six-switches.mp3" download="six-switches-through-the-atari.mp3">Through the Atari, 1.6 MB</a> · <a href="lyrics-the-console.html">Lyrics</a> · version 1</p>
     
     <details><summary>The words</summary><p class="words">Nineteen seventy-seven, and a new box by the TV
 Two joysticks and a pair of paddles and a cartridge, one, two, three
@@ -82,8 +84,9 @@ Six switches, and the game's begun</p></details>
     <p class="game">A song about the 2600: The 6507 · blues shuffle</p>
     <p>The 6507, the cut-down 6502 in the 2600: the same instructions at the same speed, but fewer pins, only 8K of addresses and no interrupt lines, so the program has to keep its own time.</p>
     
+    <div class="take" role="group" aria-label="Which version of The Cheaper Chip"><button type="button" aria-pressed="true" data-src="songs/the-6507/the-cheaper-chip.mp3">Original</button><button type="button" aria-pressed="false" data-src="atari/the-6507/the-cheaper-chip.mp3">Through the Atari</button></div>
     <audio controls preload="none" src="songs/the-6507/the-cheaper-chip.mp3"></audio>
-    <p class="links"><a href="songs/the-6507/the-cheaper-chip.mp3" download>MP3, 6.4 MB</a> · <a href="lyrics-the-6507.html">Lyrics</a> · version 1</p>
+    <p class="links"><a href="songs/the-6507/the-cheaper-chip.mp3" download>MP3, 6.4 MB</a> · <a href="atari/the-6507/the-cheaper-chip.mp3" download="the-cheaper-chip-through-the-atari.mp3">Through the Atari, 2.1 MB</a> · <a href="lyrics-the-6507.html">Lyrics</a> · version 1</p>
     
     <details><summary>The words</summary><p class="words">My big brother had forty legs, and I only got twenty-eight
 They cut me down to save a dollar, and they said I'd do just great
@@ -132,8 +135,9 @@ Right on time</p></details>
     <p class="game">A song about the 2600: Racing the beam · driving synth-pop</p>
     <p>The 2600 has no frame buffer, so the program redraws the picture a line at a time, sixty times a second, one step ahead of the television's beam.</p>
     
+    <div class="take" role="group" aria-label="Which version of Racing the Beam"><button type="button" aria-pressed="true" data-src="songs/racing-the-beam/racing-the-beam.mp3">Original</button><button type="button" aria-pressed="false" data-src="atari/racing-the-beam/racing-the-beam.mp3">Through the Atari</button></div>
     <audio controls preload="none" src="songs/racing-the-beam/racing-the-beam.mp3"></audio>
-    <p class="links"><a href="songs/racing-the-beam/racing-the-beam.mp3" download>MP3, 5.1 MB</a> · <a href="lyrics-racing-the-beam.html">Lyrics</a> · version 1</p>
+    <p class="links"><a href="songs/racing-the-beam/racing-the-beam.mp3" download>MP3, 5.1 MB</a> · <a href="atari/racing-the-beam/racing-the-beam.mp3" download="racing-the-beam-through-the-atari.mp3">Through the Atari, 1.7 MB</a> · <a href="lyrics-racing-the-beam.html">Lyrics</a> · version 1</p>
     
     <details><summary>The words</summary><p class="words">There's no picture in the machine, there's nowhere it can stay
 The chip holds just a single line, and then it's on its way
@@ -183,8 +187,9 @@ Racing the beam</p></details>
     <p class="game">A song about the 2600: 128 bytes of RAM · quiet piano ballad</p>
     <p>The 2600's only memory is 128 bytes, shared with the stack, so every score, position and change to the world has to fit, and a world has to be made from rules.</p>
     
+    <div class="take" role="group" aria-label="Which version of A Hundred and Twenty-Eight"><button type="button" aria-pressed="true" data-src="songs/128-bytes/a-hundred-and-twenty-eight.mp3">Original</button><button type="button" aria-pressed="false" data-src="atari/128-bytes/a-hundred-and-twenty-eight.mp3">Through the Atari</button></div>
     <audio controls preload="none" src="songs/128-bytes/a-hundred-and-twenty-eight.mp3"></audio>
-    <p class="links"><a href="songs/128-bytes/a-hundred-and-twenty-eight.mp3" download>MP3, 4.7 MB</a> · <a href="lyrics-128-bytes.html">Lyrics</a> · version 1</p>
+    <p class="links"><a href="songs/128-bytes/a-hundred-and-twenty-eight.mp3" download>MP3, 4.7 MB</a> · <a href="atari/128-bytes/a-hundred-and-twenty-eight.mp3" download="a-hundred-and-twenty-eight-through-the-atari.mp3">Through the Atari, 1.6 MB</a> · <a href="lyrics-128-bytes.html">Lyrics</a> · version 1</p>
     
     <details><summary>The words</summary><p class="words">A hundred and twenty-eight little rooms, and that's the whole of the house
 Every score and every place and every thing that moves about
@@ -233,8 +238,9 @@ It's all the room I've got</p></details>
     <p class="game">A song about the 2600: Bank switching · comic patter song</p>
     <p>A patter song through the ways a cartridge bigger than four K swaps its pieces through the one small window the chip can see.</p>
     
+    <div class="take" role="group" aria-label="Which version of Swap the Banks"><button type="button" aria-pressed="true" data-src="songs/bank-switching/swap-the-banks.mp3">Original</button><button type="button" aria-pressed="false" data-src="atari/bank-switching/swap-the-banks.mp3">Through the Atari</button></div>
     <audio controls preload="none" src="songs/bank-switching/swap-the-banks.mp3"></audio>
-    <p class="links"><a href="songs/bank-switching/swap-the-banks.mp3" download>MP3, 3.6 MB</a> · <a href="lyrics-bank-switching.html">Lyrics</a> · version 1</p>
+    <p class="links"><a href="songs/bank-switching/swap-the-banks.mp3" download>MP3, 3.6 MB</a> · <a href="atari/bank-switching/swap-the-banks.mp3" download="swap-the-banks-through-the-atari.mp3">Through the Atari, 1.2 MB</a> · <a href="lyrics-bank-switching.html">Lyrics</a> · version 1</p>
     
     <details><summary>The words</summary><p class="words">The chip can see four K of cartridge, not a single byte beyond
 So if your game is bigger, you must cut it up to make it fit
@@ -283,8 +289,9 @@ And repeat</p></details>
     <p class="game">A song about the 2600: Design the Game, Direct the AI · bright indie rock</p>
     <p>The book the station's songs come from: a model will build whatever you ask for, so the work is knowing what to ask for and checking what comes back.</p>
     
+    <div class="take" role="group" aria-label="Which version of Keep the Thinking"><button type="button" aria-pressed="true" data-src="songs/the-book/keep-the-thinking.mp3">Original</button><button type="button" aria-pressed="false" data-src="atari/the-book/keep-the-thinking.mp3">Through the Atari</button></div>
     <audio controls preload="none" src="songs/the-book/keep-the-thinking.mp3"></audio>
-    <p class="links"><a href="songs/the-book/keep-the-thinking.mp3" download>MP3, 4.0 MB</a> · <a href="lyrics-the-book.html">Lyrics</a> · version 1</p>
+    <p class="links"><a href="songs/the-book/keep-the-thinking.mp3" download>MP3, 4.0 MB</a> · <a href="atari/the-book/keep-the-thinking.mp3" download="keep-the-thinking-through-the-atari.mp3">Through the Atari, 1.3 MB</a> · <a href="lyrics-the-book.html">Lyrics</a> · version 1</p>
     
     <details><summary>The words</summary><p class="words">A model will build you anything, whatever you might ask
 So the building isn't hard now, knowing what to ask's the task
@@ -345,6 +352,21 @@ players.forEach((p, i) => p.addEventListener('ended', () => {
   p.closest('.song').classList.remove('playing');
   if (playAll && players[i + 1]) { players[i + 1].scrollIntoView({behavior: 'smooth', block: 'center'}); players[i + 1].play(); }
   else playAll = false;
+}));
+// Original or Through the Atari: the song carries on from the same moment
+function take(song, which) {
+  const b = song.querySelectorAll('.take button')[which], p = song.querySelector('audio');
+  if (!b || b.getAttribute('aria-pressed') === 'true') return;
+  song.querySelectorAll('.take button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  const at = p.currentTime, on = !p.paused && !p.ended;
+  p.src = b.dataset.src;
+  if (at) { p.preload = 'metadata'; p.addEventListener('loadedmetadata', () => { p.currentTime = at; }, {once: true}); }
+  if (on) p.play();
+}
+document.querySelectorAll('.song .take button').forEach(b => b.addEventListener('click', () => take(b.closest('.song'), [...b.parentNode.children].indexOf(b))));
+document.querySelectorAll('#album-take button').forEach((b, i, all) => b.addEventListener('click', () => {
+  all.forEach(x => x.setAttribute('aria-pressed', x === b));
+  document.querySelectorAll('.song').forEach(s => take(s, i));
 }));
 document.getElementById('all').addEventListener('click', () => { playAll = true; players[0].currentTime = 0; players[0].play(); });
 </script>

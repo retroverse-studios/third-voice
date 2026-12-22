@@ -21,7 +21,7 @@ They are music to listen to, free to download with their lyrics. They are not in
 - Each game's own page has its song: a player, an MP3 and the lyrics. Each Cartridge World's page plays its song from this site.
 - Every song's lyrics are in markdown, here in `lyrics/` and as `LYRICS.md` in each game's repository, so the [landing kit](https://github.com/retroverse-studios/landing-kit) can make them a page in each site's own look.
 - This repository keeps the masters, so it holds every released version of every song. The game pages get copies.
-- [The site](https://third-voice.retroverse.studio/) has a page for each album, with a button that plays the whole album.
+- [The site](https://third-voice.retroverse.studio/) has a page for each album, with a button that plays the whole album. Each song can be heard as it was made, or Through the Atari: the same recording as the console can play one, in 16 levels of volume.
 - The songs for the Cartridge Worlds, the Classics and the Machine are written, sung and picked in a separate workshop, Cartridge Classics, and come here when they are released (`tools/import_songs.py`).
 - Switchbox Radio, the station that plays these songs, takes the released ones from this site. The album in each MP3's tags says which album it belongs to.
 
@@ -30,13 +30,15 @@ They are music to listen to, free to download with their lyrics. They are not in
 | [`TRACKS.md`](TRACKS.md) | Every song and its stage. Made from `songs.json` |
 | [`songs.json`](songs.json) | Title, style, settings and stage for each song. Edit this, then run `python3 tools/tracks.py` |
 | [`lyrics/`](lyrics/) | The words, one file a song: `.txt` as sung, and `.md`, which becomes the song's lyrics page on the site |
-| `songs/` | The released recordings, when there are some |
+| `songs/` | The released recordings |
+| `atari/` | The same songs Through the Atari, and `atari.json`, which lists them for the site and for Switchbox Radio |
 | [`tools/sing.py`](tools/sing.py) | Makes a new take of a song with [Canturía](https://github.com/michael-borck/canturia) |
 | [`tools/check_words.py`](tools/check_words.py) | Transcribes a take and compares it with the lyrics |
 | [`tools/pick.py`](tools/pick.py) | Makes a take the released version of its song, in `songs/` |
 | [`tools/to_game.py`](tools/to_game.py) | Puts a song on its game's page, and a note on it in the game's `AI-USE.md` |
 | [`tools/to_world.py`](tools/to_world.py) | Puts a world song on its Cartridge World page |
 | [`tools/import_songs.py`](tools/import_songs.py) | Brings released songs in from the Cartridge Classics workshop |
+| [`tools/to_atari.mjs`](tools/to_atari.mjs) | Makes the Through the Atari version of each released song. Needs [Song to Atari](https://github.com/retroverse-studios/song-to-atari) beside this folder. Run it after `pick.py` or `import_songs.py`, then `site.py` |
 | [`tools/site.py`](tools/site.py) | Writes the front page and a page for each album |
 | [`tools/lyrics.py`](tools/lyrics.py) | Writes each song's lyrics as markdown and lists them in `pages/pages.json`; then `node ../landing-kit/pages.mjs` makes the lyrics pages |
 | [`tools/listen.py`](tools/listen.py) | Makes a local page with every take beside its lyrics, for picking |

@@ -1,0 +1,626 @@
+{
+ "last-spur": {
+  "file": "last-spur/pole-ten.mp3",
+  "seconds": 210,
+  "bytes": 1680855,
+  "sound": "band",
+  "version": 1,
+  "made": "90ec41afb62b7099"
+ },
+ "wake-diver": {
+  "file": "wake-diver/going-down-at-first-light.mp3",
+  "seconds": 191,
+  "bytes": 1530244,
+  "sound": "band",
+  "version": 1,
+  "made": "971e1f44685fafbf"
+ },
+ "dot-and-dash": {
+  "file": "dot-and-dash/mind-the-dots.mp3",
+  "seconds": 148,
+  "bytes": 1184636,
+  "sound": "band",
+  "version": 1,
+  "made": "7221daaf5d4b8582"
+ },
+ "dot-and-dash-open": {
+  "file": "dot-and-dash-open/hale-watches.mp3",
+  "seconds": 175,
+  "bytes": 1399776,
+  "sound": "band",
+  "version": 1,
+  "made": "59974676a593d512"
+ },
+ "phosphor-deep": {
+  "file": "phosphor-deep/nothing-moves-until-you-do.mp3",
+  "seconds": 269,
+  "bytes": 2156365,
+  "sound": "band",
+  "version": 1,
+  "made": "4ca92970effa382e"
+ },
+ "please-go-on": {
+  "file": "please-go-on/only-one-word.mp3",
+  "seconds": 206,
+  "bytes": 1651203,
+  "sound": "band",
+  "version": 1,
+  "made": "35add2de33ad4960"
+ },
+ "many-worlds": {
+  "file": "many-worlds/nothing-comes-free.mp3",
+  "seconds": 148,
+  "bytes": 1185790,
+  "sound": "band",
+  "version": 1,
+  "made": "33906e3740eab8f3"
+ },
+ "stellas-evolution-1": {
+  "file": "stellas-evolution-1/there-had-to-be-more.mp3",
+  "seconds": 192,
+  "bytes": 1536862,
+  "sound": "band",
+  "version": 1,
+  "made": "30dc41f564fd5a5a"
+ },
+ "stellas-evolution-2": {
+  "file": "stellas-evolution-2/not-every-climb.mp3",
+  "seconds": 206,
+  "bytes": 1647162,
+  "sound": "band",
+  "version": 1,
+  "made": "21698e346b26dc61"
+ },
+ "spell-caster": {
+  "file": "spell-caster/frost-for-the-ember.mp3",
+  "seconds": 220,
+  "bytes": 1763519,
+  "sound": "band",
+  "version": 1,
+  "made": "25ba311142745903"
+ },
+ "county-seat": {
+  "file": "county-seat/count-them-up.mp3",
+  "seconds": 130,
+  "bytes": 1040055,
+  "sound": "band",
+  "version": 1,
+  "made": "19711e4d1d49f679"
+ },
+ "lot-and-block": {
+  "file": "lot-and-block/give-them-a-reason.mp3",
+  "seconds": 202,
+  "bytes": 1618370,
+  "sound": "band",
+  "version": 1,
+  "made": "7617c4f069b6250a"
+ },
+ "stake-and-claim": {
+  "file": "stake-and-claim/stake-beside-stake.mp3",
+  "seconds": 195,
+  "bytes": 1560771,
+  "sound": "band",
+  "version": 1,
+  "made": "ed3a0cd7bb788f9d"
+ },
+ "keepers-arcade": {
+  "file": "keepers-arcade/three-on-a-saturday.mp3",
+  "seconds": 172,
+  "bytes": 1374442,
+  "sound": "band",
+  "version": 1,
+  "made": "e4b37d84a360881b"
+ },
+ "keepers-junction": {
+  "file": "keepers-junction/turn-her-round.mp3",
+  "seconds": 196,
+  "bytes": 1567969,
+  "sound": "band",
+  "version": 1,
+  "made": "935d97a7a237660f"
+ },
+ "keepers-paddock": {
+  "file": "keepers-paddock/feed-em-and-fence-em.mp3",
+  "seconds": 124,
+  "bytes": 989381,
+  "sound": "band",
+  "version": 1,
+  "made": "bbd262c31f7fe59b"
+ },
+ "keepers-roadside": {
+  "file": "keepers-roadside/four-seconds.mp3",
+  "seconds": 151,
+  "bytes": 1209704,
+  "sound": "band",
+  "version": 1,
+  "made": "c92bf622a0568d33"
+ },
+ "keepers-island": {
+  "file": "keepers-island/shore-to-shore.mp3",
+  "seconds": 177,
+  "bytes": 1416186,
+  "sound": "band",
+  "version": 1,
+  "made": "7876860fbcab072c"
+ },
+ "keepers-airfield": {
+  "file": "keepers-airfield/keep-the-grass-down.mp3",
+  "seconds": 146,
+  "bytes": 1169951,
+  "sound": "band",
+  "version": 1,
+  "made": "3e480116d826e7b3"
+ },
+ "still-life": {
+  "file": "still-life/hold-still.mp3",
+  "seconds": 150,
+  "bytes": 1203933,
+  "sound": "band",
+  "version": 1,
+  "made": "86973eed5e5d9cf7"
+ },
+ "b3s23": {
+  "file": "b3s23/two-of-them-mine.mp3",
+  "seconds": 143,
+  "bytes": 1142594,
+  "sound": "band",
+  "version": 1,
+  "made": "4e86505f015267ad"
+ },
+ "agar": {
+  "file": "agar/born-by-the-lamp.mp3",
+  "seconds": 196,
+  "bytes": 1567102,
+  "sound": "band",
+  "version": 1,
+  "made": "c73ae6f771464fd4"
+ },
+ "hands-on-ai": {
+  "file": "hands-on-ai/one-bead-less.mp3",
+  "seconds": 218,
+  "bytes": 1743357,
+  "sound": "band",
+  "version": 1,
+  "made": "2e0866686b9a07dd"
+ },
+ "hands-on-security": {
+  "file": "hands-on-security/make-them-slow.mp3",
+  "seconds": 143,
+  "bytes": 1145478,
+  "sound": "band",
+  "version": 1,
+  "made": "1082b0db940ab31d"
+ },
+ "hands-on-algorithms": {
+  "file": "hands-on-algorithms/the-next-one-better.mp3",
+  "seconds": 170,
+  "bytes": 1360901,
+  "sound": "band",
+  "version": 1,
+  "made": "4047108fcbc19364"
+ },
+ "hands-on-ca": {
+  "file": "hands-on-ca/the-only-way-to-know.mp3",
+  "seconds": 238,
+  "bytes": 1905790,
+  "sound": "band",
+  "version": 1,
+  "made": "934a6fc88d2dcd1a"
+ },
+ "deep-six-soundings": {
+  "file": "deep-six-soundings/listen-to-the-hull.mp3",
+  "seconds": 203,
+  "bytes": 1621256,
+  "sound": "band",
+  "version": 1,
+  "made": "b350b83729ddf3f2"
+ },
+ "deep-six-downclimb": {
+  "file": "deep-six-downclimb/one-for-home.mp3",
+  "seconds": 217,
+  "bytes": 1740470,
+  "sound": "band",
+  "version": 1,
+  "made": "1e899c0798bad418"
+ },
+ "deep-six-undercut": {
+  "file": "deep-six-undercut/dig-on-down.mp3",
+  "seconds": 209,
+  "bytes": 1670202,
+  "sound": "band",
+  "version": 1,
+  "made": "e63905bddab7c5e1"
+ },
+ "deep-six-piton": {
+  "file": "deep-six-piton/grey-rock-will-hold.mp3",
+  "seconds": 190,
+  "bytes": 1519880,
+  "sound": "band",
+  "version": 1,
+  "made": "534cd32549730ec9"
+ },
+ "deep-six-rail-ghost": {
+  "file": "deep-six-rail-ghost/keep-it-lit.mp3",
+  "seconds": 210,
+  "bytes": 1680861,
+  "sound": "band",
+  "version": 1,
+  "made": "e30bddd320e55497"
+ },
+ "deep-six-cloudbase": {
+  "file": "deep-six-cloudbase/above-the-cloud.mp3",
+  "seconds": 193,
+  "bytes": 1543491,
+  "sound": "band",
+  "version": 1,
+  "made": "1f783734728a2520"
+ },
+ "long-haul": {
+  "file": "long-haul/as-old-as-the-trip.mp3",
+  "seconds": 198,
+  "bytes": 1588129,
+  "sound": "band",
+  "version": 1,
+  "made": "c6aab8ee84c90cad"
+ },
+ "twenty-seven-fields": {
+  "file": "twenty-seven-fields/when-the-bell-rings.mp3",
+  "seconds": 191,
+  "bytes": 1525350,
+  "sound": "band",
+  "version": 1,
+  "made": "b2494af778673e5e"
+ },
+ "mind-the-walls": {
+  "file": "mind-the-walls/every-room-i-leave.mp3",
+  "seconds": 209,
+  "bytes": 1676828,
+  "sound": "band",
+  "version": 1,
+  "made": "96939b9334948693"
+ },
+ "ark-cycle": {
+  "file": "ark-cycle/sail-on-little-ark.mp3",
+  "seconds": 171,
+  "bytes": 1370121,
+  "sound": "band",
+  "version": 1,
+  "made": "62c9c46e7d49ad5e"
+ },
+ "cartridge-games": {
+  "file": "cartridge-games/a-nation-of-one.mp3",
+  "seconds": 177,
+  "bytes": 1417922,
+  "sound": "band",
+  "version": 1,
+  "made": "93f002966767c354"
+ },
+ "chalice-kingdom": {
+  "file": "chalice-kingdom/what-became-of-the-chalice.mp3",
+  "seconds": 227,
+  "bytes": 1817958,
+  "sound": "band",
+  "version": 1,
+  "made": "ddb9e1adcb7b65a9"
+ },
+ "last-range": {
+  "file": "last-range/the-silver-watch.mp3",
+  "seconds": 193,
+  "bytes": 1546078,
+  "sound": "band",
+  "version": 1,
+  "made": "2e2b71d960408e2f"
+ },
+ "lights-out": {
+  "file": "lights-out/one-small-light.mp3",
+  "seconds": 226,
+  "bytes": 1811905,
+  "sound": "band",
+  "version": 1,
+  "made": "7e8b523b161dca9f"
+ },
+ "long-war": {
+  "file": "long-war/nobody-remembers.mp3",
+  "seconds": 194,
+  "bytes": 1551269,
+  "sound": "band",
+  "version": 1,
+  "made": "3efa555877580e5d"
+ },
+ "one-bad-day": {
+  "file": "one-bad-day/stop-the-presses.mp3",
+  "seconds": 164,
+  "bytes": 1314804,
+  "sound": "band",
+  "version": 1,
+  "made": "68187b9ac17bbd48"
+ },
+ "one-driver": {
+  "file": "one-driver/number-nine.mp3",
+  "seconds": 228,
+  "bytes": 1822852,
+  "sound": "band",
+  "version": 1,
+  "made": "130a7e24d45d430c"
+ },
+ "one-year": {
+  "file": "one-year/the-almanac.mp3",
+  "seconds": 207,
+  "bytes": 1658679,
+  "sound": "band",
+  "version": 1,
+  "made": "0a1d04b8f9d0b87d"
+ },
+ "other-expeditions": {
+  "file": "other-expeditions/leave-a-rope.mp3",
+  "seconds": 207,
+  "bytes": 1656960,
+  "sound": "band",
+  "version": 1,
+  "made": "643d718d84b8d65a"
+ },
+ "space-age": {
+  "file": "space-age/flight-one-oh-one.mp3",
+  "seconds": 217,
+  "bytes": 1735013,
+  "sound": "band",
+  "version": 1,
+  "made": "d5f507cd0a53c530"
+ },
+ "the-resort": {
+  "file": "the-resort/a-week-at-halcyon-key.mp3",
+  "seconds": 231,
+  "bytes": 1849344,
+  "sound": "band",
+  "version": 1,
+  "made": "f6407e69fe8da530"
+ },
+ "the-console": {
+  "file": "the-console/six-switches.mp3",
+  "seconds": 206,
+  "bytes": 1647168,
+  "sound": "band",
+  "version": 1,
+  "made": "a8dcce24d57c1a0c"
+ },
+ "the-6507": {
+  "file": "the-6507/the-cheaper-chip.mp3",
+  "seconds": 266,
+  "bytes": 2131294,
+  "sound": "band",
+  "version": 1,
+  "made": "cc1743647c06c6ca"
+ },
+ "racing-the-beam": {
+  "file": "racing-the-beam/racing-the-beam.mp3",
+  "seconds": 212,
+  "bytes": 1694689,
+  "sound": "band",
+  "version": 1,
+  "made": "b20a32638c181147"
+ },
+ "128-bytes": {
+  "file": "128-bytes/a-hundred-and-twenty-eight.mp3",
+  "seconds": 198,
+  "bytes": 1581229,
+  "sound": "band",
+  "version": 1,
+  "made": "8abadfdf1cc77c99"
+ },
+ "bank-switching": {
+  "file": "bank-switching/swap-the-banks.mp3",
+  "seconds": 149,
+  "bytes": 1193280,
+  "sound": "band",
+  "version": 1,
+  "made": "14b7889842baa8c9"
+ },
+ "the-book": {
+  "file": "the-book/keep-the-thinking.mp3",
+  "seconds": 167,
+  "bytes": 1339011,
+  "sound": "band",
+  "version": 1,
+  "made": "270d28007377a4ad"
+ },
+ "adventure": {
+  "file": "adventure/a-name-in-the-wall.mp3",
+  "seconds": 194,
+  "bytes": 1550110,
+  "sound": "band",
+  "version": 1,
+  "made": "ed92274a795ade77"
+ },
+ "combat": {
+  "file": "combat/one-more-round.mp3",
+  "seconds": 160,
+  "bytes": 1277946,
+  "sound": "band",
+  "version": 1,
+  "made": "1ea7ed6d8a604025"
+ },
+ "pitfall": {
+  "file": "pitfall/twenty-minutes.mp3",
+  "seconds": 218,
+  "bytes": 1741343,
+  "sound": "band",
+  "version": 1,
+  "made": "6482f3f54af540d8"
+ },
+ "enduro": {
+  "file": "enduro/pass-them-by-morning.mp3",
+  "seconds": 231,
+  "bytes": 1849642,
+  "sound": "band",
+  "version": 1,
+  "made": "97f6288ac6b253bc"
+ },
+ "berzerk": {
+  "file": "berzerk/through-the-walls.mp3",
+  "seconds": 226,
+  "bytes": 1807578,
+  "sound": "band",
+  "version": 1,
+  "made": "a71b25b18b00400b"
+ },
+ "river-raid": {
+  "file": "river-raid/fly-up-the-river.mp3",
+  "seconds": 243,
+  "bytes": 1944385,
+  "sound": "band",
+  "version": 1,
+  "made": "60e7106d3334db21"
+ },
+ "pac-man": {
+  "file": "pac-man/eight-million.mp3",
+  "seconds": 155,
+  "bytes": 1243687,
+  "sound": "band",
+  "version": 1,
+  "made": "2b3f9ffa0d27945e"
+ },
+ "warlords": {
+  "file": "warlords/four-castles.mp3",
+  "seconds": 196,
+  "bytes": 1572288,
+  "sound": "band",
+  "version": 1,
+  "made": "0c8445f52077d791"
+ },
+ "superman": {
+  "file": "superman/the-city-in-any-order.mp3",
+  "seconds": 195,
+  "bytes": 1562796,
+  "sound": "band",
+  "version": 1,
+  "made": "3142e7360795174f"
+ },
+ "raiders-of-the-lost-ark": {
+  "file": "raiders-of-the-lost-ark/two-joysticks.mp3",
+  "seconds": 269,
+  "bytes": 2156927,
+  "sound": "band",
+  "version": 1,
+  "made": "358ff490aa65c85b"
+ },
+ "swordquest": {
+  "file": "swordquest/the-sword-nobody-won.mp3",
+  "seconds": 279,
+  "bytes": 2236714,
+  "sound": "band",
+  "version": 1,
+  "made": "d4b2949e5bfeb6e1"
+ },
+ "yars-revenge": {
+  "file": "yars-revenge/spelled-backwards.mp3",
+  "seconds": 140,
+  "bytes": 1120132,
+  "sound": "band",
+  "version": 1,
+  "made": "338de0030fbcd46c"
+ },
+ "haunted-house": {
+  "file": "haunted-house/nine-lives-and-a-box-of-matches.mp3",
+  "seconds": 139,
+  "bytes": 1110638,
+  "sound": "band",
+  "version": 1,
+  "made": "b809081f84988542"
+ },
+ "et": {
+  "file": "et/what-the-desert-kept.mp3",
+  "seconds": 258,
+  "bytes": 2067082,
+  "sound": "band",
+  "version": 1,
+  "made": "71593e003abf3b7f"
+ },
+ "space-invaders": {
+  "file": "space-invaders/the-one-that-sold-the-box.mp3",
+  "seconds": 188,
+  "bytes": 1503176,
+  "sound": "band",
+  "version": 1,
+  "made": "54f2d433d1e457d6"
+ },
+ "kaboom": {
+  "file": "kaboom/catch.mp3",
+  "seconds": 201,
+  "bytes": 1606552,
+  "sound": "band",
+  "version": 1,
+  "made": "c0242daf6d6467ae"
+ },
+ "breakout": {
+  "file": "breakout/two-walls.mp3",
+  "seconds": 167,
+  "bytes": 1339283,
+  "sound": "band",
+  "version": 1,
+  "made": "3fa40513989c24ef"
+ },
+ "montezumas-revenge": {
+  "file": "montezumas-revenge/keys-and-doors.mp3",
+  "seconds": 207,
+  "bytes": 1654077,
+  "sound": "band",
+  "version": 1,
+  "made": "ff405fb7b05ca017"
+ },
+ "video-chess": {
+  "file": "video-chess/ten-hours-to-think.mp3",
+  "seconds": 217,
+  "bytes": 1738467,
+  "sound": "band",
+  "version": 1,
+  "made": "f28d94cbf299a881"
+ },
+ "hero": {
+  "file": "hero/power-running-down.mp3",
+  "seconds": 314,
+  "bytes": 2516938,
+  "sound": "band",
+  "version": 1,
+  "made": "4d0dfee2218bf118"
+ },
+ "xmas-under-the-tree": {
+  "file": "xmas-under-the-tree/the-box-under-the-tree.mp3",
+  "seconds": 144,
+  "bytes": 1156432,
+  "sound": "band",
+  "version": 1,
+  "made": "5a464a56e2fce621"
+ },
+ "xmas-channel-three": {
+  "file": "xmas-channel-three/channel-three.mp3",
+  "seconds": 156,
+  "bytes": 1250595,
+  "sound": "band",
+  "version": 1,
+  "made": "7dfd8068b94ad37d"
+ },
+ "xmas-one-more-game": {
+  "file": "xmas-one-more-game/one-more-game.mp3",
+  "seconds": 169,
+  "bytes": 1351404,
+  "sound": "band",
+  "version": 1,
+  "made": "b014306b605cd940"
+ },
+ "xmas-deck-the-den": {
+  "file": "xmas-deck-the-den/deck-the-den.mp3",
+  "seconds": 154,
+  "bytes": 1236196,
+  "sound": "band",
+  "version": 1,
+  "made": "d5d17e6254a771dd"
+ },
+ "xmas-it-still-works": {
+  "file": "xmas-it-still-works/it-still-works.mp3",
+  "seconds": 180,
+  "bytes": 1437234,
+  "sound": "band",
+  "version": 1,
+  "made": "95bfef618816a1a5"
+ }
+}

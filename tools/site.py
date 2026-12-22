@@ -5,8 +5,9 @@ machine.html, seasons.html). An album appears once it has a released song.
 Songs at the "on game page" or "in album" stage are listed with a player;
 the rest are listed as still to come. Also writes site/style.css, which the
 document pages share (pages/template.html; build them with
-node ../landing-kit/pages.mjs), and copies songs/ to site/songs/ to look at
-the site locally.
+node ../landing-kit/pages.mjs), and copies songs/ and atari/ into site/ to look
+at the site locally. A song listed in atari/atari.json (tools/to_atari.mjs) gets
+a switch between the original and its "Through the Atari" version.
 """
 import html
 import json
@@ -51,6 +52,11 @@ h2 { font:800 2rem/1.1 var(--display); margin:48px 0 8px; }
 .num { font:700 .9rem var(--mono); color:var(--yellow); margin:0 0 4px !important; }
 .game, .links { color:var(--muted); font-size:.95rem; }
 audio { width:100%; max-width:34rem; display:block; margin:12px 0; }
+.take { display:inline-flex; border:2px solid var(--line); border-radius:4px; overflow:hidden; margin:4px 0 0; vertical-align:middle; }
+.take button { font:700 .9rem/1 var(--sans); padding:0 .9rem; min-height:44px; border:0; background:none; color:var(--muted); cursor:pointer; }
+.take button:hover { color:var(--text); } .take button:focus-visible { outline:3px solid var(--blue); outline-offset:-3px; }
+.take button[aria-pressed=true] { background:var(--orange); color:#1a1000; }
+.controls { display:flex; flex-wrap:wrap; gap:12px 20px; align-items:center; }
 .playing h3 { color:var(--yellow); }
 summary { cursor:pointer; color:var(--muted); }
 .words { white-space:pre-line; margin-top:10px !important; }
@@ -131,6 +137,7 @@ TRADEMARKS = ("Atari and Atari 2600 are trademarks of their owner. The cartridge
 songs = json.loads((ROOT / "songs.json").read_text())
 live = [s for s in songs if s["stage"] in LIVE]
 later = [s for s in songs if s["stage"] not in LIVE]
+atari = json.loads((ROOT / "atari" / "atari.json").read_text()) if (ROOT / "atari" / "atari.json").exists() else {}
 
 
 def picture(s):
@@ -167,6 +174,11 @@ def card(s, n):
     carts = (f'<p class="carts">The carts: {e(", ".join(s["carts"]))}</p>' if s.get("carts") else "")
     riddle = (f'<details class="riddle"><summary>Which cartridge?</summary><p>{e(s["riddle"])}</p></details>'
               if s.get("riddle") else "")
+    chip = atari.get(s["slug"])
+    src = f"songs/{s['slug']}/{mp3.name}"
+    take = (f'<div class="take" role="group" aria-label="Which version of {a(s["title"])}"><button type="button" aria-pressed="true" data-src="{src}">Original</button>'
+            f'<button type="button" aria-pressed="false" data-src="atari/{chip["file"]}">Through the Atari</button></div>') if chip else ""
+    chip_link = f' · <a href="atari/{chip["file"]}" download="{mp3.stem}-through-the-atari.mp3">Through the Atari, {chip["bytes"] / 1e6:.1f} MB</a>' if chip else ""
     return f"""<article class="song{'' if pic else ' nopic'}" id="{s['slug']}">
   {pic}
   <div>
@@ -175,8 +187,9 @@ def card(s, n):
     <p class="game">{credit(s)}</p>
     <p>{e(s['about'])}</p>
     {carts}
-    <audio controls preload="none" src="songs/{s['slug']}/{mp3.name}"></audio>
-    <p class="links"><a href="songs/{s['slug']}/{mp3.name}" download>MP3, {mp3.stat().st_size / 1e6:.1f} MB</a> · <a href="lyrics-{s['slug']}.html">Lyrics</a> · version {s['version']}</p>
+    {take}
+    <audio controls preload="none" src="{src}"></audio>
+    <p class="links"><a href="songs/{s['slug']}/{mp3.name}" download>MP3, {mp3.stat().st_size / 1e6:.1f} MB</a>{chip_link} · <a href="lyrics-{s['slug']}.html">Lyrics</a> · version {s['version']}</p>
     {riddle}
     <details><summary>The words</summary><p class="words">{e(words)}</p></details>
   </div>
@@ -231,6 +244,21 @@ players.forEach((p, i) => p.addEventListener('ended', () => {
   if (playAll && players[i + 1]) { players[i + 1].scrollIntoView({behavior: 'smooth', block: 'center'}); players[i + 1].play(); }
   else playAll = false;
 }));
+// Original or Through the Atari: the song carries on from the same moment
+function take(song, which) {
+  const b = song.querySelectorAll('.take button')[which], p = song.querySelector('audio');
+  if (!b || b.getAttribute('aria-pressed') === 'true') return;
+  song.querySelectorAll('.take button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  const at = p.currentTime, on = !p.paused && !p.ended;
+  p.src = b.dataset.src;
+  if (at) { p.preload = 'metadata'; p.addEventListener('loadedmetadata', () => { p.currentTime = at; }, {once: true}); }
+  if (on) p.play();
+}
+document.querySelectorAll('.song .take button').forEach(b => b.addEventListener('click', () => take(b.closest('.song'), [...b.parentNode.children].indexOf(b))));
+document.querySelectorAll('#album-take button').forEach((b, i, all) => b.addEventListener('click', () => {
+  all.forEach(x => x.setAttribute('aria-pressed', x === b));
+  document.querySelectorAll('.song').forEach(s => take(s, i));
+}));
 document.getElementById('all').addEventListener('click', () => { playAll = true; players[0].currentTime = 0; players[0].play(); });
 </script>"""
 
@@ -254,12 +282,15 @@ for key, al in ALBUMS.items():
     still = (f'<section class="prose">\n  <h2>Still to come</h2>\n  <p>{len(todo)} more songs, one for each of these: '
              + ", ".join(f'<a href="{a(s["page"])}">{e(s["game"])}</a>' if s.get("page") else e(s["game"]) for s in todo)
              + '.</p>\n</section>') if todo and key == "games" else ""
+    chips = ('<div class="take" id="album-take" role="group" aria-label="Which version of every song"><button type="button" aria-pressed="true">Original</button>'
+             '<button type="button" aria-pressed="false">Through the Atari</button></div>') if any(s["slug"] in atari for s in mine) else ""
     body = f"""<header><div class="wrap">
   <p class="num">THIRD VOICE · {len(mine)} SONGS</p>
   <h1>{e(al['name'])}{BARS}</h1>
   <p class="lede">{al['blurb']}</p>
   <p class="sub">They are for listening, not music from the cartridges. Every song is free to download, with its lyrics.</p>
-  <button class="btn" id="all" type="button">Play all {len(mine)} songs</button>
+  {f'<p class="sub"><a href="./#through-the-atari">Through the Atari</a> is the same song as the console can play a recording: 16 levels of volume, and some hiss.</p>' if chips else ''}
+  <div class="controls"><button class="btn" id="all" type="button">Play all {len(mine)} songs</button>{chips}</div>
 </div></header>
 <div class="wrap" id="songs">
 {chr(10).join(parts)}
@@ -280,6 +311,12 @@ for key, al in ALBUMS.items():
     tiles.append(f"""<article class="album"><div class="pic{'' if al['pic'] else ' bars-pic'}">{pic}</div><div class="in">
   {act[0]}<h2>{e(al['name'])}</h2><p>{al['blurb']}</p>{act[1]}
 </div></article>""")
+through = """<section class="prose" id="through-the-atari">
+  <h2>Through the Atari</h2>
+  <p>An Atari 2600 can play a recording as well as notes, with no extra chip. It sets its volume to one of 16 levels, about 7,850 times a second. Every song here has a second version made that way: the same singing and playing, with less treble and some hiss. Choose it on any song, and it carries on from the same moment.</p>
+  <p>These are made with a computer model of the console's sound chip, not recorded from a console. A whole song would need well over a megabyte, far more than an ordinary cartridge holds. To try it on a recording of your own, use <a href="https://song-to-atari.retroverse.studio/">Song to Atari</a>. For tunes played on the chip's own notes, from real cartridges, there is <a href="https://two-voices.retroverse.studio/">Two Voices</a>.</p>
+</section>
+""" if atari else ""
 slugs = {s["slug"]: ALBUMS[s["album"]]["file"] for s in live}
 index = f"""<header><div class="wrap">
   <h1>Third Voice{BARS}</h1>
@@ -290,7 +327,7 @@ index = f"""<header><div class="wrap">
 <div class="albums">
 {chr(10).join(tiles)}
 </div>
-<section class="prose" id="made">
+{through}<section class="prose" id="made">
   <h2>How they are made</h2>
   <p>A generative AI model drafts each song's words from its sources: a game's manual, book or comic, a Cartridge World's page, or, for the classics and the machine, the book <a href="https://michael-borck.github.io/design-the-game-direct-ai/"><em>Design the Game, Direct the AI</em></a> and published histories, with each fact checked. A music model on my own server sings them, through <a href="https://github.com/michael-borck/canturia">Canturía</a>, three times over. A program checks each take's words against the lyrics, and I listen to all three and keep one. <a href="making-of.html">How the songs are made</a> has the steps, the software and the results.</p>
 </section>
@@ -309,4 +346,6 @@ if (where[h]) location.replace(where[h] + '#' + h);
 # copy (ignored by git) lets the site be opened and checked here.
 shutil.copytree(ROOT / "songs", ROOT / "site" / "songs", dirs_exist_ok=True,
                 ignore=shutil.ignore_patterns("._*"))
+if atari:
+    shutil.copytree(ROOT / "atari", ROOT / "site" / "atari", dirs_exist_ok=True, ignore=shutil.ignore_patterns("._*"))
 print(", ".join(f"{k} {n}" for k, n in written), f"· {len(later)} to come")

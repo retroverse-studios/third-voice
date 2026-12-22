@@ -173,6 +173,12 @@ The "fa la la"s pull Deck the Den's scores down: the transcriber writes them as 
 
 Each song's lyrics are also written as markdown (`tools/lyrics.py`), and the [landing kit](https://github.com/retroverse-studios/landing-kit) turns each one into a page of this site, with the parts labelled and a riddle's answer folded away. The game repositories get the same markdown as `LYRICS.md`, so each game's site can show its lyrics in its own look.
 
+## Through the Atari
+
+An Atari 2600 can play a recording by setting its volume to one of 16 levels, about 7,850 times a second. [Film to Atari](https://film-to-atari.retroverse.studio/) does it on a cartridge for its films, and [Song to Atari](https://song-to-atari.retroverse.studio/) does it in a web page for any recording. `tools/to_atari.mjs` puts every released song through Song to Atari's code. It uses that page's "Band" version, which keeps the most bass and holds the loud parts down.
+
+They are made with a model of the console's sound chip and were not recorded from a console. No song is on a cartridge: at one byte a sample, a song of three and a half minutes needs about 1.6 MB.
+
 ## What was decided along the way
 
 - **Music to listen to, separate from the cartridges.** The songs are not in the games, and the first songs do not borrow from the games' own tunes.
@@ -189,6 +195,8 @@ python3 tools/check_words.py takes/last-spur/*.mp3
 python3 tools/listen.py                # then open takes/listen.html
 python3 tools/pick.py last-spur 2      # make take 2 the released version
 python3 tools/tracks.py                # update TRACKS.md
+node tools/to_atari.mjs                # its Through the Atari version
+python3 tools/site.py                  # the site
 ```
 
 Canturía reads its server from `~/.canturia.yaml`. A music model gives a different take on a different server or a later version, even from the same seed.

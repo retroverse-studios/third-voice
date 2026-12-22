@@ -21,7 +21,8 @@
   <h1>Seasons<span class="bars" aria-hidden="true"><i style="height:45%;background:var(--blue)"></i><i style="height:70%;background:var(--green)"></i><i style="height:100%;background:var(--yellow)"></i></span></h1>
   <p class="lede">Songs for a time of the year: Christmas mornings with a new console under the tree, and more seasons to come.</p>
   <p class="sub">They are for listening, not music from the cartridges. Every song is free to download, with its lyrics.</p>
-  <button class="btn" id="all" type="button">Play all 5 songs</button>
+  <p class="sub"><a href="./#through-the-atari">Through the Atari</a> is the same song as the console can play a recording: 16 levels of volume, and some hiss.</p>
+  <div class="controls"><button class="btn" id="all" type="button">Play all 5 songs</button><div class="take" id="album-take" role="group" aria-label="Which version of every song"><button type="button" aria-pressed="true">Original</button><button type="button" aria-pressed="false">Through the Atari</button></div></div>
 </div></header>
 <div class="wrap" id="songs">
 <section class="volume"><h2>Christmas</h2>
@@ -33,8 +34,9 @@
     <p class="game">A Christmas song · 1970s Christmas soft rock</p>
     <p>Christmas morning, a heavy flat box under the tree, and what was in it: a wood-grain console, two joysticks, a pair of paddles and Combat.</p>
     
+    <div class="take" role="group" aria-label="Which version of The Box Under the Tree"><button type="button" aria-pressed="true" data-src="songs/xmas-under-the-tree/the-box-under-the-tree.mp3">Original</button><button type="button" aria-pressed="false" data-src="atari/xmas-under-the-tree/the-box-under-the-tree.mp3">Through the Atari</button></div>
     <audio controls preload="none" src="songs/xmas-under-the-tree/the-box-under-the-tree.mp3"></audio>
-    <p class="links"><a href="songs/xmas-under-the-tree/the-box-under-the-tree.mp3" download>MP3, 3.5 MB</a> · <a href="lyrics-xmas-under-the-tree.html">Lyrics</a> · version 1</p>
+    <p class="links"><a href="songs/xmas-under-the-tree/the-box-under-the-tree.mp3" download>MP3, 3.5 MB</a> · <a href="atari/xmas-under-the-tree/the-box-under-the-tree.mp3" download="the-box-under-the-tree-through-the-atari.mp3">Through the Atari, 1.2 MB</a> · <a href="lyrics-xmas-under-the-tree.html">Lyrics</a> · version 1</p>
     
     <details><summary>The words</summary><p class="words">There's a box beneath the tree and it's heavier than the rest
 I have shaken it and weighed it and I've made my every guess
@@ -78,8 +80,9 @@ And now I know</p></details>
     <p class="game">A Christmas song · Motown Christmas soul</p>
     <p>Christmas morning in the living room: the switch box on the TV's aerial wires, the hunt for channel three, and the first picture coming through the snow.</p>
     
+    <div class="take" role="group" aria-label="Which version of Channel Three"><button type="button" aria-pressed="true" data-src="songs/xmas-channel-three/channel-three.mp3">Original</button><button type="button" aria-pressed="false" data-src="atari/xmas-channel-three/channel-three.mp3">Through the Atari</button></div>
     <audio controls preload="none" src="songs/xmas-channel-three/channel-three.mp3"></audio>
-    <p class="links"><a href="songs/xmas-channel-three/channel-three.mp3" download>MP3, 3.8 MB</a> · <a href="lyrics-xmas-channel-three.html">Lyrics</a> · version 1</p>
+    <p class="links"><a href="songs/xmas-channel-three/channel-three.mp3" download>MP3, 3.8 MB</a> · <a href="atari/xmas-channel-three/channel-three.mp3" download="channel-three-through-the-atari.mp3">Through the Atari, 1.3 MB</a> · <a href="lyrics-xmas-channel-three.html">Lyrics</a> · version 1</p>
     
     <details><summary>The words</summary><p class="words">Dad's behind the telly with a screwdriver in his hand
 There's a little switch box hanging where the aerial wires land
@@ -123,8 +126,9 @@ Merry Christmas on channel three</p></details>
     <p class="game">A Christmas song · late-1970s Christmas power pop</p>
     <p>Christmas night, the house asleep, two kids and the new console, and one more game until the clock says three.</p>
     
+    <div class="take" role="group" aria-label="Which version of One More Game"><button type="button" aria-pressed="true" data-src="songs/xmas-one-more-game/one-more-game.mp3">Original</button><button type="button" aria-pressed="false" data-src="atari/xmas-one-more-game/one-more-game.mp3">Through the Atari</button></div>
     <audio controls preload="none" src="songs/xmas-one-more-game/one-more-game.mp3"></audio>
-    <p class="links"><a href="songs/xmas-one-more-game/one-more-game.mp3" download>MP3, 4.1 MB</a> · <a href="lyrics-xmas-one-more-game.html">Lyrics</a> · version 1</p>
+    <p class="links"><a href="songs/xmas-one-more-game/one-more-game.mp3" download>MP3, 4.1 MB</a> · <a href="atari/xmas-one-more-game/one-more-game.mp3" download="one-more-game-through-the-atari.mp3">Through the Atari, 1.4 MB</a> · <a href="lyrics-xmas-one-more-game.html">Lyrics</a> · version 1</p>
     
     <details><summary>The words</summary><p class="words">The turkey's cold, the candles low, the cousins all gone home
 The lights are blinking on the tree and we are on our own
@@ -168,8 +172,9 @@ Just one more game</p></details>
     <p class="game">A Christmas song · rousing Christmas carol</p>
     <p>New words for an old carol, Deck the Hall, whose words and tune are in the public domain: the den decked with joystick cables, and tanks on the screen.</p>
     
+    <div class="take" role="group" aria-label="Which version of Deck the Den"><button type="button" aria-pressed="true" data-src="songs/xmas-deck-the-den/deck-the-den.mp3">Original</button><button type="button" aria-pressed="false" data-src="atari/xmas-deck-the-den/deck-the-den.mp3">Through the Atari</button></div>
     <audio controls preload="none" src="songs/xmas-deck-the-den/deck-the-den.mp3"></audio>
-    <p class="links"><a href="songs/xmas-deck-the-den/deck-the-den.mp3" download>MP3, 3.7 MB</a> · <a href="lyrics-xmas-deck-the-den.html">Lyrics</a> · version 1</p>
+    <p class="links"><a href="songs/xmas-deck-the-den/deck-the-den.mp3" download>MP3, 3.7 MB</a> · <a href="atari/xmas-deck-the-den/deck-the-den.mp3" download="deck-the-den-through-the-atari.mp3">Through the Atari, 1.2 MB</a> · <a href="lyrics-xmas-deck-the-den.html">Lyrics</a> · version 1</p>
     
     <details><summary>The words</summary><p class="words">Deck the den with joystick cables, fa la la la la, la la la la
 Clear the presents off the tables, fa la la la la, la la la la
@@ -207,8 +212,9 @@ Fa la la la la, la la la la</p></details>
     <p class="game">A Christmas song · nostalgic acoustic Christmas ballad</p>
     <p>Decades on, the old console comes down from a shelf at Christmas, gets plugged in for the children, and still works.</p>
     
+    <div class="take" role="group" aria-label="Which version of It Still Works"><button type="button" aria-pressed="true" data-src="songs/xmas-it-still-works/it-still-works.mp3">Original</button><button type="button" aria-pressed="false" data-src="atari/xmas-it-still-works/it-still-works.mp3">Through the Atari</button></div>
     <audio controls preload="none" src="songs/xmas-it-still-works/it-still-works.mp3"></audio>
-    <p class="links"><a href="songs/xmas-it-still-works/it-still-works.mp3" download>MP3, 4.3 MB</a> · <a href="lyrics-xmas-it-still-works.html">Lyrics</a> · version 1</p>
+    <p class="links"><a href="songs/xmas-it-still-works/it-still-works.mp3" download>MP3, 4.3 MB</a> · <a href="atari/xmas-it-still-works/it-still-works.mp3" download="it-still-works-through-the-atari.mp3">Through the Atari, 1.4 MB</a> · <a href="lyrics-xmas-it-still-works.html">Lyrics</a> · version 1</p>
     
     <details><summary>The words</summary><p class="words">Found it in a box up on the shelf above the stair
 Wood grain front all dusty, and the joysticks still in there
@@ -263,6 +269,21 @@ players.forEach((p, i) => p.addEventListener('ended', () => {
   p.closest('.song').classList.remove('playing');
   if (playAll && players[i + 1]) { players[i + 1].scrollIntoView({behavior: 'smooth', block: 'center'}); players[i + 1].play(); }
   else playAll = false;
+}));
+// Original or Through the Atari: the song carries on from the same moment
+function take(song, which) {
+  const b = song.querySelectorAll('.take button')[which], p = song.querySelector('audio');
+  if (!b || b.getAttribute('aria-pressed') === 'true') return;
+  song.querySelectorAll('.take button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  const at = p.currentTime, on = !p.paused && !p.ended;
+  p.src = b.dataset.src;
+  if (at) { p.preload = 'metadata'; p.addEventListener('loadedmetadata', () => { p.currentTime = at; }, {once: true}); }
+  if (on) p.play();
+}
+document.querySelectorAll('.song .take button').forEach(b => b.addEventListener('click', () => take(b.closest('.song'), [...b.parentNode.children].indexOf(b))));
+document.querySelectorAll('#album-take button').forEach((b, i, all) => b.addEventListener('click', () => {
+  all.forEach(x => x.setAttribute('aria-pressed', x === b));
+  document.querySelectorAll('.song').forEach(s => take(s, i));
 }));
 document.getElementById('all').addEventListener('click', () => { playAll = true; players[0].currentTime = 0; players[0].play(); });
 </script>

@@ -4,7 +4,7 @@
 
 - **Lyrics:** drafted the words. For RetroVerse Studios' games, from their manuals, books and comics. For the Cartridge Worlds, from each world's page only. For the Machine and the Classics, from the book *Design the Game, Direct the AI* and published sources, such as the Stella Programmer's Guide and encyclopedia articles; a model checked each fact against them, and lines that could not be confirmed were left out. For the Seasons album, Christmas songs about a console under the tree, from the facts of what came in the box; one, *Deck the Den*, puts new words to the carol *Deck the Hall*, whose words and tune are in the public domain, and keeps its last verse nearly as it was.
 - **Music and singing:** a generative music model makes each recording from the lyrics and a short description of the style. No person sings or plays on them.
-- **Code:** wrote the tools in [`tools/`](tools/).
+- **Code:** wrote the tools in [`tools/`](tools/). One of them makes the Through the Atari versions. No AI model is used in that step: it is ordinary sound processing, applied to the released song.
 - **Text:** wrote the documents.
 
 More than one model was used. The music model's weights are licensed for non-commercial use, and the songs are free.
@@ -17,7 +17,7 @@ There is no cover art yet.
 
 ## What Michael did
 
-Michael Borck had the idea of a song for each game, with its lyrics, gathered into an album, and then of the other albums: the worlds, the classics from his book, and the console itself. He chose the music model and decided that the songs are for listening, separate from the sound in the cartridges, and that they are free. He directs the work, and a song is released only when he has listened to it and approved it.
+Michael Borck had the idea of a song for each game, with its lyrics, gathered into an album, and then of the other albums: the worlds, the classics from his book, and the console itself. He chose the music model and decided that the songs are for listening, separate from the sound in the cartridges, and that they are free. He asked for the Through the Atari versions after hearing Song to Atari play a recording. He directs the work, and a song is released only when he has listened to it and approved it.
 
 ## What AI did not make
 
@@ -27,6 +27,7 @@ The Python language and the open-source libraries the tools use were written by 
 
 - Michael Borck picks each song by listening to its takes. Each song so far had three, and he chose one.
 - A program transcribes each take and compares it with the lyrics, to find lines that were sung wrongly. It can mishear, so it only says where to listen.
+- The Through the Atari versions are made from the approved songs by a program, all with the same settings. The program can check that every song has an up-to-date one (`node tools/to_atari.mjs --check`).
 - I check the work by listening to it. I do not review the code line by line.
 
 Mistakes may remain. If you find one, please [open an issue](https://github.com/retroverse-studios/third-voice/issues) or send a pull request.
