@@ -11,8 +11,8 @@ Stages, in order: **to write**, **draft**, **sung**, **picked**, **on game page*
 | sung | 0 |
 | picked | 0 |
 | on game page | 0 |
-| in album | 78 |
-| **All** | **78** |
+| in album | 87 |
+| **All** | **87** |
 
 ## Adventures and Arcade
 
@@ -73,6 +73,10 @@ Stages, in order: **to write**, **draft**, **sung**, **picked**, **on game page*
 | [Long Haul](https://long-haul.retroverse.studio/) | [As Old as the Trip](lyrics/long-haul.txt) | cosmic country | in album | v1 |
 | [Twenty-Seven Fields](https://twenty-seven-fields.retroverse.studio/) | [When the Bell Rings](lyrics/twenty-seven-fields.txt) | martial rock march | in album | v1 |
 | [Mind the Walls](https://mind-the-walls.retroverse.studio/) | [Every Room I Leave](lyrics/mind-the-walls.txt) | post-punk | in album | v1 |
+| [NUMERON](https://numeron-2600.retroverse.studio/) | [Drop a Coin](lyrics/numeron-2600.txt) | fairground waltz | in album | v1 |
+| [ASTRON](https://astron-2600.retroverse.studio/) | [Two on One Wheel](lyrics/astron-2600.txt) | dreamy seventies soul | in album | v1 |
+| [Mawkin](https://mawkin.retroverse.studio/) | [While I Can See You](lyrics/mawkin.txt) | dark lullaby | in album | v1 |
+| [Pick & Mix](https://pick-and-mix.retroverse.studio/) | [What's in the Bag?](lyrics/pick-and-mix.txt) | party ska-pop | in album | v1 |
 
 ## Cartridge Worlds
 
@@ -136,3 +140,13 @@ Stages, in order: **to write**, **draft**, **sung**, **picked**, **on game page*
 | Christmas | [One More Game](lyrics/xmas-one-more-game.txt) | late-1970s Christmas power pop | in album | v1 |
 | Christmas | [Deck the Den](lyrics/xmas-deck-the-den.txt) | rousing Christmas carol | in album | v1 |
 | Christmas | [It Still Works](lyrics/xmas-it-still-works.txt) | nostalgic acoustic Christmas ballad | in album | v1 |
+
+## The Workshop
+
+| For | Song | Style | Stage | Released |
+| --- | --- | --- | --- | --- |
+| [Switchbox](https://switchbox.retroverse.studio/) | [One at a Time](lyrics/switchbox.txt) | warm seventies soft rock | in album | v1 |
+| [The All-Day Picture House](https://picture-house.retroverse.studio/) | [The Same Moment](lyrics/picture-house.txt) | silent-film ragtime | in album | v1 |
+| [Picture Cart](https://picture-cart.retroverse.studio/) | [Cart of Memories](lyrics/picture-cart.txt) | tender piano ballad | in album | v1 |
+| [Song to Atari](https://song-to-atari.retroverse.studio/) | [Hum It to Me](lyrics/song-to-atari.txt) | playful electro-pop | in album | v1 |
+| [Cartwright](https://cartwright.retroverse.studio/) | [When This, Then That](lyrics/cartwright.txt) | upbeat workshop folk-pop | in album | v1 |

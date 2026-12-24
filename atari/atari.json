@@ -622,5 +622,77 @@
   "sound": "band",
   "version": 1,
   "made": "95bfef618816a1a5"
+ },
+ "numeron-2600": {
+  "file": "numeron-2600/drop-a-coin.mp3",
+  "seconds": 169,
+  "bytes": 1352828,
+  "sound": "band",
+  "version": 1,
+  "made": "dd14651df7b6c7f4"
+ },
+ "astron-2600": {
+  "file": "astron-2600/two-on-one-wheel.mp3",
+  "seconds": 266,
+  "bytes": 2129574,
+  "sound": "band",
+  "version": 1,
+  "made": "fe3b8a35ab77d808"
+ },
+ "mawkin": {
+  "file": "mawkin/while-i-can-see-you.mp3",
+  "seconds": 235,
+  "bytes": 1877568,
+  "sound": "band",
+  "version": 1,
+  "made": "44e88265e0edc14f"
+ },
+ "switchbox": {
+  "file": "switchbox/one-at-a-time.mp3",
+  "seconds": 262,
+  "bytes": 2095878,
+  "sound": "band",
+  "version": 1,
+  "made": "cf2d3ae48ffd3e8e"
+ },
+ "picture-house": {
+  "file": "picture-house/the-same-moment.mp3",
+  "seconds": 175,
+  "bytes": 1399203,
+  "sound": "band",
+  "version": 1,
+  "made": "b8e60218f121bb46"
+ },
+ "picture-cart": {
+  "file": "picture-cart/cart-of-memories.mp3",
+  "seconds": 228,
+  "bytes": 1826020,
+  "sound": "band",
+  "version": 1,
+  "made": "2b0b9d721294ae4d"
+ },
+ "song-to-atari": {
+  "file": "song-to-atari/hum-it-to-me.mp3",
+  "seconds": 184,
+  "bytes": 1472352,
+  "sound": "band",
+  "version": 1,
+  "made": "00be6b4753ccfe8f"
+ },
+ "cartwright": {
+  "file": "cartwright/when-this-then-that.mp3",
+  "seconds": 182,
+  "bytes": 1459117,
+  "sound": "band",
+  "version": 1,
+  "made": "e74d52d695abe55f"
+ },
+ "pick-and-mix": {
+  "file": "pick-and-mix/whats-in-the-bag.mp3",
+  "seconds": 151,
+  "bytes": 1207392,
+  "sound": "band",
+  "version": 1,
+  "made": "88b30758e4369174"
  }
 }

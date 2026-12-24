@@ -15,9 +15,9 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://third-voice.retroverse.studio/"
 MAKING_OF = SITE + "making-of.html"
 ALBUM_FILE = {"games": "games.html", "worlds": "worlds.html", "classics": "classics.html", "machine": "machine.html",
-              "seasons": "seasons.html"}
+              "seasons": "seasons.html", "tools": "workshop.html"}
 ALBUM_NAME = {"games": "RetroVerse Games", "worlds": "Cartridge Worlds", "classics": "Cartridge Classics",
-              "machine": "The Machine", "seasons": "Seasons"}
+              "machine": "The Machine", "seasons": "Seasons", "tools": "The Workshop"}
 
 
 def credit(s):
@@ -60,7 +60,7 @@ def markdown(s, listen=None, heading="#"):
     listen = listen or f"{SITE}{ALBUM_FILE[s['album']]}#{s['slug']}"
     out = [f"{heading} {s['title']}", "",
            f"{credit(s)}, {s['genre']}. {s['about']}"
-           + ("" if s["album"] in ("machine", "seasons") else " It is a song to listen to, not music from the cartridge."), "",
+           + ("" if s["album"] in ("machine", "seasons") else " It is a song to listen to." if s["album"] == "tools" else " It is a song to listen to, not music from the cartridge."), "",
            f"[Listen, or download the MP3]({listen})", ""]
     out += words(s["slug"])
     if s.get("riddle"):

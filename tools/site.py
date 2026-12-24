@@ -1,6 +1,6 @@
 """Write the site from songs.json and songs/: index.html, the front page, and
 one page for each album (games.html, worlds.html, classics.html,
-machine.html, seasons.html). An album appears once it has a released song.
+machine.html, seasons.html, workshop.html). An album appears once it has a released song.
 
 Songs at the "on game page" or "in album" stage are listed with a player;
 the rest are listed as still to come. Also writes site/style.css, which the
@@ -130,6 +130,9 @@ ALBUMS = {
     "seasons": dict(file="seasons.html", name="Seasons",
                     blurb="Songs for a time of the year: Christmas mornings with a new console under the tree, and more seasons to come.",
                     pic=None),
+    "tools": dict(file="workshop.html", name="The Workshop",
+                  blurb="Songs for the things we make beside the games: a living room that works, a picture house, and tools for making pictures, tunes and cartridges of your own.",
+                  pic="img/switchbox.jpg"),
 }
 TRADEMARKS = ("Atari and Atari 2600 are trademarks of their owner. The cartridges named on these pages belong to their makers "
               "and owners, who have no part in these songs.")
@@ -146,7 +149,7 @@ def picture(s):
         if img.exists():
             from PIL import Image
             w, h = Image.open(img).size
-            alt = f"A frame from {s['game']}" if ext == "png" else f"The painting for the Cartridge World {s['game']}"
+            alt = f"A frame from {s['game']}" if ext == "png" else f"The painting for the Cartridge World {s['game']}" if s["album"] == "worlds" else f"A picture of {s['game']}"
             link = s.get("page")
             tag = f'<img src="img/{img.name}" width="{w}" height="{h}" alt="{a(alt)}" loading="lazy">'
             return f'<a href="{a(link)}">{tag}</a>' if link else tag
@@ -329,7 +332,7 @@ index = f"""<header><div class="wrap">
 </div>
 {through}<section class="prose" id="made">
   <h2>How they are made</h2>
-  <p>A generative AI model drafts each song's words from its sources: a game's manual, book or comic, a Cartridge World's page, or, for the classics and the machine, the book <a href="https://michael-borck.github.io/design-the-game-direct-ai/"><em>Design the Game, Direct the AI</em></a> and published histories, with each fact checked. A music model on my own server sings them, through <a href="https://github.com/michael-borck/canturia">Canturía</a>, three times over. A program checks each take's words against the lyrics, and I listen to all three and keep one. <a href="making-of.html">How the songs are made</a> has the steps, the software and the results.</p>
+  <p>A generative AI model drafts each song's words from its sources: a game's manual, book or comic, a tool's own description, a Cartridge World's page, or, for the classics and the machine, the book <a href="https://michael-borck.github.io/design-the-game-direct-ai/"><em>Design the Game, Direct the AI</em></a> and published histories, with each fact checked. A music model on my own server sings them, through <a href="https://github.com/michael-borck/canturia">Canturía</a>, three times over. A program checks each take's words against the lyrics, and I listen to all three and keep one. <a href="making-of.html">How the songs are made</a> has the steps, the software and the results.</p>
 </section>
 </div>"""
 # Songs used to sit on this page; send an old link such as /#last-spur to the song's album.

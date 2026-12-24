@@ -102,3 +102,9 @@ Song to Atari, a sister project, learnt to play a recording the way the console 
 `tools/to_atari.mjs` makes the new version of every released song with Song to Atari's own code, so both sound the same. All 78 came to 121 MB, as mono MP3s at 64 kbps and as loud as the originals. They have a folder of their own, `atari/`, because several tools take the first MP3 they find in a song's folder. Each song page has a switch between the two that carries on from the same moment, and each album has one for all its songs. `atari/atari.json` lists them, and the radio reads it.
 
 The model chose the name "Through the Atari" and the "Band" settings, for Michael to confirm by ear. The page says how the versions are made and that no cartridge holds them.
+
+## 2026-12-24: Nine more, and a sixth album
+
+Michael asked for the projects that had no song yet to get one, made the same way: three takes each, and he picks. Four were newer cartridges, NUMERON, ASTRON, Mawkin and Pick & Mix, and they join RetroVerse Games, now 39 songs. The other five are not games: Switchbox, The All-Day Picture House, Picture Cart, Song to Atari and Cartwright. They start a sixth album, The Workshop.
+
+The words were written in the Cartridge Classics workshop from each project's README and manual, and a few lines were corrected against them before anything was sung. Michael picked one take of each. `tools/import_songs.py` learnt the two sets, and `tools/to_game.py` learnt the nine pages. Some of those are tools whose page is built from another file, so the song section goes into the source, not the built page.

@@ -169,6 +169,24 @@ Five Christmas songs, written in the workshop on 20 December 2026 for Switchbox 
 
 The "fa la la"s pull Deck the Den's scores down: the transcriber writes them as it hears them. The chosen take sings all three verses.
 
+## The Workshop, and four newer games
+
+Nine songs from 24 December 2026, written in the workshop. Four are for cartridges that came out after the first album, and joined RetroVerse Games. Five are for the things made beside the games, and began a sixth album, The Workshop. Their words come from each project's own README and manual.
+
+| For | Song | Style | Chosen | Chosen take | Word check, all three takes |
+| --- | --- | --- | --- | --- | --- |
+| NUMERON | Drop a Coin | fairground waltz | Take 1 | 2:49, 93% | 93–98% |
+| ASTRON | Two on One Wheel | dreamy seventies soul | Take 3 | 4:26, 92% | 92–97% |
+| Mawkin | While I Can See You | dark lullaby | Take 1 | 3:55, 95% | 93–95% |
+| Pick & Mix | What's in the Bag? | party ska-pop | Take 3 | 2:31, 93% | 92–94% |
+| Switchbox | One at a Time | warm seventies soft rock | Take 1 | 4:22, 98% | 97–98% |
+| The All-Day Picture House | The Same Moment | silent-film ragtime | Take 3 | 2:55, 95% | 90–95% |
+| Picture Cart | Cart of Memories | tender piano ballad | Take 1 | 3:48, 95% | 92–95% |
+| Song to Atari | Hum It to Me | playful electro-pop | Take 1 | 3:04, 96% | 90–96% |
+| Cartwright | When This, Then That | upbeat workshop folk-pop | Take 2 | 3:02, 93% | 92–93% |
+
+Two things the check missed in every take: the "la la la" lines of Hum It to Me, which are not words, and the last "Press on play" of When This, Then That.
+
 ## Lyrics pages
 
 Each song's lyrics are also written as markdown (`tools/lyrics.py`), and the [landing kit](https://github.com/retroverse-studios/landing-kit) turns each one into a page of this site, with the parts labelled and a riddle's answer folded away. The game repositories get the same markdown as `LYRICS.md`, so each game's site can show its lyrics in its own look.

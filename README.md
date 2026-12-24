@@ -6,15 +6,16 @@ They are music to listen to, free to download with their lyrics. They are not in
 
 **Listen:** https://third-voice.retroverse.studio/
 
-**Status, 2026-12-20:** 78 songs are out, in five albums. [`TRACKS.md`](TRACKS.md) lists every song and where it is.
+**Status, 2026-12-24:** 87 songs are out, in six albums. [`TRACKS.md`](TRACKS.md) lists every song and where it is.
 
 | Album | Songs | About |
 | --- | --- | --- |
-| RetroVerse Games | 35 | One for each of [RetroVerse Studios' own games](https://2600.retroverse.studio/), made from the game's manual, book or comic |
+| RetroVerse Games | 39 | One for each of [RetroVerse Studios' own games](https://2600.retroverse.studio/), made from the game's manual, book or comic |
 | Cartridge Worlds | 12 | One for each [Cartridge World](https://worlds.retroverse.studio/), where old carts by different makers are read as one story |
 | Cartridge Classics | 20 | Tributes to classic 2600 cartridges from the book [*Design the Game, Direct the AI*](https://michael-borck.github.io/design-the-game-direct-ai/); some are riddles |
 | The Machine | 6 | Songs about the console itself |
 | Seasons | 5 | Songs for a time of year, so far Christmas; Switchbox Radio plays them only in their season |
+| The Workshop | 5 | Songs for the things made beside the games: [Switchbox](https://switchbox.retroverse.studio/), [The All-Day Picture House](https://picture-house.retroverse.studio/), [Picture Cart](https://picture-cart.retroverse.studio/), [Song to Atari](https://song-to-atari.retroverse.studio/) and [Cartwright](https://cartwright.retroverse.studio/) |
 
 ## How it fits together
 
@@ -22,7 +23,7 @@ They are music to listen to, free to download with their lyrics. They are not in
 - Every song's lyrics are in markdown, here in `lyrics/` and as `LYRICS.md` in each game's repository, so the [landing kit](https://github.com/retroverse-studios/landing-kit) can make them a page in each site's own look.
 - This repository keeps the masters, so it holds every released version of every song. The game pages get copies.
 - [The site](https://third-voice.retroverse.studio/) has a page for each album, with a button that plays the whole album. Each song can be heard as it was made, or Through the Atari: the same recording as the console can play one, in 16 levels of volume.
-- The songs for the Cartridge Worlds, the Classics and the Machine are written, sung and picked in a separate workshop, Cartridge Classics, and come here when they are released (`tools/import_songs.py`).
+- The songs for the Cartridge Worlds, the Classics, the Machine, the Workshop and the newer games are written, sung and picked in a separate workshop, Cartridge Classics, and come here when they are released (`tools/import_songs.py`).
 - Switchbox Radio, the station that plays these songs, takes the released ones from this site. The album in each MP3's tags says which album it belongs to.
 
 | File | What |

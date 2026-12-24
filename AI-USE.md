@@ -2,7 +2,7 @@
 
 ## What generative AI models did
 
-- **Lyrics:** drafted the words. For RetroVerse Studios' games, from their manuals, books and comics. For the Cartridge Worlds, from each world's page only. For the Machine and the Classics, from the book *Design the Game, Direct the AI* and published sources, such as the Stella Programmer's Guide and encyclopedia articles; a model checked each fact against them, and lines that could not be confirmed were left out. For the Seasons album, Christmas songs about a console under the tree, from the facts of what came in the box; one, *Deck the Den*, puts new words to the carol *Deck the Hall*, whose words and tune are in the public domain, and keeps its last verse nearly as it was.
+- **Lyrics:** drafted the words. For RetroVerse Studios' games, from their manuals, books and comics. For the Workshop's tools and pages, from each project's own README. For the Cartridge Worlds, from each world's page only. For the Machine and the Classics, from the book *Design the Game, Direct the AI* and published sources, such as the Stella Programmer's Guide and encyclopedia articles; a model checked each fact against them, and lines that could not be confirmed were left out. For the Seasons album, Christmas songs about a console under the tree, from the facts of what came in the box; one, *Deck the Den*, puts new words to the carol *Deck the Hall*, whose words and tune are in the public domain, and keeps its last verse nearly as it was.
 - **Music and singing:** a generative music model makes each recording from the lyrics and a short description of the style. No person sings or plays on them.
 - **Code:** wrote the tools in [`tools/`](tools/). One of them makes the Through the Atari versions. No AI model is used in that step: it is ordinary sound processing, applied to the released song.
 - **Text:** wrote the documents.
@@ -11,13 +11,13 @@ More than one model was used. The music model's weights are licensed for non-com
 
 [`MAKING-OF.md`](MAKING-OF.md) describes each step and the software used.
 
-- **Site:** wrote the album pages, a lyrics page for each song, and the song section on each game's and each world's page. The pictures of the games are frames from the cartridges, taken from [RetroVerse 2600](https://2600.retroverse.studio/). The world pictures are the Cartridge Worlds paintings, made with an open image model, as that project's [`AI-USE.md`](https://github.com/retroverse-studios/cartridge-worlds/blob/main/AI-USE.md) says. The Classics and the Machine have no pictures: no box art, labels or screens of other people's games are used.
+- **Site:** wrote the album pages, a lyrics page for each song, and the song section on each game's and each world's page. The pictures of the games are frames from the cartridges, taken from [RetroVerse 2600](https://2600.retroverse.studio/). The world pictures are the Cartridge Worlds paintings, made with an open image model, as that project's [`AI-USE.md`](https://github.com/retroverse-studios/cartridge-worlds/blob/main/AI-USE.md) says. The Workshop's pictures are screens and trailer pictures from its own projects. The Classics and the Machine have no pictures: no box art, labels or screens of other people's games are used.
 
 There is no cover art yet.
 
 ## What Michael did
 
-Michael Borck had the idea of a song for each game, with its lyrics, gathered into an album, and then of the other albums: the worlds, the classics from his book, and the console itself. He chose the music model and decided that the songs are for listening, separate from the sound in the cartridges, and that they are free. He asked for the Through the Atari versions after hearing Song to Atari play a recording. He directs the work, and a song is released only when he has listened to it and approved it.
+Michael Borck had the idea of a song for each game, with its lyrics, gathered into an album, and then of the other albums: the worlds, the classics from his book, and the console itself. He asked for songs for the tools and rooms made beside the games. He chose the music model and decided that the songs are for listening, separate from the sound in the cartridges, and that they are free. He asked for the Through the Atari versions after hearing Song to Atari play a recording. He directs the work, and a song is released only when he has listened to it and approved it.
 
 ## What AI did not make
 

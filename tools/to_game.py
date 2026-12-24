@@ -28,6 +28,7 @@ ROOT = Path(__file__).resolve().parent.parent
 MAKING_OF = "https://third-voice.retroverse.studio/making-of.html"
 ALBUM = "https://third-voice.retroverse.studio/"
 START, END = "<!-- third-voice:song -->", "<!-- /third-voice:song -->"
+CTA_START, CTA_END = "<!-- third-voice:cta -->", "<!-- /third-voice:cta -->"
 
 # Where each page takes the section, and how its own sections are written.
 PAGES = {
@@ -84,6 +85,28 @@ LATER = {
     "twenty-seven-fields": dict(OPEN, repo="twenty-seven-fields"),
     "mind-the-walls": dict(OPEN, repo="mind-the-walls"),
 }
+# Newer cartridges, and the Workshop's tools and rooms. index: the file to edit where the page
+# is built from another (then build is the command that makes it). audio: where the player
+# gets the song, for a page whose server does not hold it. page=False: the page has a player
+# of its own, so only the song, LYRICS.md and AI-USE.md are written.
+SITE = dict(before='<section id="made">', go="btn go", wrap="buttons", cta_in='<div class="buttons">')
+TOOL = dict(index="page/page.html", build=["node", "src/build.mjs"], before='<footer class="band foot">',
+            attrs=' class="band"', inner=('<div class="in">', '</div>'), go='btn go" style="text-decoration:none', alt='btn" style="text-decoration:none',
+            wrap="do", cta_after_block=True)
+LATER.update({
+    "numeron-2600": dict(SITE, repo="numeron-2600"),
+    "astron-2600": dict(SITE, repo="astron-2600"),
+    "mawkin": dict(SITE, repo="mawkin"),
+    "pick-and-mix": dict(SITE, repo="pick-and-mix", wrap="row", cta_in='<div class="row">'),
+    "song-to-atari": dict(TOOL, repo="song-to-atari", cta_in='<p class="lede">'),
+    "picture-cart": dict(TOOL, repo="picture-cart", cta_in='<p class="lede">'),
+    "cartwright": dict(repo="cartwright", before='<section id="credits">', go="button primary", alt="button",
+                       wrap='cta" style="justify-content:flex-start', cta_in='<div class="cta">', cta_cls="button"),
+    "picture-house": dict(repo="picture-house", index="page/index.html", before="<h2>Who made this, and how</h2>",
+                          audio=ALBUM + "songs/picture-house/", go="button", alt="button", wrap="do",
+                          cta_in='<p class="do">', cta_cls="button"),
+    "switchbox": dict(repo="switchbox", page=False, go="", wrap=""),
+})
 LATER["dot-and-dash-open"] = LATER["dot-and-dash"]
 LATER["stellas-evolution-2"] = LATER["stellas-evolution-1"]
 for g in ("arcade", "junction", "paddock", "roadside", "island", "airfield"):
@@ -107,17 +130,18 @@ mates = [s["slug"] for s in songs if s["slug"] in PAGES
 multi = len(mates) > 1
 first = mates[0] == slug
 sid = "song" if first else f"song-{slug}"
-rel = f"song/{slug}/" if multi else "song/"
+rel = page.get("audio") or (f"song/{slug}/" if multi else "song/")
 if multi:
     START, END = f"<!-- third-voice:song:{slug} -->", f"<!-- /third-voice:song:{slug} -->"
 src = ROOT / "songs" / slug
 mp3 = next(p for p in src.glob("*.mp3") if not p.name.startswith("._"))
 txt = mp3.with_suffix(".txt")
 dest = pagedir / rel
-if dest.exists():
-    shutil.rmtree(dest)
-dest.mkdir(parents=True)
-shutil.copy2(mp3, dest / mp3.name)
+if not page.get("audio"):
+    if dest.exists():
+        shutil.rmtree(dest)
+    dest.mkdir(parents=True)
+    shutil.copy2(mp3, dest / mp3.name)
 kit = (game / "pages" / "pages.json").exists()
 assert not (kit and multi), "a kit page with several songs needs a lyrics page for each"
 if kit:
@@ -126,6 +150,8 @@ else:
     lyrics_href = f"https://third-voice.retroverse.studio/lyrics-{slug}.html"
 
 title = html.escape(song["title"], quote=False)
+tool = song["album"] == "tools"
+LISTEN = "It is a song to listen to." if tool else "It is a song to listen to, not music from the cartridge."
 size = f"{mp3.stat().st_size / 1e6:.1f} MB"
 words = txt.read_text().split("\n\n", 1)[1].rsplit("\n\nWords and music", 1)[0].strip()
 buttons = (f'<a class="{page["go"]}" href="{rel}{mp3.name}" download>Download the MP3&nbsp;<small>{size}</small></a>\n'
@@ -138,27 +164,28 @@ over = f'<p class="over">{page["over"]}</p>\n  ' if page["over"] else ""
 h2 = page["h2"] if not multi else f"A song for {html.escape(song['game'], quote=False)}"
 h2 = f"<h2><span>{h2}</span></h2>" if page["h2span"] else f"<h2>{h2}</h2>"
 body = f"""{over}{h2}
-  <p><em>{title}</em>, {html.escape(song['genre'], quote=False)}. {html.escape(song['about'], quote=False)} It is a song to listen to, not music from the cartridge.</p>
+  <p><em>{title}</em>, {html.escape(song['genre'], quote=False)}. {html.escape(song['about'], quote=False)} {LISTEN}</p>
   <audio controls preload="none" src="{rel}{mp3.name}" style="display:block;width:100%;max-width:36rem;margin:1rem 0"></audio>
   {buttons}
   <details style="margin:1rem 0"><summary>The words</summary><p style="white-space:pre-line">{html.escape(words, quote=False)}</p></details>
-  <p class="small" style="font-size:.9em">Words and music made with generative AI models, and picked by ear by Michael Borck from three takes. <a href="{MAKING_OF}">How the song was made</a> · <a href="{ALBUM}">A song for every game, on Third Voice</a> · CC BY-NC-SA 4.0</p>"""
+  <p class="small" style="font-size:.9em">Words and music made with generative AI models, and picked by ear by Michael Borck from three takes. <a href="{MAKING_OF}">How the song was made</a> · <a href="{ALBUM}">{'More songs' if tool else 'A song for every game'}, on Third Voice</a> · CC BY-NC-SA 4.0</p>"""
 if page.get("sheet"):
     body = f'<div class="sheet">\n  {body}\n  </div>'
 elif page["inner"]:
     body = f'{page["inner"][0]}\n  {body}\n  {page["inner"][1]}'
 section = f'{START}\n<section id="{sid}"{page["attrs"]}>\n  {body}\n</section>\n{END}\n\n'
 
-index = pagedir / "index.html"
-text = index.read_text()
+index = game / page["index"] if page.get("index") else pagedir / "index.html"
+text = index.read_text() if page.get("page", True) else START + CTA_START
 if START in text:
     text = re.sub(re.escape(START) + ".*?" + re.escape(END) + "\n\n", lambda m: section, text, flags=re.S)
 else:
     assert text.count(page["before"]) == 1, f"{index}: anchor not found once"
     text = text.replace(page["before"], section + page["before"])
 # A button at the top of the page that jumps to the song (or to the first of them).
-CTA_START, CTA_END = "<!-- third-voice:cta -->", "<!-- /third-voice:cta -->"
 button = f'<a class="{page["cta_cls"]}" href="#song">{page.get("cta") if not multi else "Listen to the songs"}</a>'
+if page.get("cta_after_block"):
+    button = f"<p>{button.replace('<a ', '<a style="text-decoration:none" ', 1)}</p>"
 if page.get("cta_block"):
     button = f'<p style="margin-top:1.2rem">{button}</p>'
 cta = f"{CTA_START}{button}{CTA_END}"
@@ -169,6 +196,9 @@ elif page.get("cta_after"):
     assert text.count(after) == 1, f"{index}: button anchor not found once"
     indent = "\n    " if page.get("cta_block") else "\n      "
     text = text.replace(after, after + indent + cta)
+elif page.get("cta_after_block"):   # a paragraph of its own, after the one that starts with cta_in
+    end = text.index("</p>", text.index(page["cta_in"])) + len("</p>")
+    text = text[:end] + "\n" + cta + text[end:]
 else:
     at = text.index(page["cta_in"])
     close = "</div>" if page["cta_in"].startswith("<div") else "</p>"
@@ -176,7 +206,10 @@ else:
     indent = re.search(r"\n([ \t]*)" + re.escape(close), text[at:end + len(close)])
     pad = indent.group(1) if indent else ""
     text = text[:end].rstrip() + f"\n{pad}  {cta}\n{pad}" + text[end:]
-index.write_text(text)
+if page.get("page", True):
+    index.write_text(text)
+if page.get("build"):
+    subprocess.run(page["build"], cwd=game, check=True)
 
 ai = game / "AI-USE.md"
 family = [s for s in songs if s["slug"] in PAGES and PAGES[s["slug"]]["repo"] == page["repo"]
@@ -190,10 +223,11 @@ if len(family) > 1:
             f"[How the songs were made]({MAKING_OF}) is told in the Third Voice project, which keeps a song "
             "for each game.\n\n")
 else:
-    note = (f"## The song\n\n*{song['title']}*, the song on the game's page, is not in the cartridge. "
+    where = "the song on this project's page, is one to listen to." if tool else "the song on the game's page, is not in the cartridge."
+    note = (f"## The song\n\n*{song['title']}*, {where} "
             f"Generative AI models wrote its words, from {song['source']}, and made its music and singing. "
             f"Michael Borck picked it by ear from three takes. [How the song was made]({MAKING_OF}) is told "
-            f"in the Third Voice project, which keeps a song for each game.\n\n")
+            f"in the Third Voice project, which keeps {'our songs' if tool else 'a song for each game'}.\n\n")
 if ai.exists():
     text = ai.read_text()
     if re.search(r"^## The songs?\n", text, flags=re.M):
@@ -212,7 +246,7 @@ def lyrics_markdown():
     site = f"https://{(game / 'site' / 'CNAME').read_text().strip()}/"
     out = [f"# {song['title']}", "",
            f"A song for [{song['game']}]({site}), {song['genre']}. {song['about']} "
-           "It is a song to listen to, not music from the cartridge.", "",
+           f"{LISTEN}", "",
            f"[Listen, or download the MP3]({site}#song)", ""]
     for part in (ROOT / "lyrics" / f"{slug}.txt").read_text().strip().split("\n\n"):
         lines = part.strip().splitlines()
@@ -224,7 +258,7 @@ def lyrics_markdown():
     out += ["---", "",
             f"Version {song['version']}. Words and music made with generative AI models, and picked by ear "
             f"by Michael Borck from three takes. [How the song was made]({MAKING_OF}) · "
-            f"[A song for every game, on Third Voice]({ALBUM}) · "
+            f"[{'More songs' if tool else 'A song for every game'}, on Third Voice]({ALBUM}) · "
             "[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)", ""]
     return "\n".join(out)
 
@@ -235,6 +269,8 @@ if not kit:
         p = {**DEFAULTS, **PAGES[s["slug"]]}
         shared = [m["slug"] for m in songs if m["slug"] in PAGES and PAGES[m["slug"]]["repo"] == p["repo"]
                   and {**DEFAULTS, **PAGES[m["slug"]]}["dir"] == p["dir"]]
+        if not p.get("page", True):
+            return s["page"]
         return s["page"] + ("#song" if shared[0] == s["slug"] else f"#song-{s['slug']}")
     sys.path.insert(0, str(ROOT / "tools"))
     from lyrics import repo_lyrics
@@ -253,4 +289,4 @@ if kit:
             new = json.dumps(data, indent=2) + "\n"
         conf_path.write_text(new)
     subprocess.run(["node", str(ROOT.parent / "landing-kit" / "pages.mjs")], cwd=game, check=True)
-print(f"{slug}: {dest.relative_to(ROOT.parent)}, {index.relative_to(ROOT.parent)}")
+print(f"{slug}: {index.relative_to(ROOT.parent)}")

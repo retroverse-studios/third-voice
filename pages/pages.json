@@ -404,6 +404,51 @@
       "from": "lyrics/xmas-it-still-works.md",
       "to": "lyrics-xmas-it-still-works.html",
       "description": "The words of It Still Works, a Third Voice song."
+    },
+    {
+      "from": "lyrics/numeron-2600.md",
+      "to": "lyrics-numeron-2600.html",
+      "description": "The words of Drop a Coin, a Third Voice song."
+    },
+    {
+      "from": "lyrics/astron-2600.md",
+      "to": "lyrics-astron-2600.html",
+      "description": "The words of Two on One Wheel, a Third Voice song."
+    },
+    {
+      "from": "lyrics/mawkin.md",
+      "to": "lyrics-mawkin.html",
+      "description": "The words of While I Can See You, a Third Voice song."
+    },
+    {
+      "from": "lyrics/switchbox.md",
+      "to": "lyrics-switchbox.html",
+      "description": "The words of One at a Time, a Third Voice song."
+    },
+    {
+      "from": "lyrics/picture-house.md",
+      "to": "lyrics-picture-house.html",
+      "description": "The words of The Same Moment, a Third Voice song."
+    },
+    {
+      "from": "lyrics/picture-cart.md",
+      "to": "lyrics-picture-cart.html",
+      "description": "The words of Cart of Memories, a Third Voice song."
+    },
+    {
+      "from": "lyrics/song-to-atari.md",
+      "to": "lyrics-song-to-atari.html",
+      "description": "The words of Hum It to Me, a Third Voice song."
+    },
+    {
+      "from": "lyrics/cartwright.md",
+      "to": "lyrics-cartwright.html",
+      "description": "The words of When This, Then That, a Third Voice song."
+    },
+    {
+      "from": "lyrics/pick-and-mix.md",
+      "to": "lyrics-pick-and-mix.html",
+      "description": "The words of What's in the Bag?, a Third Voice song."
     }
   ]
 }
