@@ -449,6 +449,11 @@
       "from": "lyrics/pick-and-mix.md",
       "to": "lyrics-pick-and-mix.html",
       "description": "The words of What's in the Bag?, a Third Voice song."
+    },
+    {
+      "from": "lyrics/arcanon-2600.md",
+      "to": "lyrics-arcanon-2600.html",
+      "description": "The words of Leap, but Look First, a Third Voice song."
     }
   ]
 }

@@ -11,8 +11,8 @@ Stages, in order: **to write**, **draft**, **sung**, **picked**, **on game page*
 | sung | 0 |
 | picked | 0 |
 | on game page | 0 |
-| in album | 87 |
-| **All** | **87** |
+| in album | 88 |
+| **All** | **88** |
 
 ## Adventures and Arcade
 
@@ -77,6 +77,7 @@ Stages, in order: **to write**, **draft**, **sung**, **picked**, **on game page*
 | [ASTRON](https://astron-2600.retroverse.studio/) | [Two on One Wheel](lyrics/astron-2600.txt) | dreamy seventies soul | in album | v1 |
 | [Mawkin](https://mawkin.retroverse.studio/) | [While I Can See You](lyrics/mawkin.txt) | dark lullaby | in album | v1 |
 | [Pick & Mix](https://pick-and-mix.retroverse.studio/) | [What's in the Bag?](lyrics/pick-and-mix.txt) | party ska-pop | in album | v1 |
+| [ARCANON](https://arcanon-2600.retroverse.studio/) | [Leap, but Look First](lyrics/arcanon-2600.txt) | hot-club gypsy swing | in album | v1 |
 
 ## Cartridge Worlds
 

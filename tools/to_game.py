@@ -96,6 +96,7 @@ TOOL = dict(index="page/page.html", build=["node", "src/build.mjs"], before='<fo
 LATER.update({
     "numeron-2600": dict(SITE, repo="numeron-2600"),
     "astron-2600": dict(SITE, repo="astron-2600"),
+    "arcanon-2600": dict(SITE, repo="arcanon-2600"),
     "mawkin": dict(SITE, repo="mawkin"),
     "pick-and-mix": dict(SITE, repo="pick-and-mix", wrap="row", cta_in='<div class="row">'),
     "song-to-atari": dict(TOOL, repo="song-to-atari", cta_in='<p class="lede">'),

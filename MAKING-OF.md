@@ -187,6 +187,16 @@ Nine songs from 24 December 2026, written in the workshop. Four are for cartridg
 
 Two things the check missed in every take: the "la la la" lines of Hum It to Me, which are not words, and the last "Press on play" of When This, Then That.
 
+## ARCANON
+
+One song from 25 December 2026, for the third cartridge of the set that NUMERON and ASTRON began. Its words come from the cartridge's own card readings.
+
+| For | Song | Style | Chosen | Chosen take | Word check, all three takes |
+| --- | --- | --- | --- | --- | --- |
+| ARCANON | Leap, but Look First | hot-club gypsy swing | Take 3 | 3:44, 95% | 93–95% |
+
+The first title was Take the Dog, from the same reading of the Fool's card. Michael found it confusing, so the song took the first line of its chorus instead. The words did not change.
+
 ## Lyrics pages
 
 Each song's lyrics are also written as markdown (`tools/lyrics.py`), and the [landing kit](https://github.com/retroverse-studios/landing-kit) turns each one into a page of this site, with the parts labelled and a riddle's answer folded away. The game repositories get the same markdown as `LYRICS.md`, so each game's site can show its lyrics in its own look.

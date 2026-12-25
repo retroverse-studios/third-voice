@@ -6,11 +6,11 @@ They are music to listen to, free to download with their lyrics. They are not in
 
 **Listen:** https://third-voice.retroverse.studio/
 
-**Status, 2026-12-24:** 87 songs are out, in six albums. [`TRACKS.md`](TRACKS.md) lists every song and where it is.
+**Status, 2026-12-25:** 88 songs are out, in six albums. [`TRACKS.md`](TRACKS.md) lists every song and where it is.
 
 | Album | Songs | About |
 | --- | --- | --- |
-| RetroVerse Games | 39 | One for each of [RetroVerse Studios' own games](https://2600.retroverse.studio/), made from the game's manual, book or comic |
+| RetroVerse Games | 40 | One for each of [RetroVerse Studios' own games](https://2600.retroverse.studio/), made from the game's manual, book or comic |
 | Cartridge Worlds | 12 | One for each [Cartridge World](https://worlds.retroverse.studio/), where old carts by different makers are read as one story |
 | Cartridge Classics | 20 | Tributes to classic 2600 cartridges from the book [*Design the Game, Direct the AI*](https://michael-borck.github.io/design-the-game-direct-ai/); some are riddles |
 | The Machine | 6 | Songs about the console itself |

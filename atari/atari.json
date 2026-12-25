@@ -694,5 +694,13 @@
   "sound": "band",
   "version": 1,
   "made": "88b30758e4369174"
+ },
+ "arcanon-2600": {
+  "file": "arcanon-2600/leap-but-look-first.mp3",
+  "seconds": 224,
+  "bytes": 1791753,
+  "sound": "band",
+  "version": 1,
+  "made": "526e51a6d5e37545"
  }
 }

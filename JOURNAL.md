@@ -108,3 +108,7 @@ The model chose the name "Through the Atari" and the "Band" settings, for Michae
 Michael asked for the projects that had no song yet to get one, made the same way: three takes each, and he picks. Four were newer cartridges, NUMERON, ASTRON, Mawkin and Pick & Mix, and they join RetroVerse Games, now 39 songs. The other five are not games: Switchbox, The All-Day Picture House, Picture Cart, Song to Atari and Cartwright. They start a sixth album, The Workshop.
 
 The words were written in the Cartridge Classics workshop from each project's README and manual, and a few lines were corrected against them before anything was sung. Michael picked one take of each. `tools/import_songs.py` learnt the two sets, and `tools/to_game.py` learnt the nine pages. Some of those are tools whose page is built from another file, so the song section goes into the source, not the built page.
+
+## 2026-12-25: A song for ARCANON
+
+Michael had just added ARCANON, a tarot toy, and asked for a song and a place for it on the game's page. The words use the cartridge's own readings: "Leap, but look first. Take the dog" is what the Fool suggests, and the lion, the Hanged Man, the Tower and the Moon's coat on a chair are in it too. The model called it *Take the Dog*, which Michael found confusing, so it became *Leap, but Look First*. He picked the third of three takes. RetroVerse Games is now 40 songs.

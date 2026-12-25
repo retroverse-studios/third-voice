@@ -1853,5 +1853,28 @@
     "repo": "pick-and-mix",
     "stage": "in album",
     "source": "the game's plan, its list of mini-games and its README"
+  },
+  {
+    "slug": "arcanon-2600",
+    "album": "games",
+    "volume": "Later",
+    "page": "https://arcanon-2600.retroverse.studio/",
+    "game": "ARCANON",
+    "title": "Leap, but Look First",
+    "genre": "hot-club gypsy swing",
+    "style": "nimble acoustic swing, wry smoky female vocal, two rhythm guitars, dancing violin, upright bass, clarinet, candlelit cafe feel, playful and a little mysterious",
+    "engine": "yue2",
+    "picked": 3,
+    "version": 1,
+    "seed": 3,
+    "about": "A tarot reader who won't tell your fortune: think of a question, turn over the cards, and take the Fool's advice, which is to look before you leap and bring the dog.",
+    "riddle": "",
+    "sources": [
+      "arcanon-2600/README.md",
+      "arcanon-2600/tools/readings.py"
+    ],
+    "repo": "arcanon-2600",
+    "stage": "in album",
+    "source": "the cartridge's own readings and README"
   }
 ]
