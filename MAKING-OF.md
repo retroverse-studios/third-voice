@@ -197,6 +197,22 @@ One song from 25 December 2026, for the third cartridge of the set that NUMERON 
 
 The first title was Take the Dog, from the same reading of the Fool's card. Michael found it confusing, so the song took the first line of its chorus instead. The words did not change.
 
+## Nine more games
+
+Nine songs from 31 December 2026: Points & Crossings, the rest of the Fortune Machines (HEXON, ESPERON, SABLON, BIORON and RUNON), Collateral, Cut & Fill, and Sparrow 2600, a mahjong cartridge still being built. Each one's words come from its game's own README, manual, guide or spec, and Michael read them all before they were sung. The Fortune Machine songs keep ARCANON's line: the coins, cards, sand and stones do not know your question. Sparrow's keeps to mahjong and the two ways its plan says it will be played.
+
+| For | Song | Style | Chosen | Chosen take | Word check, all three takes |
+| --- | --- | --- | --- | --- | --- |
+| Points & Crossings | Which Track? | Eurobeat | Take 2 | 4:21, 88% | 88–91% |
+| HEXON | Three Coins, Six Times | 1950s doo-wop | Take 3 | 3:23, 96% | 93–96% |
+| ESPERON | Thirty-Six Cards and Two Dice | French cafe chanson | Take 2 | 4:13, 93% | 93–96% |
+| SABLON | Marks in the Sand | bossa nova | Take 3 | 3:49, 78% | 78–94% |
+| BIORON | Your Ups and Downs | four-on-the-floor disco | Take 1 | 4:15, 93% | 88–93% |
+| RUNON | Three Stones from the Bag | fireside chamber folk | Take 3 | 3:46, 94% | 85–94% |
+| Collateral | The Bank Holds the Ship | calypso | Take 3 | 3:19, 89% | 87–94% |
+| Cut & Fill | Dig at Low Tide | skiffle | Take 3 | 3:12, 87% | 59–88% |
+| Sparrow 2600 | Pull Up a Chair | jazz waltz | Take 1 | 3:40, 96% | 96% |
+
 ## Lyrics pages
 
 Each song's lyrics are also written as markdown (`tools/lyrics.py`), and the [landing kit](https://github.com/retroverse-studios/landing-kit) turns each one into a page of this site, with the parts labelled and a riddle's answer folded away. The game repositories get the same markdown as `LYRICS.md`, so each game's site can show its lyrics in its own look.

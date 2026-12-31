@@ -112,3 +112,7 @@ The words were written in the Cartridge Classics workshop from each project's RE
 ## 2026-12-25: A song for ARCANON
 
 Michael had just added ARCANON, a tarot toy, and asked for a song and a place for it on the game's page. The words use the cartridge's own readings: "Leap, but look first. Take the dog" is what the Fool suggests, and the lion, the Hanged Man, the Tower and the Moon's coat on a chair are in it too. The model called it *Take the Dog*, which Michael found confusing, so it became *Leap, but Look First*. He picked the third of three takes. RetroVerse Games is now 40 songs.
+
+## 2026-12-31: Nine more games
+
+Michael asked for songs for the games added since ARCANON, and for Sparrow, his mahjong game in development. Nine were written in the workshop: Points & Crossings (with its new Mountains), HEXON, ESPERON, SABLON, BIORON, RUNON, Collateral, Cut & Fill and Sparrow 2600. He read the lyrics and said "all seem fine", then picked one of three takes of each by ear. The music server timed out twice while RUNON was being sung, and the takes were sung again. RetroVerse Games is now 49 songs, and Third Voice 97.

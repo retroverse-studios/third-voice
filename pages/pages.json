@@ -454,6 +454,51 @@
       "from": "lyrics/arcanon-2600.md",
       "to": "lyrics-arcanon-2600.html",
       "description": "The words of Leap, but Look First, a Third Voice song."
+    },
+    {
+      "from": "lyrics/points-and-crossings.md",
+      "to": "lyrics-points-and-crossings.html",
+      "description": "The words of Which Track?, a Third Voice song."
+    },
+    {
+      "from": "lyrics/hexon-2600.md",
+      "to": "lyrics-hexon-2600.html",
+      "description": "The words of Three Coins, Six Times, a Third Voice song."
+    },
+    {
+      "from": "lyrics/esperon-2600.md",
+      "to": "lyrics-esperon-2600.html",
+      "description": "The words of Thirty-Six Cards and Two Dice, a Third Voice song."
+    },
+    {
+      "from": "lyrics/sablon-2600.md",
+      "to": "lyrics-sablon-2600.html",
+      "description": "The words of Marks in the Sand, a Third Voice song."
+    },
+    {
+      "from": "lyrics/bioron-2600.md",
+      "to": "lyrics-bioron-2600.html",
+      "description": "The words of Your Ups and Downs, a Third Voice song."
+    },
+    {
+      "from": "lyrics/collateral.md",
+      "to": "lyrics-collateral.html",
+      "description": "The words of The Bank Holds the Ship, a Third Voice song."
+    },
+    {
+      "from": "lyrics/cut-and-fill.md",
+      "to": "lyrics-cut-and-fill.html",
+      "description": "The words of Dig at Low Tide, a Third Voice song."
+    },
+    {
+      "from": "lyrics/sparrow-2600.md",
+      "to": "lyrics-sparrow-2600.html",
+      "description": "The words of Pull Up a Chair, a Third Voice song."
+    },
+    {
+      "from": "lyrics/runon-2600.md",
+      "to": "lyrics-runon-2600.html",
+      "description": "The words of Three Stones from the Bag, a Third Voice song."
     }
   ]
 }

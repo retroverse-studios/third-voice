@@ -702,5 +702,77 @@
   "sound": "band",
   "version": 1,
   "made": "526e51a6d5e37545"
+ },
+ "points-and-crossings": {
+  "file": "points-and-crossings/which-track.mp3",
+  "seconds": 261,
+  "bytes": 2090677,
+  "sound": "band",
+  "version": 1,
+  "made": "bd02007104dd786d"
+ },
+ "hexon-2600": {
+  "file": "hexon-2600/three-coins-six-times.mp3",
+  "seconds": 203,
+  "bytes": 1624996,
+  "sound": "band",
+  "version": 1,
+  "made": "c86d271990cb5827"
+ },
+ "esperon-2600": {
+  "file": "esperon-2600/thirty-six-cards-and-two-dice.mp3",
+  "seconds": 253,
+  "bytes": 2023889,
+  "sound": "band",
+  "version": 1,
+  "made": "83c156d478ebadb1"
+ },
+ "sablon-2600": {
+  "file": "sablon-2600/marks-in-the-sand.mp3",
+  "seconds": 229,
+  "bytes": 1834652,
+  "sound": "band",
+  "version": 1,
+  "made": "a3209db36445d545"
+ },
+ "bioron-2600": {
+  "file": "bioron-2600/your-ups-and-downs.mp3",
+  "seconds": 255,
+  "bytes": 2037130,
+  "sound": "band",
+  "version": 1,
+  "made": "2ee240965bf30724"
+ },
+ "collateral": {
+  "file": "collateral/the-bank-holds-the-ship.mp3",
+  "seconds": 199,
+  "bytes": 1592735,
+  "sound": "band",
+  "version": 1,
+  "made": "fd6b2d9a5ed99d6e"
+ },
+ "cut-and-fill": {
+  "file": "cut-and-fill/dig-at-low-tide.mp3",
+  "seconds": 192,
+  "bytes": 1539159,
+  "sound": "band",
+  "version": 1,
+  "made": "dd0044a237773dec"
+ },
+ "sparrow-2600": {
+  "file": "sparrow-2600/pull-up-a-chair.mp3",
+  "seconds": 220,
+  "bytes": 1760346,
+  "sound": "band",
+  "version": 1,
+  "made": "55ed991a360f9c9a"
+ },
+ "runon-2600": {
+  "file": "runon-2600/three-stones-from-the-bag.mp3",
+  "seconds": 226,
+  "bytes": 1807887,
+  "sound": "band",
+  "version": 1,
+  "made": "ac13340278d94eb3"
  }
 }

@@ -11,8 +11,8 @@ Stages, in order: **to write**, **draft**, **sung**, **picked**, **on game page*
 | sung | 0 |
 | picked | 0 |
 | on game page | 0 |
-| in album | 88 |
-| **All** | **88** |
+| in album | 97 |
+| **All** | **97** |
 
 ## Adventures and Arcade
 
@@ -78,6 +78,15 @@ Stages, in order: **to write**, **draft**, **sung**, **picked**, **on game page*
 | [Mawkin](https://mawkin.retroverse.studio/) | [While I Can See You](lyrics/mawkin.txt) | dark lullaby | in album | v1 |
 | [Pick & Mix](https://pick-and-mix.retroverse.studio/) | [What's in the Bag?](lyrics/pick-and-mix.txt) | party ska-pop | in album | v1 |
 | [ARCANON](https://arcanon-2600.retroverse.studio/) | [Leap, but Look First](lyrics/arcanon-2600.txt) | hot-club gypsy swing | in album | v1 |
+| [Points & Crossings](https://points-and-crossings.retroverse.studio/) | [Which Track?](lyrics/points-and-crossings.txt) | Eurobeat | in album | v1 |
+| [HEXON](https://hexon-2600.retroverse.studio/) | [Three Coins, Six Times](lyrics/hexon-2600.txt) | 1950s doo-wop | in album | v1 |
+| [ESPERON](https://esperon-2600.retroverse.studio/) | [Thirty-Six Cards and Two Dice](lyrics/esperon-2600.txt) | French cafe chanson | in album | v1 |
+| [SABLON](https://sablon-2600.retroverse.studio/) | [Marks in the Sand](lyrics/sablon-2600.txt) | bossa nova | in album | v1 |
+| [BIORON](https://bioron-2600.retroverse.studio/) | [Your Ups and Downs](lyrics/bioron-2600.txt) | four-on-the-floor disco | in album | v1 |
+| [Collateral](https://collateral.retroverse.studio/) | [The Bank Holds the Ship](lyrics/collateral.txt) | calypso | in album | v1 |
+| [Cut & Fill](https://cut-and-fill.retroverse.studio/) | [Dig at Low Tide](lyrics/cut-and-fill.txt) | skiffle | in album | v1 |
+| [Sparrow 2600](https://sparrow-2600.retroverse.studio/) | [Pull Up a Chair](lyrics/sparrow-2600.txt) | jazz waltz | in album | v1 |
+| [RUNON](https://runon-2600.retroverse.studio/) | [Three Stones from the Bag](lyrics/runon-2600.txt) | fireside chamber folk | in album | v1 |
 
 ## Cartridge Worlds
 
