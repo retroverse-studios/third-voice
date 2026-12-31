@@ -98,6 +98,12 @@ LATER.update({
     "astron-2600": dict(SITE, repo="astron-2600"),
     "arcanon-2600": dict(SITE, repo="arcanon-2600"),
     "mawkin": dict(SITE, repo="mawkin"),
+    "points-and-crossings": dict(SITE, repo="points-and-crossings"),
+    "collateral": dict(SITE, repo="collateral", dir="."),
+    "cut-and-fill": dict(repo="cut-and-fill", before='<section>\n  <h2>What inspired it</h2>', go="btn", alt="btn",
+                         wrap="", cta_in='<p class="lede">', cta_after_block=True),
+    "sparrow-2600": dict(repo="sparrow-2600", dir="docs", before='<section>\n  <h2>How it is made</h2>', go="", alt="",
+                         wrap="links", cta_in='<p class="lede">', cta_cls="", cta_after_block=True),
     "pick-and-mix": dict(SITE, repo="pick-and-mix", wrap="row", cta_in='<div class="row">'),
     "song-to-atari": dict(TOOL, repo="song-to-atari", cta_in='<p class="lede">'),
     "picture-cart": dict(TOOL, repo="picture-cart", cta_in='<p class="lede">'),
@@ -108,6 +114,11 @@ LATER.update({
                           cta_in='<p class="do">', cta_cls="button"),
     "switchbox": dict(repo="switchbox", page=False, go="", wrap=""),
 })
+# The Fortune Machines' own pages: the song goes before the row of the eight machines.
+FORTUNE = dict(before='<section class="kin">', attrs=' class="phone"', go="go", alt="", wrap="act",
+               cta_in='<p class="act">', cta_cls="")
+for m in ("hexon", "esperon", "sablon", "bioron", "runon"):
+    LATER[f"{m}-2600"] = dict(FORTUNE, repo=f"{m}-2600")
 LATER["dot-and-dash-open"] = LATER["dot-and-dash"]
 LATER["stellas-evolution-2"] = LATER["stellas-evolution-1"]
 for g in ("arcade", "junction", "paddock", "roadside", "island", "airfield"):
