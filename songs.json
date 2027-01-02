@@ -2094,5 +2094,53 @@
     "repo": "runon-2600",
     "stage": "in album",
     "source": "the cartridge's README, brief and readings"
+  },
+  {
+    "slug": "bestion-2600",
+    "album": "games",
+    "volume": "Later",
+    "page": "https://bestion-2600.retroverse.studio/",
+    "game": "BESTION",
+    "title": "Which Animal Are You?",
+    "genre": "New Orleans second-line brass",
+    "style": "joyful strutting second-line brass band groove, bright cheeky female lead vocal with gang call-and-response, trumpet, trombone, sousaphone, snare and bass drum, tambourine, festive New Year parade feel",
+    "engine": "yue2",
+    "picked": 3,
+    "version": 1,
+    "seed": 3,
+    "about": "Drop a pretend coin, give the red machine your birthday, and a wheel of years slows to your animal, one of the twelve who raced across the river. Your year starts at the New Year, not in January, so a list may be wrong. It's just for fun.",
+    "riddle": "",
+    "sources": [
+      "bestion-2600/README.md",
+      "bestion-2600/MANUAL.md",
+      "bestion-2600/words/beasts.txt"
+    ],
+    "repo": "bestion-2600",
+    "stage": "in album",
+    "source": "the cartridge's README, manual and readings"
+  },
+  {
+    "slug": "last-lamp-down",
+    "album": "games",
+    "volume": "Later",
+    "page": "https://last-lamp-down.retroverse.studio/",
+    "game": "Last Lamp Down",
+    "title": "Mind Your Light",
+    "genre": "high lonesome bluegrass",
+    "style": "driving mid-tempo high lonesome bluegrass, clear young female lead vocal with close mountain harmonies, banjo, fiddle, mandolin, dobro, upright bass, brave and warm with a dark edge",
+    "engine": "yue2",
+    "picked": 3,
+    "version": 1,
+    "seed": 3,
+    "about": "Wren Tallow, the last lamplighter, goes down the shaft under Overhang to light five furnaces again, with a lamp that burns cinders, which are also her money. The bridge is the Lamplighters' Round from the town's folklore.",
+    "riddle": "",
+    "sources": [
+      "lamp-down/README.md",
+      "lamp-down/MANUAL.md",
+      "lamp-down/FOLKLORE.md"
+    ],
+    "repo": "lamp-down",
+    "stage": "in album",
+    "source": "the game's manual and folklore"
   }
 ]

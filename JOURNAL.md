@@ -116,3 +116,7 @@ Michael had just added ARCANON, a tarot toy, and asked for a song and a place fo
 ## 2026-12-31: Nine more games
 
 Michael asked for songs for the games added since ARCANON, and for Sparrow, his mahjong game in development. Nine were written in the workshop: Points & Crossings (with its new Mountains), HEXON, ESPERON, SABLON, BIORON, RUNON, Collateral, Cut & Fill and Sparrow 2600. He read the lyrics and said "all seem fine", then picked one of three takes of each by ear. The music server timed out twice while RUNON was being sung, and the takes were sung again. RetroVerse Games is now 49 songs, and Third Voice 97.
+
+## 2027-01-02: BESTION and Last Lamp Down
+
+Michael asked for songs for two new games, BESTION and Last Lamp Down, for the radio. The words were written in the workshop from each game's manual, readings and folklore. The first try at singing them timed out: the music server was busy with a trailer, and Michael asked to hold off until it was free. Then three takes of each were sung, and he picked take 3 of both by ear. RetroVerse Games is now 51 songs, and Third Voice 99.

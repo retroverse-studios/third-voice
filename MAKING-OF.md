@@ -213,6 +213,15 @@ Nine songs from 31 December 2026: Points & Crossings, the rest of the Fortune Ma
 | Cut & Fill | Dig at Low Tide | skiffle | Take 3 | 3:12, 87% | 59–88% |
 | Sparrow 2600 | Pull Up a Chair | jazz waltz | Take 1 | 3:40, 96% | 96% |
 
+## Two more, in the new year
+
+Two songs from 2 January 2027, for BESTION, the ninth Fortune Machine (a Chinese horoscope), and Last Lamp Down, where Wren Tallow goes down a shaft to light five furnaces with a lamp that burns her money. BESTION's keeps the Fortune Machines' line: it's just for fun, and the wheel knows your year, not your future. Last Lamp Down's bridge is the Lamplighters' Round, from the game's own book of folklore.
+
+| For | Song | Style | Chosen | Chosen take | Word check, all three takes |
+| --- | --- | --- | --- | --- | --- |
+| BESTION | Which Animal Are You? | New Orleans second-line brass | Take 3 | 3:33, 93% | 65–93% |
+| Last Lamp Down | Mind Your Light | high lonesome bluegrass | Take 3 | 3:32, 92% | 84–92% |
+
 ## Lyrics pages
 
 Each song's lyrics are also written as markdown (`tools/lyrics.py`), and the [landing kit](https://github.com/retroverse-studios/landing-kit) turns each one into a page of this site, with the parts labelled and a riddle's answer folded away. The game repositories get the same markdown as `LYRICS.md`, so each game's site can show its lyrics in its own look.

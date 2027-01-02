@@ -774,5 +774,21 @@
   "sound": "band",
   "version": 1,
   "made": "ac13340278d94eb3"
+ },
+ "bestion-2600": {
+  "file": "bestion-2600/which-animal-are-you.mp3",
+  "seconds": 213,
+  "bytes": 1707955,
+  "sound": "band",
+  "version": 1,
+  "made": "69424171ba1d6213"
+ },
+ "last-lamp-down": {
+  "file": "last-lamp-down/mind-your-light.mp3",
+  "seconds": 212,
+  "bytes": 1698151,
+  "sound": "band",
+  "version": 1,
+  "made": "ed714f5f3deff8ef"
  }
 }

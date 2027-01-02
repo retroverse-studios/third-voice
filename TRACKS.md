@@ -11,8 +11,8 @@ Stages, in order: **to write**, **draft**, **sung**, **picked**, **on game page*
 | sung | 0 |
 | picked | 0 |
 | on game page | 0 |
-| in album | 97 |
-| **All** | **97** |
+| in album | 99 |
+| **All** | **99** |
 
 ## Adventures and Arcade
 
@@ -87,6 +87,8 @@ Stages, in order: **to write**, **draft**, **sung**, **picked**, **on game page*
 | [Cut & Fill](https://cut-and-fill.retroverse.studio/) | [Dig at Low Tide](lyrics/cut-and-fill.txt) | skiffle | in album | v1 |
 | [Sparrow 2600](https://sparrow-2600.retroverse.studio/) | [Pull Up a Chair](lyrics/sparrow-2600.txt) | jazz waltz | in album | v1 |
 | [RUNON](https://runon-2600.retroverse.studio/) | [Three Stones from the Bag](lyrics/runon-2600.txt) | fireside chamber folk | in album | v1 |
+| [BESTION](https://bestion-2600.retroverse.studio/) | [Which Animal Are You?](lyrics/bestion-2600.txt) | New Orleans second-line brass | in album | v1 |
+| [Last Lamp Down](https://last-lamp-down.retroverse.studio/) | [Mind Your Light](lyrics/last-lamp-down.txt) | high lonesome bluegrass | in album | v1 |
 
 ## Cartridge Worlds
 

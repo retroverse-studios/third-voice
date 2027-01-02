@@ -499,6 +499,16 @@
       "from": "lyrics/runon-2600.md",
       "to": "lyrics-runon-2600.html",
       "description": "The words of Three Stones from the Bag, a Third Voice song."
+    },
+    {
+      "from": "lyrics/bestion-2600.md",
+      "to": "lyrics-bestion-2600.html",
+      "description": "The words of Which Animal Are You?, a Third Voice song."
+    },
+    {
+      "from": "lyrics/last-lamp-down.md",
+      "to": "lyrics-last-lamp-down.html",
+      "description": "The words of Mind Your Light, a Third Voice song."
     }
   ]
 }
