@@ -214,6 +214,7 @@ def shell(title, desc, here, body, script=""):
 <meta property="og:image" content="https://third-voice.retroverse.studio/img/last-spur.png">
 <link rel="icon" href="favicon.svg">
 <link rel="stylesheet" href="style.css">
+<script src="https://2600.retroverse.studio/bar.js" defer></script>
 </head>
 <body>
 <div class="stripe"></div>
