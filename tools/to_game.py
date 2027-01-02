@@ -113,11 +113,14 @@ LATER.update({
                           audio=ALBUM + "songs/picture-house/", go="button", alt="button", wrap="do",
                           cta_in='<p class="do">', cta_cls="button"),
     "switchbox": dict(repo="switchbox", page=False, go="", wrap=""),
+    "last-lamp-down": dict(repo="lamp-down", before='<section id="books"><div class="wrap">',
+                           inner=('<div class="wrap">', '</div>'), go="btn primary", wrap="buttons",
+                           cta_in='<div class="buttons">'),
 })
 # The Fortune Machines' own pages: the song goes before the row of the eight machines.
 FORTUNE = dict(before='<section class="kin">', attrs=' class="phone"', go="go", alt="", wrap="act",
                cta_in='<p class="act">', cta_cls="")
-for m in ("hexon", "esperon", "sablon", "bioron", "runon"):
+for m in ("hexon", "esperon", "sablon", "bioron", "runon", "bestion"):
     LATER[f"{m}-2600"] = dict(FORTUNE, repo=f"{m}-2600")
 LATER["dot-and-dash-open"] = LATER["dot-and-dash"]
 LATER["stellas-evolution-2"] = LATER["stellas-evolution-1"]
